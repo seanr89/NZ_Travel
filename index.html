@@ -118,8 +118,8 @@
         </div>
         <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3.5 sm:p-4">
           <div class="text-xs text-slate-300 font-medium">Est. Stay Budget (2 Adults)</div>
-          <div id="heroBudgetStat" class="font-display text-xl sm:text-2xl font-bold mt-0.5">£395 – £455</div>
-          <div id="heroBudgetSub" class="text-xs text-emerald-200 mt-0.5">Private 1-bed motel/hotel</div>
+          <div id="heroBudgetStat" class="font-display text-xl sm:text-2xl font-bold mt-0.5">£920 – £1,180</div>
+          <div id="heroBudgetSub" class="text-xs text-emerald-200 mt-0.5">2-Bedroom / 2 Separate Rooms</div>
         </div>
       </div>
     </div>
@@ -138,29 +138,61 @@
         </div>
         <div>
           <h2 class="font-display font-bold text-amber-950 text-sm sm:text-base">
-            Late January 2027 Timing Tip: Aim for Jan 18–26 & Watch Auckland Anniversary Weekend
+            Late January 2027 Timing Tip: Watch Auckland Anniversary Weekend (Jan 29 – Feb 1)
           </h2>
           <p class="text-xs sm:text-sm text-amber-900/90 mt-1 leading-relaxed">
-            <strong>Auckland Anniversary Day</strong> falls on <strong>Monday, Feb 1, 2027</strong>. Between <strong>Fri Jan 29 and Mon Feb 1</strong>, highways into the Coromandel and Tauranga experience heavy holiday traffic and peak rates. Traveling around <strong>Jan 18–26</strong> hits the sweet spot right after school holidays ease. Also add <strong>15–20% buffer</strong> to map drive times on winding coastal Coromandel roads.
+            <strong>Auckland Anniversary Day</strong> falls on <strong>Monday, Feb 1, 2027</strong>. Between <strong>Fri Jan 29 and Mon Feb 1</strong>, highways into the Coromandel and Tauranga experience heavy holiday traffic and peak rates—making your <strong>NZ$612 (~£255) Bookabach find for Jan 30 – Feb 1</strong> exceptional value if locked in early. Also add a <strong>15–20% buffer</strong> to map drive times on winding coastal Coromandel roads.
           </p>
         </div>
       </div>
     </div>
 
+    <!-- Global Hub Filter Bar -->
+    <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div>
+        <h2 class="font-display font-bold text-slate-900 text-lg sm:text-xl">Filter Loop by Hub</h2>
+        <p class="text-xs sm:text-sm text-slate-500">Filter both the Day-by-Day Itinerary and 2-Bedroom Accommodation comparisons together</p>
+      </div>
+      <div id="hubFilters" class="flex flex-wrap gap-1.5">
+        <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-nz-teal text-white transition cursor-pointer">All Hubs</button>
+        <button data-filter="Napier" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Napier (2n)</button>
+        <button data-filter="Rotorua" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Rotorua (2n)</button>
+        <button data-filter="Tauranga" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Tauranga</button>
+        <button data-filter="Coromandel" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Coromandel (2n)</button>
+        <button data-filter="Taupō" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Taupō (1n)</button>
+      </div>
+    </div>
+
+    <!-- Your Shortlisted Stays & Real Price Benchmarks Section -->
+    <section id="shortlistSection" class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 sm:p-7 space-y-5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 mb-1.5">
+            Live Quotes • Late January 2027
+          </span>
+          <h2 class="font-display text-2xl font-bold text-slate-900">Your Shortlisted Stays &amp; Real Price Benchmarks</h2>
+          <p class="text-sm text-slate-600 mt-1">
+            Your saved Airbnb, Vrbo, and Bookabach options for two adults—showing total quoted costs, per-night averages, and multi-night cleaning fee trade-offs.
+          </p>
+        </div>
+        <div class="bg-nz-sand px-4 py-2.5 rounded-xl border border-slate-200/80 text-xs text-slate-600 shrink-0">
+          <span class="font-semibold text-slate-900 block">Currency Benchmark</span>
+          NZ$612 ≈ £255 GBP (~0.417 NZD/GBP)
+        </div>
+      </div>
+
+      <!-- Shortlisted Cards Grid -->
+      <div id="shortlistGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
     <!-- Day-by-Day Itinerary Section -->
     <section class="space-y-4">
-      <!-- Filter Bar -->
-      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div>
-          <h2 class="font-display font-bold text-slate-900 text-xl">Day-by-Day Itinerary</h2>
-          <p class="text-xs sm:text-sm text-slate-500">Filter by overnight hub or view the full 8-day figure-eight loop</p>
-        </div>
-        <div id="hubFilters" class="flex flex-wrap gap-1.5">
-          <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-nz-teal text-white transition cursor-pointer">All Days (1–8)</button>
-          <button data-filter="Napier" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Napier (2n)</button>
-          <button data-filter="Rotorua" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Rotorua (2n)</button>
-          <button data-filter="Whitianga" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Coromandel (2n)</button>
-          <button data-filter="Taupō" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Taupō (1n)</button>
+          <h2 class="font-display font-bold text-slate-900 text-xl sm:text-2xl">Day-by-Day Itinerary</h2>
+          <p class="text-xs sm:text-sm text-slate-500">8-day eastern-up, central-down figure-eight loop from Wellington</p>
         </div>
       </div>
 
@@ -170,43 +202,33 @@
       </div>
     </section>
 
-    <!-- Private Accommodation & Budget Estimator Section -->
+    <!-- 2-Bedroom / 2-Room Accommodation & Budget Comparison Section -->
     <section id="accommodationSection" class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 sm:p-7 space-y-6">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-5">
         <div>
           <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-nz-fernLight text-nz-fern mb-1.5">
-            100% Private Rooms • Zero Hostels or Campsites
+            2-Bedroom Rentals vs. 2 Separate Private Rooms • Zero Hostels or Campsites
           </span>
-          <h2 class="font-display text-2xl font-bold text-slate-900">Curated Private Motels, Hotels & Boutique Stays</h2>
+          <h2 class="font-display text-2xl font-bold text-slate-900">2-Bedroom Stays &amp; Two-Room Hotel/Motel Benchmarks</h2>
           <p class="text-sm text-slate-600 mt-1">
-            In late January, Kiwi motels and boutique hotels beat Airbnb on short 1–2 night stops by avoiding steep per-stay cleaning fees and multi-night minimums.
+            Compare your shortlisted 2-bedroom holiday rentals directly against booking two separate private motel/hotel rooms across every hub on the loop.
           </p>
-        </div>
-
-        <!-- Interactive Room Setup Toggle -->
-        <div class="bg-nz-sand p-1.5 rounded-2xl border border-slate-200/80 flex items-center shrink-0 self-start md:self-center">
-          <button id="toggle1Bed" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-nz-teal text-white shadow-sm transition cursor-pointer">
-            1-Bedroom / Studio
-          </button>
-          <button id="toggle2Bed" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:text-slate-900 transition cursor-pointer">
-            2-Bedroom / 2 Rooms
-          </button>
         </div>
       </div>
 
-      <!-- Dynamic 7-Night Budget Summary Bar -->
+      <!-- 7-Night 2-Bedroom Budget Summary Bar -->
       <div class="bg-gradient-to-r from-nz-sand to-emerald-50/60 border border-slate-200/80 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div id="budgetModeTitle" class="font-display font-bold text-slate-900 text-base sm:text-lg">
-            1-Bedroom Private Motel/Hotel Estimate (2 Adults)
+          <div class="font-display font-bold text-slate-900 text-base sm:text-lg">
+            7-Night 2-Bedroom / Two-Room Budget Estimate (2 Adults)
           </div>
-          <p id="budgetModeNote" class="text-xs sm:text-sm text-slate-600 mt-0.5">
-            Includes private en-suite bathroom, free parking, and kitchenette in most units—with zero cleaning fees.
+          <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+            Combines your shortlisted 2-bedroom Vrbo/Airbnb/Bookabach stays (£127.50–£174/night) with 2 separate private hotel/motel rooms (£92–£156/night) where no holiday rental is shortlisted.
           </p>
         </div>
         <div class="sm:text-right shrink-0">
-          <div id="budgetTotalRange" class="font-display text-2xl sm:text-3xl font-extrabold text-nz-teal">£395 – £455</div>
-          <div id="budgetPerPerson" class="text-xs font-semibold text-slate-500">~£198 – £228 per person for 7 nights</div>
+          <div class="font-display text-2xl sm:text-3xl font-extrabold text-nz-teal">£920 – £1,180</div>
+          <div class="text-xs font-semibold text-slate-500">~£460 – £590 per person for 7 nights</div>
         </div>
       </div>
 
@@ -274,11 +296,11 @@
           </li>
           <li class="flex items-start gap-2.5">
             <span class="w-5 h-5 rounded-full bg-nz-fernLight text-nz-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
-            <span><strong>Airbnb / Bookabach Rule of Thumb:</strong> Only use 2-bedroom holiday rentals on <strong>3+ night stays</strong> where cleaning fees (£40–£80) spread out; on 1–2 night stops, motels win on total cost and flexible check-in.</span>
+            <span><strong>Multi-Night vs. 1-Night Holiday Rentals:</strong> Single-night Airbnb bookings (like Napier Jan 21–22 or Taupō at £250/night) carry heavier per-night cleaning fee overhead than 2-night stays (like Vrbo Napier at £135.50/night or Bookabach Coromandel at ~£127.50/night).</span>
           </li>
           <li class="flex items-start gap-2.5">
             <span class="w-5 h-5 rounded-full bg-nz-fernLight text-nz-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
-            <span><strong>Book Coromandel & Rotorua First:</strong> Late January is peak domestic summer; lock in Whitianga and Rotorua rooms early, especially if your dates touch Jan 29 – Feb 1.</span>
+            <span><strong>Book Coromandel &amp; Rotorua First:</strong> Late January is peak domestic summer; lock in your Jan 30 – Feb 1 Coromandel Bookabach and Rotorua rooms early before Auckland Anniversary demand spikes.</span>
           </li>
         </ul>
       </div>
@@ -290,13 +312,82 @@
   <footer class="border-t border-slate-200/80 bg-white mt-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
       <div>North Island New Zealand 7-Night Loop Planner • Late January 2027</div>
-      <div>Estimated accommodation rates in GBP (£) based on late-January 2-adult private motel/hotel benchmarks.</div>
+      <div>2-Bedroom &amp; Two-Room benchmarks in GBP (£) based on late-January 2027 quotes and local motel/hotel rates.</div>
     </div>
   </footer>
 
   <!-- Interactive Data & Application Logic -->
   <script>
-    // 1. Day-by-Day Itinerary Data
+    // 1. User's Shortlisted Stays & Real Price Benchmarks
+    const shortlistedStays = [
+      {
+        hub: 'Napier',
+        platform: 'Vrbo',
+        platformBadge: 'bg-blue-100 text-blue-800',
+        title: 'Art Deco Escape – Inner City Apartment Napier',
+        dates: 'Jan 26 – Jan 28, 2027 (2 Nights)',
+        totalPrice: '£271 total',
+        perNight: '~£135.50/night',
+        highlightTag: 'Strong 2-Night Value',
+        highlightColor: 'bg-emerald-100 text-emerald-800',
+        url: 'https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&adults=2&bed_count_ge=2&bedroom_count_gt=1',
+        note: '2-bedroom, 1-bath apartment in Napier South with balcony, air conditioning & washer. Spreading the cleaning fee across 2 nights keeps the all-in rate very competitive.'
+      },
+      {
+        hub: 'Napier',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Napier Airbnb Listing #1814128436180410481',
+        dates: 'Jan 21 – Jan 22, 2027 (1-Night Check)',
+        totalPrice: '1-Night Rate Check',
+        perNight: 'Higher fee/night ratio',
+        highlightTag: '1-Night Stay Check',
+        highlightColor: 'bg-amber-100 text-amber-800',
+        url: 'https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22',
+        note: 'Single-night Airbnb stays in Napier carry higher per-night cleaning fee overhead compared to 2+ night stays or booking two separate motel rooms (~£110–£132/night total).'
+      },
+      {
+        hub: 'Taupō',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Taupō Airbnb Listing #18044500',
+        dates: 'Jan 26 – Jan 28, 2027 (2 Nights)',
+        totalPrice: '£348 total',
+        perNight: '£174/night',
+        highlightTag: '2-Night Lake Base',
+        highlightColor: 'bg-indigo-100 text-indigo-800',
+        url: 'https://www.airbnb.co.uk/rooms/18044500?adults=2&check_in=2027-01-26&check_out=2027-01-28',
+        note: 'Full 2-night Lake Taupō stay benchmark at £174/night all-in—compare against two separate lakeside motel rooms at Tui Oaks (~£116/night total) if only staying 1 night.'
+      },
+      {
+        hub: 'Taupō',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Marigold Cottage – Includes Bikes & Kayaks',
+        dates: 'Jan 26 – Jan 28, 2027 (1-Night Rate: £250)',
+        totalPrice: '£250 (1 night)',
+        perNight: '£250/night',
+        highlightTag: 'Hot Tub + Kayaks & Bikes',
+        highlightColor: 'bg-teal-100 text-teal-800',
+        url: 'https://www.airbnb.co.uk/rooms/47393608?adults=2&check_in=2027-01-26&check_out=2027-01-28',
+        note: '2-bedroom entire home in Taupō featuring a private outdoor hot tub, 2 kayaks, and 2 cruiser bikes—splurge option if you want lake gear included right at the house.'
+      },
+      {
+        hub: 'Coromandel',
+        platform: 'Bookabach',
+        platformBadge: 'bg-sky-100 text-sky-800',
+        title: 'Close to Beach & Near Cathedral Cove and Hot Water Beach',
+        dates: 'Jan 30 – Feb 1, 2027 (2 Nights)',
+        totalPrice: 'NZ$612 (~£255 total)',
+        perNight: '~£127.50/night',
+        highlightTag: 'Standout Auckland Anniversary Deal',
+        highlightColor: 'bg-emerald-100 text-emerald-800',
+        url: 'https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&adults=2&bed_count_ge=2&bedroom_count_gt=1',
+        note: '2+ bedroom holiday home near Cathedral Cove & Hot Water Beach. At ~£127.50/night over the Auckland Anniversary long weekend, this undercuts two Coromandel motel rooms (~£148–£154/night).'
+      }
+    ];
+
+    // 2. Day-by-Day Itinerary Data
     const itineraryDays = [
       {
         day: 1,
@@ -356,16 +447,17 @@
       },
       {
         day: 5,
-        title: 'Rotorua → Coromandel (Whitianga)',
+        title: 'Rotorua → Tauranga → Coromandel (Whitianga)',
         driveTime: '~3 hrs 15 mins (+buffer)',
         distance: '230 km',
-        base: 'Whitianga',
-        nightLabel: 'Overnight: Whitianga (Night 1 of 2)',
+        base: 'Coromandel',
+        secondaryHub: 'Tauranga',
+        nightLabel: 'Overnight: Coromandel (Night 1 of 2)',
         badgeColor: 'bg-sky-100 text-sky-800',
         highlights: [
           'Head north to Tauranga / Mount Maunganui for a morning summit walk up Mauao (The Mount).',
           'Grab classic Kiwi fish & chips by the beach before continuing up the Bay of Plenty coast.',
-          'Wind into the Coromandel Peninsula to Whitianga (add 15–20% time buffer for coastal curves).'
+          'Wind into the Coromandel Peninsula to Whitianga / Hahei (add 15–20% time buffer for coastal curves).'
         ]
       },
       {
@@ -373,8 +465,8 @@
         title: 'Explore the Coromandel',
         driveTime: 'Short coastal drives',
         distance: '~65 km local',
-        base: 'Whitianga',
-        nightLabel: 'Overnight: Whitianga (Night 2 of 2)',
+        base: 'Coromandel',
+        nightLabel: 'Overnight: Coromandel (Night 2 of 2)',
         badgeColor: 'bg-sky-100 text-sky-800',
         highlights: [
           'Visit iconic Cathedral Cove via coastal track, water taxi, or sea kayak from Hahei.',
@@ -384,7 +476,7 @@
       },
       {
         day: 7,
-        title: 'Whitianga → Taupō',
+        title: 'Coromandel → Taupō',
         driveTime: '~3 hrs 30 mins',
         distance: '265 km',
         base: 'Taupō',
@@ -412,149 +504,187 @@
       }
     ];
 
-    // 2. Curated Private Accommodation Data (No Hostels / No Campsites)
+    // 3. Curated 2-Bedroom / 2-Separate-Room Accommodation Comparison Data (No 1-Bed, No Hostels, No Campsites)
     const accommodations = [
       {
         hub: 'Napier',
+        filterKey: 'Napier',
         nights: 'Nights 1–2 (2 Nights)',
         accent: 'border-l-amber-500',
         badge: 'bg-amber-100 text-amber-800',
         properties: [
           {
-            name: 'Fountain Court Motel',
-            type: 'Central Motel',
-            price1Bed: 55,
+            name: 'Art Deco Escape – Inner City Apartment Napier (Vrbo Shortlist)',
+            type: '2-Bedroom / 1-Bath Holiday Apartment',
+            price2Bed: 135.5,
+            priceLabel: '/night (£271 total • 2n)',
+            url: 'https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&adults=2&bed_count_ge=2&bedroom_count_gt=1',
+            note: 'Shortlisted 2-bedroom Napier South apartment with balcony, AC & washer (Jan 26–28 quote).'
+          },
+          {
+            name: 'Napier Airbnb Listing #1814128436180410481 (Shortlist)',
+            type: 'Airbnb 1-Night Benchmark',
+            price2Bed: null,
+            customRateText: '1-Night Check',
+            priceLabel: 'Jan 21–22 (higher fee/night)',
+            url: 'https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22',
+            note: '1-night check in Napier; single-night Airbnb bookings carry steeper per-night cleaning fee overhead.'
+          },
+          {
+            name: 'Fountain Court Motel (2 Separate Rooms)',
+            type: 'Central Motel Benchmark',
             price2Bed: 110,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://fountaincourt.co.nz/',
-            note: 'Hastings St location within walking distance of Marine Parade, outdoor pool & free parking.'
+            note: 'Two private en-suite rooms on Hastings St with outdoor pool & free parking—zero cleaning fees.'
           },
           {
-            name: 'The Rocks Motel',
-            type: 'Estuary Waterfront Motel',
-            price1Bed: 66,
+            name: 'The Rocks Motel (2 Separate Rooms)',
+            type: 'Estuary Waterfront Motel Benchmark',
             price2Bed: 132,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://therocksmotel.co.nz/',
-            note: 'Private studios with kitchenettes in Ahuriri/Westshore overlooking the estuary near cafes.'
+            note: 'Two private waterfront studios with kitchenettes in Ahuriri/Westshore overlooking the estuary.'
           },
           {
-            name: 'Albatross Motel',
-            type: 'Studios & Family Units',
-            price1Bed: 73,
+            name: 'Albatross Motel (2-Bedroom Family Unit)',
+            type: '2-Bedroom Motel Apartment Benchmark',
             price2Bed: 135,
+            priceLabel: '/night (2-bed unit)',
             url: 'https://www.albatrossmotel.co.nz/',
-            note: 'Modern self-contained units with pool and strong value on 2-bedroom family configurations.'
+            note: 'Self-contained 2-bedroom configuration with outdoor pool and no Airbnb/Vrbo cleaning fees.'
           }
         ]
       },
       {
         hub: 'Rotorua',
+        filterKey: 'Rotorua',
         nights: 'Nights 3–4 (2 Nights)',
         accent: 'border-l-emerald-600',
         badge: 'bg-emerald-100 text-emerald-800',
         properties: [
           {
-            name: 'Urban Lounge Sleepery Rotorua, SureStay Collection',
-            type: 'SureStay Collection Hotel',
-            price1Bed: 46,
+            name: 'Urban Lounge Sleepery Rotorua, SureStay Collection (2 Separate Rooms)',
+            type: 'SureStay Collection Hotel (2 Rooms)',
             price2Bed: 92,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://uhotelgroup.com/rotorua/urban-lounge-sleepery-rotorua/',
-            note: 'Sharpest private hotel value on the loop—modern en-suite rooms steps from Eat Streat & lakefront.'
+            note: 'Sharpest two-room value on the entire loop—two modern private hotel rooms steps from Eat Streat.'
           },
           {
-            name: 'Pohutu Lodge Motel',
-            type: 'Geothermal-Side Motel',
-            price1Bed: 78,
+            name: 'Pohutu Lodge Motel (2 Rooms / 2-Bed Unit)',
+            type: 'Geothermal-Side Motel Benchmark',
             price2Bed: 145,
+            priceLabel: '/night (2 rooms / 2-bed)',
             url: 'https://pohutu-lodge-motel.northislandnz.net/en/',
-            note: 'Quiet private units with kitchenettes right beside Whakarewarewa and close to the Redwoods.'
+            note: 'Private multi-room units with kitchenettes right beside Whakarewarewa and close to the Redwoods.'
           }
         ]
       },
       {
         hub: 'Tauranga / Mount Maunganui',
+        filterKey: 'Tauranga',
         nights: 'Optional Bay of Plenty Stopover',
         accent: 'border-l-teal-600',
         badge: 'bg-teal-100 text-teal-800',
         properties: [
           {
-            name: 'Hotel On Devonport',
-            type: 'Boutique Downtown Hotel',
-            price1Bed: 67,
+            name: 'Hotel On Devonport (2 Separate Rooms)',
+            type: 'Boutique Downtown Hotel (2 Rooms)',
             price2Bed: 134,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://www.hotelondevonport.net.nz/',
-            note: 'Modern private hotel rooms with balconies near the harbour waterfront, easy access over the bridge to Mount Maunganui.'
+            note: 'Two private hotel rooms with balconies near the harbour waterfront, easy access over the bridge to Mount Maunganui.'
           },
           {
-            name: 'Blue Haven Motel',
-            type: 'Coastal Studios & Apartments',
-            price1Bed: 69,
+            name: 'Blue Haven Motel (2 Rooms / 2-Bed Apartment)',
+            type: 'Coastal Motel Benchmark',
             price2Bed: 138,
+            priceLabel: '/night (2 rooms / 2-bed)',
             url: 'https://www.bluehaven.co.nz/',
-            note: 'Laid-back private self-contained studios on the Mount Maunganui/Bayfair side with kitchenettes and free parking.'
+            note: 'Private self-contained units on the Mount Maunganui/Bayfair side with kitchenettes and free parking.'
           }
         ]
       },
       {
-        hub: 'Coromandel Peninsula (Whitianga)',
+        hub: 'Coromandel Peninsula',
+        filterKey: 'Coromandel',
         nights: 'Nights 5–6 (2 Nights)',
         accent: 'border-l-sky-600',
         badge: 'bg-sky-100 text-sky-800',
         properties: [
           {
-            name: 'Hush Boutique Accommodation',
-            type: 'Boutique Bush Lodge',
-            price1Bed: 74,
+            name: 'Close to Beach & Near Cathedral Cove and Hot Water Beach (Bookabach Shortlist)',
+            type: '2+ Bedroom Holiday Home',
+            price2Bed: 127.5,
+            priceLabel: '/night (NZ$612 / ~£255 • 2n)',
+            url: 'https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&adults=2&bed_count_ge=2&bedroom_count_gt=1',
+            note: 'Shortlisted 2+ bedroom home near Cathedral Cove & Hot Water Beach (Jan 30 – Feb 1)—beats two motel rooms over Auckland Anniversary weekend.'
+          },
+          {
+            name: 'Hush Boutique Accommodation (2 Separate Rooms)',
+            type: 'Boutique Bush Lodge Benchmark',
             price2Bed: 148,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://www.hushaccommodation.co.nz/',
-            note: 'Private en-suite rooms & studios set in native bush near Coromandel Town—rare summer value.'
+            note: 'Two private en-suite rooms/studios set in native bush near Coromandel Town.'
           },
           {
-            name: 'Mermaid Waterways',
-            type: 'Waterfront Property (Whitianga)',
-            price1Bed: 77,
+            name: 'Mermaid Waterways (2 Separate Rooms)',
+            type: 'Waterfront Property Benchmark (Whitianga)',
             price2Bed: 154,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://www.booking.com/hotel/nz/mermaid-waterways.en-gb.html',
-            note: 'Canal-front private rooms in Whitianga, ideal base for Cathedral Cove & Hot Water Beach.'
+            note: 'Two canal-front private rooms in Whitianga with zero holiday-home cleaning fees.'
           },
           {
-            name: 'Blue Marlin Apartments',
-            type: 'Serviced Apartments',
-            price1Bed: 94,
+            name: 'Blue Marlin Apartments (2-Bedroom Apartment)',
+            type: 'Serviced Apartments Benchmark',
             price2Bed: 165,
+            priceLabel: '/night (2-bed apartment)',
             url: 'https://www.bluemarlinapartments.co.nz/',
-            note: 'Self-contained apartments with kitchenettes and sea-view balconies in central Whitianga.'
+            note: 'Self-contained 2-bedroom apartment with full kitchen and sea-view balcony in central Whitianga.'
           }
         ]
       },
       {
         hub: 'Taupō',
+        filterKey: 'Taupō',
         nights: 'Night 7 (1 Night)',
         accent: 'border-l-indigo-600',
         badge: 'bg-indigo-100 text-indigo-800',
         properties: [
           {
-            name: 'Tui Oaks Motel',
-            type: 'Lakefront Motel',
-            price1Bed: 58,
+            name: 'Taupō Airbnb Listing #18044500 (Shortlist)',
+            type: 'Airbnb 2-Night Benchmark',
+            price2Bed: 174,
+            priceLabel: '/night (£348 total • 2n)',
+            url: 'https://www.airbnb.co.uk/rooms/18044500?adults=2&check_in=2027-01-26&check_out=2027-01-28',
+            note: 'Shortlisted Taupō Airbnb quoted at £348 total for 2 nights (Jan 26–28).'
+          },
+          {
+            name: 'Marigold Cottage – Includes Bikes & Kayaks (Airbnb Shortlist)',
+            type: '2-Bedroom Entire Home + Hot Tub',
+            price2Bed: 250,
+            priceLabel: '/night (£250 • 1n)',
+            url: 'https://www.airbnb.co.uk/rooms/47393608?adults=2&check_in=2027-01-26&check_out=2027-01-28',
+            note: 'Shortlisted 2-bedroom cottage with private outdoor hot tub, 2 kayaks & 2 cruiser bikes.'
+          },
+          {
+            name: 'Tui Oaks Motel (2 Separate Rooms)',
+            type: 'Lakefront Motel Benchmark',
             price2Bed: 116,
+            priceLabel: '/night (2 separate rooms)',
             url: 'https://www.tuioaks.co.nz/',
-            note: 'Classic private en-suite motel right across from Lake Taupō along Lake Terrace with kitchenettes.'
+            note: 'Two private en-suite lakefront rooms right along Lake Terrace—best value if staying just 1 night.'
           },
           {
-            name: 'The Lake Motel',
-            type: 'Self-Contained Motel',
-            price1Bed: 68,
+            name: 'The Lake Motel (2-Bedroom / 2 Units)',
+            type: 'Self-Contained Motel Benchmark',
             price2Bed: 130,
+            priceLabel: '/night (2 units / 2-bed)',
             url: 'https://www.thelakemotel.co.nz/',
-            note: 'Studio and apartment units with private kitchenettes and garden courtyard near town.'
-          },
-          {
-            name: 'Mountain View Motel',
-            type: 'Private Motel Units',
-            price1Bed: 71,
-            price2Bed: 140,
-            url: 'https://www.mountainviewmotel.co.nz/',
-            note: 'Quiet, straightforward private motel units with free parking and kitchenettes.'
+            note: 'Self-contained multi-room units with private kitchenettes and garden courtyard near town.'
           }
         ]
       }
@@ -562,14 +692,70 @@
 
     // State
     let currentFilter = 'all';
-    let currentRoomMode = '1bed'; // '1bed' or '2bed'
+
+    // Render User's Shortlisted Stays Cards
+    function renderShortlist() {
+      const grid = document.getElementById('shortlistGrid');
+      const filtered = currentFilter === 'all'
+        ? shortlistedStays
+        : shortlistedStays.filter(s => s.hub === currentFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-xl bg-nz-sand/70 border border-slate-200/80 p-4 text-xs sm:text-sm text-slate-600">
+            No Airbnb, Vrbo, or Bookabach listing shortlisted for <strong>${currentFilter}</strong> yet—see the 2-separate-room hotel/motel benchmarks for ${currentFilter} below.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(stay => `
+        <article class="rounded-2xl border border-slate-200/90 bg-nz-sand/40 p-4 sm:p-5 flex flex-col justify-between hover:border-nz-teal/50 transition">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">${stay.hub}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${stay.platformBadge}">${stay.platform}</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${stay.highlightColor}">${stay.highlightTag}</span>
+            </div>
+
+            <a href="${stay.url}" target="_blank" rel="noopener noreferrer"
+               class="font-display font-bold text-base text-slate-900 hover:text-nz-teal underline decoration-slate-300 hover:decoration-nz-teal underline-offset-2 transition block leading-snug">
+              ${stay.title}
+            </a>
+
+            <div class="text-xs font-medium text-slate-500 mt-1.5">
+              ${stay.dates}
+            </div>
+
+            <div class="mt-3 p-3 rounded-xl bg-white border border-slate-200/80 flex items-baseline justify-between gap-2">
+              <span class="font-display font-extrabold text-lg text-nz-teal">${stay.totalPrice}</span>
+              <span class="text-xs font-semibold text-slate-600">${stay.perNight}</span>
+            </div>
+
+            <p class="text-xs text-slate-600 mt-3 leading-relaxed">
+              ${stay.note}
+            </p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-200/70 flex items-center justify-end">
+            <a href="${stay.url}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-nz-teal hover:bg-nz-tealDark text-white text-xs font-semibold shadow-2xs transition">
+              <span>Open ${stay.platform} Listing</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
 
     // Render Day-by-Day Itinerary Cards
     function renderItinerary() {
       const container = document.getElementById('itineraryList');
       const filtered = currentFilter === 'all'
         ? itineraryDays
-        : itineraryDays.filter(d => d.base === currentFilter);
+        : itineraryDays.filter(d => d.base === currentFilter || d.secondaryHub === currentFilter);
 
       container.innerHTML = filtered.map(item => `
         <article data-day="${item.day}"
@@ -613,29 +799,14 @@
       `).join('');
     }
 
-    // Render Accommodation Cards
+    // Render 2-Bedroom / Two-Room Accommodation Cards
     function renderAccommodations() {
       const grid = document.getElementById('accommodationGrid');
-      const isTwoBed = currentRoomMode === '2bed';
+      const filtered = currentFilter === 'all'
+        ? accommodations
+        : accommodations.filter(group => group.filterKey === currentFilter);
 
-      // Update Budget Summary Banners
-      if (isTwoBed) {
-        document.getElementById('budgetModeTitle').textContent = '2-Bedroom / 2 Separate Motel Rooms Estimate (2 Adults)';
-        document.getElementById('budgetModeNote').textContent = 'Compares booking 2 separate private motel/hotel rooms or a 2-bedroom unit (avoids multiple Airbnb cleaning fees on 1–2 night stops).';
-        document.getElementById('budgetTotalRange').textContent = '£790 – £910';
-        document.getElementById('budgetPerPerson').textContent = '~£395 – £455 per person for 7 nights';
-        document.getElementById('heroBudgetStat').textContent = '£790 – £910';
-        document.getElementById('heroBudgetSub').textContent = '2-bedroom / 2 separate rooms';
-      } else {
-        document.getElementById('budgetModeTitle').textContent = '1-Bedroom Private Motel/Hotel Estimate (2 Adults)';
-        document.getElementById('budgetModeNote').textContent = 'Includes private en-suite bathroom, free parking, and kitchenette in most units—with zero cleaning fees.';
-        document.getElementById('budgetTotalRange').textContent = '£395 – £455';
-        document.getElementById('budgetPerPerson').textContent = '~£198 – £228 per person for 7 nights';
-        document.getElementById('heroBudgetStat').textContent = '£395 – £455';
-        document.getElementById('heroBudgetSub').textContent = 'Private 1-bed motel/hotel';
-      }
-
-      grid.innerHTML = accommodations.map(group => `
+      grid.innerHTML = filtered.map(group => `
         <div class="rounded-2xl border border-slate-200/90 border-l-4 ${group.accent} bg-nz-sand/40 p-4 sm:p-5 flex flex-col justify-between space-y-3.5">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
@@ -645,8 +816,9 @@
 
             <div class="space-y-2.5">
               ${group.properties.map(prop => {
-                const nightly = isTwoBed ? prop.price2Bed : prop.price1Bed;
-                const label = isTwoBed ? '/night (2 rooms/2-bed)' : '/night (1 room)';
+                const priceDisplay = prop.price2Bed !== null
+                  ? `~£${prop.price2Bed}`
+                  : prop.customRateText;
                 return `
                   <div class="bg-white rounded-xl p-3.5 border border-slate-200/80 shadow-2xs hover:border-nz-teal/50 transition">
                     <div class="flex items-start justify-between gap-2">
@@ -658,8 +830,8 @@
                         <div class="text-[11px] font-medium text-slate-500 mt-0.5">${prop.type}</div>
                       </div>
                       <div class="text-right shrink-0">
-                        <span class="font-display font-extrabold text-sm sm:text-base text-nz-teal">~£${nightly}</span>
-                        <span class="block text-[10px] text-slate-500">${label}</span>
+                        <span class="font-display font-extrabold text-sm sm:text-base text-nz-teal">${priceDisplay}</span>
+                        <span class="block text-[10px] text-slate-500">${prop.priceLabel}</span>
                       </div>
                     </div>
                     <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${prop.note}</p>
@@ -681,10 +853,11 @@
 
     // Event Listeners
     document.addEventListener('DOMContentLoaded', () => {
+      renderShortlist();
       renderItinerary();
       renderAccommodations();
 
-      // Hub Filter Buttons
+      // Global Hub Filter Buttons
       document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.filter-btn').forEach(b => {
@@ -695,30 +868,10 @@
           btn.classList.remove('bg-slate-100', 'text-slate-700');
 
           currentFilter = btn.dataset.filter;
+          renderShortlist();
           renderItinerary();
+          renderAccommodations();
         });
-      });
-
-      // Room Mode Toggles
-      const btn1Bed = document.getElementById('toggle1Bed');
-      const btn2Bed = document.getElementById('toggle2Bed');
-
-      btn1Bed.addEventListener('click', () => {
-        currentRoomMode = '1bed';
-        btn1Bed.classList.add('bg-nz-teal', 'text-white', 'shadow-sm');
-        btn1Bed.classList.remove('text-slate-700');
-        btn2Bed.classList.remove('bg-nz-teal', 'text-white', 'shadow-sm');
-        btn2Bed.classList.add('text-slate-700');
-        renderAccommodations();
-      });
-
-      btn2Bed.addEventListener('click', () => {
-        currentRoomMode = '2bed';
-        btn2Bed.classList.add('bg-nz-teal', 'text-white', 'shadow-sm');
-        btn2Bed.classList.remove('text-slate-700');
-        btn1Bed.classList.remove('bg-nz-teal', 'text-white', 'shadow-sm');
-        btn1Bed.classList.add('text-slate-700');
-        renderAccommodations();
       });
     });
   </script>
