@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>North Island New Zealand | 7-Night Road Trip Loop</title>
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            nz: {
+              teal: '#0F4C5C',
+              tealDark: '#09333E',
+              fern: '#2D6A4F',
+              fernLight: '#D8F3DC',
+              sand: '#F8F6F0',
+              sandDark: '#EFECE2',
+              slate: '#1E293B',
+              amber: '#D97706',
+              volcanic: '#334155'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F6F0;
+      color: #1E293B;
+    }
+    /* Subtle custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EFECE2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94A3B8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0F4C5C;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-nz-teal selection:text-white">
+
+  <!-- Top Navigation / Hero Header -->
+  <header class="bg-gradient-to-br from-nz-tealDark via-nz-teal to-nz-fern text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-semibold tracking-wide uppercase text-emerald-100 mb-3">
+            <span>Aotearoa • North Island Summer Loop</span>
+            <span>•</span>
+            <span>Late January 2027</span>
+          </div>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+            Wellington to Coromandel 7-Night Road Trip
+          </h1>
+          <p class="mt-2.5 text-sm sm:text-base text-slate-200 leading-relaxed">
+            An eastern-up, central-down figure-eight loop starting in Martinborough's boutique Pinot Noir vineyards, continuing through Art Deco Napier, Rotorua's geothermal valleys, Mount Maunganui, the Coromandel coast, and Lake Taupō—designed to minimize backtracking and maximize time out of the car.
+          </p>
+        </div>
+
+        <!-- Quick Route Pill Chain -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4 sm:p-5 lg:max-w-md w-full">
+          <div class="text-xs font-semibold uppercase tracking-wider text-emerald-200 mb-2.5">Overnight Base Split (7 Nights)</div>
+          <div class="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm font-medium">
+            <span class="px-2.5 py-1 rounded-lg bg-white/15">Wellington</span>
+            <span class="text-emerald-300">→</span>
+            <span class="px-2.5 py-1 rounded-lg bg-purple-600/90 text-white font-semibold shadow-sm">Martinborough (1n)</span>
+            <span class="text-emerald-300">→</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/90 text-white font-semibold shadow-sm">Napier (1n)</span>
+            <span class="text-emerald-300">→</span>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-600/90 text-white font-semibold shadow-sm">Rotorua (2n)</span>
+            <span class="text-emerald-300">→</span>
+            <span class="px-2.5 py-1 rounded-lg bg-sky-600/90 text-white font-semibold shadow-sm">Whitianga (2n)</span>
+            <span class="text-emerald-300">→</span>
+            <span class="px-2.5 py-1 rounded-lg bg-indigo-500/90 text-white font-semibold shadow-sm">Taupō (1n)</span>
+            <span class="text-emerald-300">→</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/15">Wellington</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary Stats Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-7">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-slate-300 font-medium">Total Loop Distance</div>
+          <div class="font-display text-xl sm:text-2xl font-bold mt-0.5">~1,460 km</div>
+          <div class="text-xs text-emerald-200 mt-0.5">~905 miles round-trip</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-slate-300 font-medium">Total Drive Time</div>
+          <div class="font-display text-xl sm:text-2xl font-bold mt-0.5">~18.5 hrs</div>
+          <div class="text-xs text-emerald-200 mt-0.5">Avg. ~2.3 hrs/day</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-slate-300 font-medium">Trip Duration</div>
+          <div class="font-display text-xl sm:text-2xl font-bold mt-0.5">7 Nights / 8 Days</div>
+          <div class="text-xs text-emerald-200 mt-0.5">5 overnight hubs</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3.5 sm:p-4">
+          <div class="text-xs text-slate-300 font-medium">Est. Stay Budget (2 Adults)</div>
+          <div id="heroBudgetStat" class="font-display text-xl sm:text-2xl font-bold mt-0.5">£910 – £1,220</div>
+          <div id="heroBudgetSub" class="text-xs text-emerald-200 mt-0.5">2-Bedroom / 2 Separate Rooms</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-8">
+
+    <!-- Late January 2027 Timing Banner -->
+    <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+      <div class="flex items-start gap-3.5">
+        <div class="p-2.5 bg-amber-100 text-amber-700 rounded-xl shrink-0 mt-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+        </div>
+        <div>
+          <h2 class="font-display font-bold text-amber-950 text-sm sm:text-base">
+            Late January 2027 Timing Tip: Auckland Anniversary Weekend (Jan 29 – Feb 1) &amp; Remutaka Hill
+          </h2>
+          <p class="text-xs sm:text-sm text-amber-900/90 mt-1 leading-relaxed">
+            <strong>Auckland Anniversary Day</strong> falls on <strong>Monday, Feb 1, 2027</strong>. Between <strong>Fri Jan 29 and Mon Feb 1</strong>, highways into the Coromandel and Tauranga experience heavy holiday traffic and peak rates—making your <strong>NZ$612 (~£255) Bookabach find for Jan 30 – Feb 1</strong> exceptional value if locked in early. On Day 1, take it steady over the winding <strong>Remutaka Hill (SH2)</strong> pass (~1 hr 15 mins from Wellington to Martinborough), and add a <strong>15–20% buffer</strong> to map drive times on coastal Coromandel roads.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Hub Filter Bar -->
+    <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div>
+        <h2 class="font-display font-bold text-slate-900 text-lg sm:text-xl">Filter Loop by Hub</h2>
+        <p class="text-xs sm:text-sm text-slate-500">Filter the Day-by-Day Itinerary, Shortlisted Holiday Rentals, and Hotel/Private Benchmarks together</p>
+      </div>
+      <div id="hubFilters" class="flex flex-wrap gap-1.5">
+        <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-nz-teal text-white transition cursor-pointer">All Stops</button>
+        <button data-filter="Martinborough" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Martinborough (1n)</button>
+        <button data-filter="Napier" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Napier (1n)</button>
+        <button data-filter="Rotorua" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Rotorua (2n)</button>
+        <button data-filter="Tauranga" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Tauranga (Stopover)</button>
+        <button data-filter="Coromandel" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Coromandel (2n)</button>
+        <button data-filter="Taupō" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">Taupō (1n)</button>
+      </div>
+    </div>
+
+    <!-- Your Shortlisted Stays & Real Price Benchmarks Section -->
+    <section id="shortlistSection" class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 sm:p-7 space-y-5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 mb-1.5">
+            Live Quotes • Late January 2027
+          </span>
+          <h2 class="font-display text-2xl font-bold text-slate-900">Your Shortlisted Stays &amp; Real Price Benchmarks</h2>
+          <p class="text-sm text-slate-600 mt-1">
+            Your saved Airbnb, Vrbo, and Bookabach options for two adults—showing total quoted costs, per-night averages, and multi-night cleaning fee trade-offs.
+          </p>
+        </div>
+        <div class="bg-nz-sand px-4 py-2.5 rounded-xl border border-slate-200/80 text-xs text-slate-600 shrink-0">
+          <span class="font-semibold text-slate-900 block">Currency Benchmark</span>
+          NZ$612 ≈ £255 GBP (~0.417 NZD/GBP)
+        </div>
+      </div>
+
+      <!-- Shortlisted Cards Grid -->
+      <div id="shortlistGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- Day-by-Day Itinerary Section -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="font-display font-bold text-slate-900 text-xl sm:text-2xl">Day-by-Day Itinerary</h2>
+          <p class="text-xs sm:text-sm text-slate-500">8-day eastern-up, central-down figure-eight loop from Wellington</p>
+        </div>
+      </div>
+
+      <!-- Itinerary Cards Container (2-column editorial grid on desktop) -->
+      <div id="itineraryList" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- 2-Bedroom / 2-Room Accommodation & Budget Comparison Section -->
+    <section id="accommodationSection" class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 sm:p-7 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-nz-fernLight text-nz-fern mb-1.5">
+            2-Bedroom Rentals vs. 2 Separate Private Rooms • Zero Hostels, Campsites, Rotorua Motels, or Martinborough Motels
+          </span>
+          <h2 class="font-display text-2xl font-bold text-slate-900">2-Bedroom Stays &amp; Two-Room Accommodation Benchmarks</h2>
+          <p class="text-sm text-slate-600 mt-1">
+            Compare your shortlisted 2-bedroom holiday rentals directly against booking two separate private rooms across every hub—featuring strictly boutique hotels and Airbnbs in Martinborough and Rotorua.
+          </p>
+        </div>
+      </div>
+
+      <!-- 7-Night 2-Bedroom Budget Summary Bar -->
+      <div class="bg-gradient-to-r from-nz-sand to-emerald-50/60 border border-slate-200/80 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <div class="font-display font-bold text-slate-900 text-base sm:text-lg">
+            7-Night 2-Bedroom / Two-Room Budget Estimate (2 Adults)
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+            Combines 1 night in Martinborough (hotel/resort or 2-bed Airbnb, ~£150–£230) with your shortlisted Napier/Coromandel/Taupō stays and private hotel rooms in Rotorua (~£92/night for 2 rooms).
+          </p>
+        </div>
+        <div class="sm:text-right shrink-0">
+          <div class="font-display text-2xl sm:text-3xl font-extrabold text-nz-teal">£910 – £1,220</div>
+          <div class="text-xs font-semibold text-slate-500">~£455 – £610 per person for 7 nights</div>
+        </div>
+      </div>
+
+      <!-- Accommodation Cards Grid by Overnight Base -->
+      <div id="accommodationGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- Pacing Alternatives & Practical Tips -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <!-- Pacing Alternatives -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 sm:p-6 space-y-4">
+        <div class="flex items-center gap-2.5">
+          <div class="p-2 rounded-xl bg-teal-50 text-nz-teal">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+            </svg>
+          </div>
+          <h2 class="font-display font-bold text-lg text-slate-900">Two Easy Pacing Alternatives</h2>
+        </div>
+
+        <div class="space-y-3">
+          <div class="p-4 rounded-xl bg-nz-sand border border-slate-200/70">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display font-bold text-sm text-slate-900">Option A: Fewer Check-Ins (3 Bases: 2–3–2 Split)</h3>
+              <span class="px-2 py-0.5 rounded-md bg-white text-[11px] font-semibold text-nz-teal border border-slate-200">3 Stops</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Skip the separate overnight in Taupō on Day 7 and add that night to <strong>Rotorua (3 nights)</strong> or <strong>Whitianga (3 nights)</strong>. Since Taupō is only 1 hour south of Rotorua, you can easily visit Huka Falls and Lake Taupō as a half-day trip—just note your final drive from the Coromandel straight to Wellington will be ~7 hours.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-nz-sand border border-slate-200/70">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display font-bold text-sm text-slate-900">Option B: Overnight in Tauranga / Mount Maunganui</h3>
+              <span class="px-2 py-0.5 rounded-md bg-white text-[11px] font-semibold text-nz-fern border border-slate-200">Beach Focus</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Trim <strong>Napier from 2 nights to 1 night</strong> and spend <strong>1 night in Tauranga / Mount Maunganui</strong> between Rotorua and the Coromandel so you have a full evening on the Bay of Plenty coast.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Practical Road Trip & Booking Checklist -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 sm:p-6 space-y-4">
+        <div class="flex items-center gap-2.5">
+          <div class="p-2 rounded-xl bg-emerald-50 text-nz-fern">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h2 class="font-display font-bold text-lg text-slate-900">Smart Booking & Driving Checklist</h2>
+        </div>
+
+        <ul class="space-y-3 text-xs sm:text-sm text-slate-600">
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-nz-fernLight text-nz-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <span><strong>Martinborough 1-Night Advisory:</strong> Many Martinborough Airbnbs enforce <strong>2-night minimums</strong> (especially Fri–Sun) and add £50–£80 cleaning fees. For a 1-night stay, boutique hotels like <strong>The Martinborough Hotel</strong> or <strong>Parehua Resort</strong> avoid cleaning fees and minimum-stay friction.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-nz-fernLight text-nz-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <span><strong>Buffer Coromandel Drive Times (+15–20%):</strong> Highways between Tauranga, Whitianga, and Karangahake Gorge are scenic, steep, and winding with occasional one-lane bridges.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-nz-fernLight text-nz-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <span><strong>Time Hot Water Beach with Low Tide:</strong> The geothermal springs at Hot Water Beach are only accessible within <strong>2 hours either side of low tide</strong>—check tide charts before driving over from Whitianga.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-nz-fernLight text-nz-fern font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <span><strong>Book Coromandel &amp; Martinborough First:</strong> Late January is peak domestic summer; lock in your Jan 30 – Feb 1 Coromandel Bookabach and Martinborough hotel/villa early before Auckland Anniversary demand spikes.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/80 bg-white mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div>North Island New Zealand 7-Night Loop Planner • Late January 2027</div>
+      <div>2-Bedroom &amp; Two-Room benchmarks in GBP (£) based on late-January 2027 quotes and local motel/hotel rates.</div>
+    </div>
+  </footer>
+
+  <!-- Interactive Data & Application Logic -->
+  <script>
+    // 1. User's Shortlisted Stays & Real Price Benchmarks
+    const shortlistedStays = [
+      {
+        hub: 'Napier',
+        platform: 'Vrbo',
+        platformBadge: 'bg-blue-100 text-blue-800',
+        title: 'Art Deco Escape – Inner City Apartment Napier',
+        dates: 'Jan 26 – Jan 28, 2027 (2 Nights)',
+        totalPrice: '£271 total',
+        perNight: '~£135.50/night',
+        highlightTag: 'Strong 2-Night Value',
+        highlightColor: 'bg-emerald-100 text-emerald-800',
+        url: 'https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-b895-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false',
+        note: '2-bedroom, 1-bath apartment in Napier South with balcony, air conditioning & washer. Spreading the cleaning fee across 2 nights keeps the all-in rate very competitive.'
+      },
+      {
+        hub: 'Napier',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Napier Airbnb Listing #1814128436180410481',
+        dates: 'Jan 21 – Jan 22, 2027 (1-Night Check)',
+        totalPrice: '1-Night Rate Check',
+        perNight: 'Higher fee/night ratio',
+        highlightTag: '1-Night Stay Check',
+        highlightColor: 'bg-amber-100 text-amber-800',
+        url: 'https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000',
+        note: 'Single-night Airbnb stays in Napier carry higher per-night cleaning fee overhead compared to 2+ night stays or booking two separate motel rooms (~£110–£132/night total).'
+      },
+      {
+        hub: 'Taupō',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Taupō Airbnb Listing #18044500',
+        dates: 'Jan 26 – Jan 28, 2027 (2 Nights)',
+        totalPrice: '£348 total',
+        perNight: '£174/night',
+        highlightTag: '2-Night Lake Base',
+        highlightColor: 'bg-indigo-100 text-indigo-800',
+        url: 'https://www.airbnb.co.uk/rooms/18044500?adults=2&check_in=2027-01-26&check_out=2027-01-28&search_mode=regular_search&source_impression_id=p3_b1454d89-77dc-4e01-814e-ee562a102355_3bab9bdc-2c50-4363-bc10-fa7bbb0f549c_0_18044500_2&previous_page_section_name=1000&federated_search_id=b1454d89-77dc-4e01-814e-ee562a102355',
+        note: 'Full 2-night Lake Taupō stay benchmark at £174/night all-in—compare against two separate lakeside motel rooms at Tui Oaks (~£116/night total) if only staying 1 night.'
+      },
+      {
+        hub: 'Taupō',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Marigold Cottage – Includes Bikes & Kayaks',
+        dates: 'Jan 26 – Jan 28, 2027 (1-Night Rate: £250)',
+        totalPrice: '£250 (1 night)',
+        perNight: '£250/night',
+        highlightTag: 'Hot Tub + Kayaks & Bikes',
+        highlightColor: 'bg-teal-100 text-teal-800',
+        url: 'https://www.airbnb.co.uk/rooms/47393608?adults=2&check_in=2027-01-26&check_out=2027-01-28&search_mode=regular_search&source_impression_id=p3_b1454d89-77dc-4e01-814e-ee562a102355_3bab9bdc-2c50-4363-bc10-fa7bbb0f549c_0_47393608_5&previous_page_section_name=1000&federated_search_id=b1454d89-77dc-4e01-814e-ee562a102355',
+        note: '2-bedroom entire home in Taupō featuring a private outdoor hot tub, 2 kayaks, and 2 cruiser bikes—splurge option if you want lake gear included right at the house.'
+      },
+      {
+        hub: 'Coromandel',
+        platform: 'Bookabach',
+        platformBadge: 'bg-sky-100 text-sky-800',
+        title: 'Close to Beach & Near Cathedral Cove and Hot Water Beach',
+        dates: 'Jan 30 – Feb 1, 2027 (2 Nights)',
+        totalPrice: 'NZ$612 (~£255 total)',
+        perNight: '~£127.50/night',
+        highlightTag: 'Standout Auckland Anniversary Deal',
+        highlightColor: 'bg-emerald-100 text-emerald-800',
+        url: 'https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false',
+        note: '2+ bedroom holiday home near Cathedral Cove & Hot Water Beach. At ~£127.50/night over the Auckland Anniversary long weekend, this undercuts two Coromandel motel rooms (~£148–£154/night).'
+      },
+      {
+        hub: 'Coromandel',
+        platform: 'Airbnb',
+        platformBadge: 'bg-rose-100 text-rose-800',
+        title: 'Whiti City Studio – Whitianga (2 Bedrooms)',
+        dates: 'Feb 1 – Feb 3, 2027 (2 Nights)',
+        totalPrice: 'Est. ~£260–£290 (+fees)',
+        perNight: 'Est. ~£130–£145/night',
+        highlightTag: 'Post-Long Weekend Option',
+        highlightColor: 'bg-sky-100 text-sky-800',
+        url: 'https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e',
+        note: '2-bedroom private guesthouse in Whitianga (1 double + 1 queen bed) with full kitchen, AC, free parking, and Hot Water Beach spades + fishing gear included.'
+      }
+    ];
+
+    // 2. Day-by-Day Itinerary Data
+    const itineraryDays = [
+      {
+        day: 1,
+        title: 'Wellington → Martinborough',
+        driveTime: '~1 hr 15 mins',
+        distance: '80 km',
+        base: 'Martinborough',
+        nightLabel: 'Overnight: Martinborough (1 Night)',
+        badgeColor: 'bg-purple-100 text-purple-800',
+        highlights: [
+          'Morning drive north over the scenic Remutaka Hill (SH2) into the Wairarapa valley.',
+          'Hire bikes around Memorial Square to cycle flat boutique Pinot Noir cellar doors (Ata Rangi, Poppies, Palliser Estate).',
+          'Enjoy a relaxed winery village dinner right on Memorial Square.'
+        ]
+      },
+      {
+        day: 2,
+        title: 'Martinborough → Napier',
+        driveTime: '~3 hrs 20 mins',
+        distance: '270 km',
+        base: 'Napier',
+        nightLabel: 'Overnight: Napier (1 Night)',
+        badgeColor: 'bg-amber-100 text-amber-800',
+        highlights: [
+          'Scenic drive north through the Wairarapa and Hawke’s Bay—optional wildlife stop at Pūkaha National Wildlife Centre (Mount Bruce).',
+          'Afternoon Art Deco architecture walk along Napier’s central streets and Marine Parade.',
+          'Catch sunset views from Te Mata Peak or head to the Ahuriri waterfront for dinner.'
+        ]
+      },
+      {
+        day: 3,
+        title: 'Napier → Rotorua',
+        driveTime: '~2 hrs 50 mins',
+        distance: '225 km',
+        base: 'Rotorua',
+        nightLabel: 'Overnight: Rotorua (Night 1 of 2)',
+        badgeColor: 'bg-emerald-100 text-emerald-800',
+        highlights: [
+          'Cross the scenic Napier–Taupō highway (SH5) into the Central North Island.',
+          'Afternoon walk or Redwoods Treewalk in the towering Whakarewarewa Redwoods.',
+          'Evening geothermal soak at Polynesian Spa or Secret Spot Hot Tubs.'
+        ]
+      },
+      {
+        day: 4,
+        title: 'Rotorua & Surroundings',
+        driveTime: 'Minimal local driving',
+        distance: '~55 km local',
+        base: 'Rotorua',
+        nightLabel: 'Overnight: Rotorua (Night 2 of 2)',
+        badgeColor: 'bg-emerald-100 text-emerald-800',
+        highlights: [
+          'Morning visit to Wai-O-Tapu Thermal Wonderland (Champagne Pool & Lady Knox Geyser) or Te Puia geothermal valley.',
+          'Optional afternoon detour 45 mins west to the Hobbiton Movie Set in Matamata.',
+          'Alternative: Ride the Skyline Gondola & Luge or explore Lake Tarawera.'
+        ]
+      },
+      {
+        day: 5,
+        title: 'Rotorua → Tauranga → Coromandel (Whitianga)',
+        driveTime: '~3 hrs 15 mins (+buffer)',
+        distance: '230 km',
+        base: 'Coromandel',
+        secondaryHub: 'Tauranga',
+        nightLabel: 'Overnight: Whitianga (Night 1 of 2)',
+        badgeColor: 'bg-sky-100 text-sky-800',
+        highlights: [
+          'Stop in Tauranga / Mount Maunganui for a morning summit walk up Mauao (The Mount).',
+          'Grab beachside lunch before heading north up the Bay of Plenty coast.',
+          'Wind into the Coromandel Peninsula to Whitianga (add 15–20% time buffer for coastal curves).'
+        ]
+      },
+      {
+        day: 6,
+        title: 'Explore the Coromandel',
+        driveTime: 'Short coastal drives',
+        distance: '~65 km local',
+        base: 'Coromandel',
+        nightLabel: 'Overnight: Whitianga (Night 2 of 2)',
+        badgeColor: 'bg-sky-100 text-sky-800',
+        highlights: [
+          'Visit iconic Cathedral Cove via coastal track, water taxi, or sea kayak from Hahei.',
+          'Dig your own natural hot-water pool in the sand at Hot Water Beach (within 2 hrs either side of low tide).',
+          'Evening ferry ride or waterfront dinner back in Whitianga.'
+        ]
+      },
+      {
+        day: 7,
+        title: 'Whitianga → Lake Taupō',
+        driveTime: '~3 hrs 30 mins',
+        distance: '265 km',
+        base: 'Taupō',
+        nightLabel: 'Overnight: Lake Taupō (1 Night)',
+        badgeColor: 'bg-indigo-100 text-indigo-800',
+        highlights: [
+          'Drive south through the Karangahake Gorge—stop for the short historic gold-mining rail-tunnel walk.',
+          'Stop by roaring Huka Falls on the way into Lake Taupō.',
+          'Evening lakefront stroll or boat cruise out to the Mine Bay Māori Rock Carvings.'
+        ]
+      },
+      {
+        day: 8,
+        title: 'Lake Taupō → Wellington',
+        driveTime: '~4 hrs 45 mins',
+        distance: '375 km',
+        base: 'Wellington',
+        nightLabel: 'Return to Wellington',
+        badgeColor: 'bg-slate-200 text-slate-800',
+        highlights: [
+          'Follow the eastern shore of Lake Taupō south to Tūrangi.',
+          'Drive across the dramatic volcanic Desert Road (SH1) past Mount Ruapehu and Tongariro National Park.',
+          'Arrive back in Wellington by mid-to-late afternoon.'
+        ]
+      }
+    ];
+
+    // 3. Curated 2-Bedroom / 2-Separate-Room Accommodation Comparison Data (No 1-Bed, No Hostels, No Campsites, No Rotorua/Martinborough Motels)
+    const accommodations = [
+      {
+        hub: 'Martinborough',
+        filterKey: 'Martinborough',
+        nights: 'Night 1 (1 Night)',
+        accent: 'border-l-purple-600',
+        badge: 'bg-purple-100 text-purple-800',
+        advisory: '1-Night Stay Advisory: Watch out for 2-night minimums and steep cleaning fees on Martinborough Airbnbs for single nights—booking a boutique hotel or 2-bedroom resort villa avoids minimum-stay friction.',
+        properties: [
+          {
+            name: 'The Martinborough Hotel (2 Separate Rooms)',
+            type: '1882 Heritage Boutique Hotel • Memorial Square',
+            price2Bed: null,
+            customRateText: '~£200–£230',
+            priceLabel: '/night (~£100–£115/room • 2 rooms)',
+            url: 'https://www.martinboroughhotel.co.nz/',
+            note: 'Iconic 1882 heritage boutique hotel right on Memorial Square with Union Square Bistro downstairs—zero cleaning fees, easy 1-night bookings, and walkable to wineries.'
+          },
+          {
+            name: 'Parehua Resort (2-Bedroom Woodland Villa / 2 Cottages)',
+            type: 'Country Estate Hotel & Resort',
+            price2Bed: null,
+            customRateText: '~£150–£250',
+            priceLabel: '/night (depending on unit)',
+            url: 'https://www.parehuaresort.co.nz/',
+            note: 'Country estate hotel/resort with heated pool, tennis court, and York Bistro. Dedicated 2-Bedroom Woodland Villas feature a full kitchen, 2 bathrooms, and private hot tub.'
+          },
+          {
+            name: 'Martinborough 2-Bedroom Airbnbs & Village Cottages',
+            type: 'Walkable 2-Bedroom Holiday Homes (Airbnb Search)',
+            price2Bed: null,
+            customRateText: '~£135–£160',
+            priceLabel: '/night (NZ$300–$350 before fees)',
+            url: 'https://www.airbnb.co.nz/martinborough-new-zealand/stays',
+            note: 'Walkable 2-bedroom cottages & apartments (e.g., The Little White Bach, Cloud 9 on Tuscan, Apartment Sauvignon). Best value if a 1-night midweek slot is open with low cleaning fees.'
+          }
+        ]
+      },
+      {
+        hub: 'Napier',
+        filterKey: 'Napier',
+        nights: 'Night 2 (1 Night)',
+        accent: 'border-l-amber-500',
+        badge: 'bg-amber-100 text-amber-800',
+        properties: [
+          {
+            name: 'Art Deco Escape – Inner City Apartment Napier (Vrbo Shortlist)',
+            type: '2-Bedroom / 1-Bath Holiday Apartment',
+            price2Bed: 135.5,
+            priceLabel: '/night (£271 total • 2n)',
+            url: 'https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-b895-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false',
+            note: 'Shortlisted 2-bedroom Napier South apartment with balcony, AC & washer (Jan 26–28 quote).'
+          },
+          {
+            name: 'Napier Airbnb Listing #1814128436180410481 (Shortlist)',
+            type: 'Airbnb 1-Night Benchmark',
+            price2Bed: null,
+            customRateText: '1-Night Check',
+            priceLabel: 'Jan 21–22 (higher fee/night)',
+            url: 'https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000',
+            note: '1-night check in Napier; single-night Airbnb bookings carry steeper per-night cleaning fee overhead.'
+          },
+          {
+            name: 'Fountain Court Motel (2 Separate Rooms)',
+            type: 'Central Motel Benchmark',
+            price2Bed: 110,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://fountaincourt.co.nz/',
+            note: 'Two private en-suite rooms on Hastings St with outdoor pool & free parking—zero cleaning fees.'
+          },
+          {
+            name: 'The Rocks Motel (2 Separate Rooms)',
+            type: 'Estuary Waterfront Motel Benchmark',
+            price2Bed: 132,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://therocksmotel.co.nz/',
+            note: 'Two private waterfront studios with kitchenettes in Ahuriri/Westshore overlooking the estuary.'
+          },
+          {
+            name: 'Albatross Motel (2-Bedroom Family Unit)',
+            type: '2-Bedroom Motel Apartment Benchmark',
+            price2Bed: 135,
+            priceLabel: '/night (2-bed unit)',
+            url: 'https://www.albatrossmotel.co.nz/',
+            note: 'Self-contained 2-bedroom configuration with outdoor pool and no Airbnb/Vrbo cleaning fees.'
+          }
+        ]
+      },
+      {
+        hub: 'Rotorua',
+        filterKey: 'Rotorua',
+        nights: 'Nights 3–4 (2 Nights)',
+        accent: 'border-l-emerald-600',
+        badge: 'bg-emerald-100 text-emerald-800',
+        properties: [
+          {
+            name: 'Urban Lounge Sleepery Rotorua, SureStay Collection (2 Separate Rooms)',
+            type: 'SureStay Collection Private Hotel (2 Rooms)',
+            price2Bed: 92,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://uhotelgroup.com/rotorua/urban-lounge-sleepery-rotorua/',
+            note: 'Sharpest two-room hotel value on the entire loop—two modern private hotel rooms steps from the lakefront and Eat Streat.'
+          },
+          {
+            name: 'Rotorua 2-Bedroom Airbnb & Bookabach Holiday Homes',
+            type: 'Entire 2-Bedroom Holiday Home / Apartment Search',
+            price2Bed: 135,
+            priceLabel: '/night (est. £120–£155 all-in)',
+            url: 'https://www.airbnb.co.uk/s/Rotorua--New-Zealand/homes?adults=2&min_bedrooms=2&room_types%5B%5D=Entire%20home%2Fapt',
+            note: 'Dedicated 2-bedroom entire homes and apartments around central Rotorua, Lynmore (near the Redwoods), and lakefront suburbs—avoiding motels entirely.'
+          }
+        ]
+      },
+      {
+        hub: 'Tauranga / Mount Maunganui',
+        filterKey: 'Tauranga',
+        nights: 'Optional Bay of Plenty Stopover',
+        accent: 'border-l-teal-600',
+        badge: 'bg-teal-100 text-teal-800',
+        properties: [
+          {
+            name: 'Hotel On Devonport (2 Separate Rooms)',
+            type: 'Boutique Downtown Hotel (2 Rooms)',
+            price2Bed: 134,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://www.hotelondevonport.net.nz/',
+            note: 'Two private hotel rooms with balconies near the harbour waterfront, easy access over the bridge to Mount Maunganui.'
+          },
+          {
+            name: 'Blue Haven Motel (2 Rooms / 2-Bed Apartment)',
+            type: 'Coastal Motel Benchmark',
+            price2Bed: 138,
+            priceLabel: '/night (2 rooms / 2-bed)',
+            url: 'https://www.bluehaven.co.nz/',
+            note: 'Private self-contained units on the Mount Maunganui/Bayfair side with kitchenettes and free parking.'
+          }
+        ]
+      },
+      {
+        hub: 'Coromandel Peninsula',
+        filterKey: 'Coromandel',
+        nights: 'Nights 5–6 (2 Nights)',
+        accent: 'border-l-sky-600',
+        badge: 'bg-sky-100 text-sky-800',
+        properties: [
+          {
+            name: 'Close to Beach & Near Cathedral Cove and Hot Water Beach (Bookabach Shortlist)',
+            type: '2+ Bedroom Holiday Home',
+            price2Bed: 127.5,
+            priceLabel: '/night (NZ$612 / ~£255 • 2n)',
+            url: 'https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false',
+            note: 'Shortlisted 2+ bedroom home near Cathedral Cove & Hot Water Beach (Jan 30 – Feb 1)—beats two motel rooms over Auckland Anniversary weekend.'
+          },
+          {
+            name: 'Whiti City Studio – Whitianga (Airbnb Shortlist)',
+            type: '2-Bedroom Entire Guesthouse',
+            price2Bed: 138,
+            priceLabel: '/night (est. ~£130–£145 + fees • Feb 1–3)',
+            url: 'https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e',
+            note: 'Shortlisted 2-bedroom guesthouse in Whitianga (Feb 1–3) with full kitchen, AC, and Hot Water Beach spades included.'
+          },
+          {
+            name: 'Hush Boutique Accommodation (2 Separate Rooms)',
+            type: 'Boutique Bush Lodge Benchmark',
+            price2Bed: 148,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://www.hushaccommodation.co.nz/',
+            note: 'Two private en-suite rooms/studios set in native bush near Coromandel Town.'
+          },
+          {
+            name: 'Mermaid Waterways (2 Separate Rooms)',
+            type: 'Waterfront Property Benchmark (Whitianga)',
+            price2Bed: 154,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://www.booking.com/hotel/nz/mermaid-waterways.en-gb.html',
+            note: 'Two canal-front private rooms in Whitianga with zero holiday-home cleaning fees.'
+          },
+          {
+            name: 'Blue Marlin Apartments (2-Bedroom Apartment)',
+            type: 'Serviced Apartments Benchmark',
+            price2Bed: 165,
+            priceLabel: '/night (2-bed apartment)',
+            url: 'https://www.bluemarlinapartments.co.nz/',
+            note: 'Self-contained 2-bedroom apartment with full kitchen and sea-view balcony in central Whitianga.'
+          }
+        ]
+      },
+      {
+        hub: 'Taupō',
+        filterKey: 'Taupō',
+        nights: 'Night 7 (1 Night)',
+        accent: 'border-l-indigo-600',
+        badge: 'bg-indigo-100 text-indigo-800',
+        properties: [
+          {
+            name: 'Taupō Airbnb Listing #18044500 (Shortlist)',
+            type: 'Airbnb 2-Night Benchmark',
+            price2Bed: 174,
+            priceLabel: '/night (£348 total • 2n)',
+            url: 'https://www.airbnb.co.uk/rooms/18044500?adults=2&check_in=2027-01-26&check_out=2027-01-28&search_mode=regular_search&source_impression_id=p3_b1454d89-77dc-4e01-814e-ee562a102355_3bab9bdc-2c50-4363-bc10-fa7bbb0f549c_0_18044500_2&previous_page_section_name=1000&federated_search_id=b1454d89-77dc-4e01-814e-ee562a102355',
+            note: 'Shortlisted Taupō Airbnb quoted at £348 total for 2 nights (Jan 26–28).'
+          },
+          {
+            name: 'Marigold Cottage – Includes Bikes & Kayaks (Airbnb Shortlist)',
+            type: '2-Bedroom Entire Home + Hot Tub',
+            price2Bed: 250,
+            priceLabel: '/night (£250 • 1n)',
+            url: 'https://www.airbnb.co.uk/rooms/47393608?adults=2&check_in=2027-01-26&check_out=2027-01-28&search_mode=regular_search&source_impression_id=p3_b1454d89-77dc-4e01-814e-ee562a102355_3bab9bdc-2c50-4363-bc10-fa7bbb0f549c_0_47393608_5&previous_page_section_name=1000&federated_search_id=b1454d89-77dc-4e01-814e-ee562a102355',
+            note: 'Shortlisted 2-bedroom cottage with private outdoor hot tub, 2 kayaks & 2 cruiser bikes.'
+          },
+          {
+            name: 'Tui Oaks Motel (2 Separate Rooms)',
+            type: 'Lakefront Motel Benchmark',
+            price2Bed: 116,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://www.tuioaks.co.nz/',
+            note: 'Two private en-suite lakefront rooms right along Lake Terrace—best value if staying just 1 night.'
+          },
+          {
+            name: 'The Lake Motel (2-Bedroom / 2 Units)',
+            type: 'Self-Contained Motel Benchmark',
+            price2Bed: 130,
+            priceLabel: '/night (2 units / 2-bed)',
+            url: 'https://www.thelakemotel.co.nz/',
+            note: 'Self-contained multi-room units with private kitchenettes and garden courtyard near town.'
+          },
+          {
+            name: 'Mountain View Motel (2 Separate Rooms)',
+            type: 'Central Taupō Motel Benchmark',
+            price2Bed: 142,
+            priceLabel: '/night (2 separate rooms)',
+            url: 'https://www.mountainviewmotel.co.nz/',
+            note: 'Quiet, private two-room setup with free parking and kitchenettes.'
+          }
+        ]
+      }
+    ];
+
+    // State
+    let currentFilter = 'all';
+
+    // Render User's Shortlisted Stays Cards
+    function renderShortlist() {
+      const grid = document.getElementById('shortlistGrid');
+      const filtered = currentFilter === 'all'
+        ? shortlistedStays
+        : shortlistedStays.filter(s => s.hub === currentFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-xl bg-nz-sand/70 border border-slate-200/80 p-4 text-xs sm:text-sm text-slate-600">
+            No Airbnb, Vrbo, or Bookabach listing shortlisted for <strong>${currentFilter}</strong> yet—see the 2-separate-room hotel/motel benchmarks for ${currentFilter} below.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(stay => `
+        <article class="rounded-2xl border border-slate-200/90 bg-nz-sand/40 p-4 sm:p-5 flex flex-col justify-between hover:border-nz-teal/50 transition">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-900 text-white">${stay.hub}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${stay.platformBadge}">${stay.platform}</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${stay.highlightColor}">${stay.highlightTag}</span>
+            </div>
+
+            <a href="${stay.url}" target="_blank" rel="noopener noreferrer"
+               class="font-display font-bold text-base text-slate-900 hover:text-nz-teal underline decoration-slate-300 hover:decoration-nz-teal underline-offset-2 transition block leading-snug">
+              ${stay.title}
+            </a>
+
+            <div class="text-xs font-medium text-slate-500 mt-1.5">
+              ${stay.dates}
+            </div>
+
+            <div class="mt-3 p-3 rounded-xl bg-white border border-slate-200/80 flex items-baseline justify-between gap-2">
+              <span class="font-display font-extrabold text-lg text-nz-teal">${stay.totalPrice}</span>
+              <span class="text-xs font-semibold text-slate-600">${stay.perNight}</span>
+            </div>
+
+            <p class="text-xs text-slate-600 mt-3 leading-relaxed">
+              ${stay.note}
+            </p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-200/70 flex items-center justify-end">
+            <a href="${stay.url}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-nz-teal hover:bg-nz-tealDark text-white text-xs font-semibold shadow-2xs transition">
+              <span>Open ${stay.platform} Listing</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Render Day-by-Day Itinerary Cards
+    function renderItinerary() {
+      const container = document.getElementById('itineraryList');
+      const filtered = currentFilter === 'all'
+        ? itineraryDays
+        : itineraryDays.filter(d => d.base === currentFilter || d.secondaryHub === currentFilter);
+
+      container.innerHTML = filtered.map(item => `
+        <article data-day="${item.day}"
+          class="day-card bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200/80 hover:border-nz-teal/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-xl bg-nz-teal text-white font-display font-bold text-sm flex items-center justify-center shadow-sm shrink-0">
+                  D${item.day}
+                </span>
+                <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg leading-tight">
+                  ${item.title}
+                </h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${item.badgeColor}">
+                ${item.nightLabel}
+              </span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 text-xs font-medium text-slate-500 mb-3 pl-10">
+              <span class="inline-flex items-center gap-1">
+                <svg class="w-3.5 h-3.5 text-nz-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                ${item.driveTime}
+              </span>
+              <span>•</span>
+              <span>${item.distance}</span>
+            </div>
+
+            <ul class="space-y-1.5 pl-10 text-xs sm:text-sm text-slate-600">
+              ${item.highlights.map(h => `
+                <li class="flex items-start gap-2">
+                  <span class="text-nz-fern font-bold mt-0.5">•</span>
+                  <span>${h}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Render 2-Bedroom / Two-Room Accommodation Cards
+    function renderAccommodations() {
+      const grid = document.getElementById('accommodationGrid');
+      const filtered = currentFilter === 'all'
+        ? accommodations
+        : accommodations.filter(group => group.filterKey === currentFilter);
+
+      grid.innerHTML = filtered.map(group => `
+        <div class="rounded-2xl border border-slate-200/90 border-l-4 ${group.accent} bg-nz-sand/40 p-4 sm:p-5 flex flex-col justify-between space-y-3.5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="font-display font-bold text-lg text-slate-900">${group.hub}</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${group.badge}">${group.nights}</span>
+            </div>
+
+            ${group.advisory ? `
+              <div class="mb-3 p-3 rounded-xl bg-purple-50 border border-purple-200/80 text-xs text-purple-900 leading-relaxed">
+                <strong>Note:</strong> ${group.advisory}
+              </div>
+            ` : ''}
+
+            <div class="space-y-2.5">
+              ${group.properties.map(prop => {
+                const priceDisplay = prop.price2Bed !== null
+                  ? `~£${prop.price2Bed}`
+                  : prop.customRateText;
+                return `
+                  <div class="bg-white rounded-xl p-3.5 border border-slate-200/80 shadow-2xs hover:border-nz-teal/50 transition">
+                    <div class="flex items-start justify-between gap-2">
+                      <div>
+                        <a href="${prop.url}" target="_blank" rel="noopener noreferrer"
+                           class="font-display font-bold text-sm text-slate-900 hover:text-nz-teal underline decoration-slate-300 hover:decoration-nz-teal underline-offset-2 transition">
+                          ${prop.name}
+                        </a>
+                        <div class="text-[11px] font-medium text-slate-500 mt-0.5">${prop.type}</div>
+                      </div>
+                      <div class="text-right shrink-0">
+                        <span class="font-display font-extrabold text-sm sm:text-base text-nz-teal">${priceDisplay}</span>
+                        <span class="block text-[10px] text-slate-500">${prop.priceLabel}</span>
+                      </div>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${prop.note}</p>
+                    <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center justify-end">
+                      <a href="${prop.url}" target="_blank" rel="noopener noreferrer"
+                         class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-teal-50 hover:bg-nz-teal text-nz-teal hover:text-white text-[11px] font-semibold transition">
+                        <span>Visit Website / Check Rates</span>
+                        <span aria-hidden="true">↗</span>
+                      </a>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Event Listeners
+    document.addEventListener('DOMContentLoaded', () => {
+      renderShortlist();
+      renderItinerary();
+      renderAccommodations();
+
+      // Global Hub Filter Buttons
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.filter-btn').forEach(b => {
+            b.classList.remove('active', 'bg-nz-teal', 'text-white');
+            b.classList.add('bg-slate-100', 'text-slate-700');
+          });
+          btn.classList.add('active', 'bg-nz-teal', 'text-white');
+          btn.classList.remove('bg-slate-100', 'text-slate-700');
+
+          currentFilter = btn.dataset.filter;
+          renderShortlist();
+          renderItinerary();
+          renderAccommodations();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
