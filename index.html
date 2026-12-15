@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>North Island NZ Road Trip — 26 Jan – 1 Feb 2027</title>
+  <title>NZ North Island One-Way Road Trip (19–26 Jan 2027)</title>
 
-  <!-- Google Fonts: Inter & Playfair Display (with clean system fallbacks) -->
+  <!-- Google Fonts: Inter & Fraunces -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,16 +18,22 @@
         extend: {
           fontFamily: {
             sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
-            serif: ['Playfair Display', 'Georgia', 'Times New Roman', 'serif'],
+            serif: ['Fraunces', 'Georgia', 'Times New Roman', 'serif'],
           },
           colors: {
-            canvas: '#faf9f6',
+            canvas: '#FAF9F6',
             forest: {
-              900: '#1b4332',
-              800: '#235340',
-              700: '#2d6a4f',
-              100: '#e6f2ec',
-              50: '#f2f8f5',
+              900: '#134E4A',
+              800: '#115E59',
+              700: '#0F766E',
+              100: '#CCFBF1',
+              50: '#F0FDFA',
+            },
+            amberwarm: {
+              700: '#B45309',
+              600: '#D97706',
+              100: '#FEF3C7',
+              50: '#FFFBEB',
             }
           }
         }
@@ -37,8 +43,8 @@
 
   <style>
     body {
-      background-color: #faf9f6;
-      color: #1e293b;
+      background-color: #FAF9F6;
+      color: #1E293B;
     }
 
     ::-webkit-scrollbar {
@@ -46,26 +52,26 @@
       height: 6px;
     }
     ::-webkit-scrollbar-track {
-      background: #f1efe9;
+      background: #F1EFE9;
     }
     ::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
+      background: #CBD5E1;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #2d6a4f;
+      background: #134E4A;
     }
 
-    /* Print / Save as PDF rules */
+    /* Clean Print / Save as PDF Stylesheet */
     @media print {
       body {
-        background-color: #ffffff !important;
-        color: #0f172a !important;
-        font-size: 10.5pt;
+        background-color: #FFFFFF !important;
+        color: #0F172A !important;
+        font-size: 9.5pt;
       }
       header {
-        background: #1b4332 !important;
-        color: #ffffff !important;
+        background: #0F172A !important;
+        color: #FFFFFF !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
@@ -79,40 +85,37 @@
       .print-shadow-none {
         box-shadow: none !important;
       }
+      table {
+        font-size: 8.5pt !important;
+      }
     }
   </style>
 </head>
 <body class="antialiased selection:bg-forest-900 selection:text-white">
 
-  <!-- 1. HEADER & TOP-LEVEL ROUTE SWITCHER -->
-  <header class="bg-gradient-to-br from-forest-900 via-forest-800 to-forest-700 text-white border-b border-forest-900/20">
+  <!-- TOP EDITORIAL HEADER -->
+  <header class="bg-gradient-to-br from-slate-900 via-[#113D3A] to-forest-900 text-white border-b border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
       <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-5">
         <div class="max-w-3xl">
-          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold uppercase tracking-widest text-emerald-100 mb-3">
-            <span>Aotearoa &middot; North Island</span>
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold uppercase tracking-widest text-amber-200 mb-3">
+            <span>Tue 19 &ndash; Tue 26 Jan 2027</span>
             <span>&middot;</span>
-            <span>26 Jan – 1 Feb 2027 (6 Nights / 7 Days)</span>
-            <span>&middot;</span>
-            <span>2 Adults &middot; 2-Bedroom Setup</span>
+            <span>2-Bedroom Holiday Homes, Private Villas &amp; 2-Room Hotels</span>
           </div>
-          <h1 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold tracking-tight leading-tight">
-            North Island NZ Road Trip Planner
+          <h1 class="font-serif text-3xl sm:text-4xl lg:text-[2.55rem] font-bold tracking-tight leading-tight">
+            NZ North Island One-Way Road Trip (19&ndash;26 Jan 2027)
           </h1>
-          <p id="headerRouteSubtitle" class="mt-2.5 text-sm sm:text-base text-emerald-50/90 font-medium tracking-wide">
-            Option A: Wellington &rarr; Rotorua &rarr; Coromandel &rarr; Rotorua &rarr; Martinborough &rarr; Napier &rarr; Wellington
+          <p class="mt-2.5 text-sm sm:text-base text-teal-50/90 font-medium leading-relaxed">
+            Queenstown &rarr; Auckland &rarr; Coromandel &rarr; Rotorua &rarr; Napier &rarr; Martinborough &rarr; Wellington &bull; Tue 19 &ndash; Tue 26 Jan 2027 &bull; 7 Nights / 8 Days
           </p>
         </div>
 
-        <!-- Header Action Buttons -->
-        <div class="no-print flex flex-wrap items-center gap-2.5 shrink-0">
-          <button type="button" id="toggleCompareBtn" aria-expanded="false"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white text-xs sm:text-sm font-semibold backdrop-blur-sm transition cursor-pointer">
-            <span>Compare Options</span>
-          </button>
+        <!-- Print / Save PDF Button -->
+        <div class="no-print shrink-0">
           <button type="button" onclick="window.print()"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-forest-900 hover:bg-emerald-50 text-xs sm:text-sm font-semibold shadow-xs transition cursor-pointer">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-slate-900 hover:bg-amber-50 text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-forest-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
             </svg>
             <span>Print / Save PDF</span>
@@ -120,836 +123,1422 @@
         </div>
       </div>
 
-      <!-- PROMINENT 2-TAB ROUTE SWITCHER -->
-      <div class="mt-7 no-print" role="tablist" aria-label="Select Road Trip Route Option">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-black/20 p-1.5 rounded-2xl border border-white/15">
-          <button type="button" role="tab" id="tabBtnA" data-route="A" aria-selected="true"
-            class="route-tab text-left px-4 py-3.5 rounded-xl transition cursor-pointer bg-white text-forest-900 shadow-sm">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Option A &middot; Drive Only</span>
-              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-900">~1,650 km</span>
-            </div>
-            <div class="font-serif text-lg font-bold mt-0.5">Wellington Loop (Own / Local Car)</div>
-            <div class="text-xs text-slate-600 mt-0.5">WLG &rarr; Rotorua &rarr; Coromandel &rarr; Rotorua &rarr; Martinborough &rarr; Napier &rarr; WLG</div>
-          </button>
-
-          <button type="button" role="tab" id="tabBtnB" data-route="B" aria-selected="false"
-            class="route-tab text-left px-4 py-3.5 rounded-xl transition cursor-pointer bg-transparent text-white/90 hover:bg-white/10">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-200">Option B &middot; Fly &amp; Drive One-Way</span>
-              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-300 text-slate-900">Saves ~7 hrs!</span>
-            </div>
-            <div class="font-serif text-lg font-bold mt-0.5">Fly to Auckland &amp; Drive South</div>
-            <div class="text-xs text-emerald-100/85 mt-0.5">Fly WLG&rarr;AKL &rarr; Coromandel &rarr; Rotorua &rarr; Napier &rarr; Martinborough &rarr; WLG</div>
-          </button>
+      <!-- SUMMARY KPI BADGES -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-7">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div class="text-[11px] uppercase tracking-wider text-amber-200 font-semibold">Duration</div>
+          <div class="font-serif text-lg sm:text-xl font-bold mt-1">7 Nights / 8 Days</div>
+          <div class="text-xs text-teal-100/85 mt-0.5">Tue 19 &ndash; Tue 26 Jan 2027</div>
         </div>
-      </div>
-
-      <!-- DYNAMIC SUMMARY STATS BAR (4 CARDS) -->
-      <div id="summaryStatsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mt-6">
-        <!-- Populated dynamically by JS based on active tab -->
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div class="text-[11px] uppercase tracking-wider text-amber-200 font-semibold">Distance</div>
+          <div class="font-serif text-lg sm:text-xl font-bold mt-1">~1,100 km One-Way</div>
+          <div class="text-xs text-teal-100/85 mt-0.5">Direct ZQN &rarr; AKL + southbound drive</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div class="text-[11px] uppercase tracking-wider text-amber-200 font-semibold">Accommodation</div>
+          <div class="font-serif text-lg sm:text-xl font-bold mt-1">2-Bed / 2-Room Private Stays</div>
+          <div class="text-xs text-teal-100/85 mt-0.5">Holiday homes, villas &amp; 2-room hotels</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div class="text-[11px] uppercase tracking-wider text-amber-200 font-semibold">Exploration</div>
+          <div class="font-serif text-lg sm:text-xl font-bold mt-1">6 Activity Hubs</div>
+          <div class="text-xs text-teal-100/85 mt-0.5">Hikes, vineyards, breweries &amp; Hobbiton</div>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- COLLAPSIBLE SIDE-BY-SIDE COMPARE OPTIONS STRIP -->
-  <section id="comparePanel" class="hidden bg-white border-b border-slate-200 shadow-xs">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-      <div class="flex items-center justify-between gap-3 mb-4">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">At-a-Glance Comparison</p>
-          <h2 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">Option A vs. Option B (26 Jan – 1 Feb 2027)</h2>
-        </div>
-        <button type="button" id="closeCompareBtn" class="text-xs font-semibold text-slate-500 hover:text-slate-900 px-3 py-1.5 rounded-lg border border-slate-200 cursor-pointer">
-          Hide
+  <!-- PROMINENT TOP-LEVEL TAB SWITCHER -->
+  <div class="bg-white border-b border-slate-200 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap gap-2 py-3" role="tablist" aria-label="Itinerary Views">
+        <button type="button" id="tabBtnRoute" role="tab" aria-selected="true" aria-controls="tabRoute"
+          onclick="switchTab('route')"
+          class="tab-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer bg-forest-900 text-white shadow-xs">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+          </svg>
+          <span>Route, Schedule &amp; Stays</span>
+        </button>
+        <button type="button" id="tabBtnActivities" role="tab" aria-selected="false" aria-controls="tabActivities"
+          onclick="switchTab('activities')"
+          class="tab-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18L14 6l-4 7-3-4-4 11z" />
+          </svg>
+          <span>Hikes, Vineyards &amp; Breweries</span>
+          <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900">6 Steps</span>
         </button>
       </div>
-      <div class="overflow-x-auto">
-        <table class="w-full text-left border-collapse min-w-[680px] text-xs sm:text-sm">
-          <thead>
-            <tr class="bg-forest-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-forest-900">
-              <th class="py-3 px-4">Factor</th>
-              <th class="py-3 px-4">Option A — Wellington Loop (Drive Only)</th>
-              <th class="py-3 px-4">Option B — Fly to Auckland &amp; Drive South</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-slate-100">
-            <tr>
-              <td class="py-3 px-4 font-semibold text-slate-900">Driving Distance &amp; Time</td>
-              <td class="py-3 px-4 text-slate-700">~1,650 km &middot; ~20–21 hrs base driving</td>
-              <td class="py-3 px-4 font-semibold text-forest-700">~1,000 km &middot; ~13.5 hrs base (Saves ~650 km &amp; ~7 hrs)</td>
-            </tr>
-            <tr>
-              <td class="py-3 px-4 font-semibold text-slate-900">Flights &amp; Vehicle</td>
-              <td class="py-3 px-4 text-slate-700">Own / local car from Wellington (no flights or drop-off fees)</td>
-              <td class="py-3 px-4 text-slate-700">1-hr WLG&rarr;AKL flight (~£60–£110 pp) + one-way AKL&rarr;WLG rental</td>
-            </tr>
-            <tr>
-              <td class="py-3 px-4 font-semibold text-slate-900">Auckland Anniversary (Mon 1 Feb)</td>
-              <td class="py-3 px-4 text-slate-700">Coromandel Wed 27 – Fri 29 Jan (ahead of Fri/Sat rush)</td>
-              <td class="py-3 px-4 font-semibold text-forest-700">Coromandel Tue 26 – Thu 28 Jan (completely ahead of rush)</td>
-            </tr>
-            <tr>
-              <td class="py-3 px-4 font-semibold text-slate-900">Rotorua Stay Structure</td>
-              <td class="py-3 px-4 text-slate-700">Split stay: 1n Tue 26 + 1n Fri 29 (2 check-ins)</td>
-              <td class="py-3 px-4 font-semibold text-forest-700">2 consecutive nights: Thu 28 – Sat 30 Jan (1 check-in)</td>
-            </tr>
-            <tr>
-              <td class="py-3 px-4 font-semibold text-slate-900">Martinborough Night</td>
-              <td class="py-3 px-4 text-amber-800">Saturday 30 Jan (high demand; many Airbnbs have 2-night minimums)</td>
-              <td class="py-3 px-4 font-semibold text-forest-700">Sunday 31 Jan (easy 1-night booking + 1h 15m Mon drive to WLG)</td>
-            </tr>
-            <tr>
-              <td class="py-3 px-4 font-semibold text-slate-900">Est. 2-Bed Accommodation</td>
-              <td class="py-3 px-4 text-slate-700">~£780–£1,050 total (~£390–£525 pp)</td>
-              <td class="py-3 px-4 text-slate-700">~£780–£1,050 total (~£390–£525 pp)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
     </div>
-  </section>
+  </div>
 
-  <!-- 2. STICKY UNIFIED HUB FILTER BAR (DYNAMIC PER TAB) -->
-  <nav aria-label="Filter trip by hub" class="sticky top-0 z-30 bg-canvas/95 backdrop-blur-md border-b border-slate-200/90 no-print">
+  <!-- STICKY UNIFIED HUB FILTER BAR (FILTERS BOTH TABS SIMULTANEOUSLY) -->
+  <nav aria-label="Unified hub filter" class="sticky top-0 z-30 bg-canvas/95 backdrop-blur-md border-b border-slate-200/90 no-print">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-      <div class="flex flex-col sm:flex-row sm:items-center gap-2.5">
-        <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900 shrink-0">Filter Active Route:</span>
+      <div class="flex flex-col gap-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Unified Hub Filter</span>
+            <span class="text-[11px] text-slate-400 hidden sm:inline">&middot; Synced across both tabs</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="filterStatus" class="text-xs font-semibold text-amberwarm-700 bg-amberwarm-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
+              Showing all 6 hubs
+            </span>
+            <button type="button" id="resetFilterBtn" onclick="resetAllFilters()"
+              class="hidden text-xs font-semibold text-slate-600 hover:text-forest-900 underline underline-offset-2 cursor-pointer">
+              Reset
+            </button>
+          </div>
+        </div>
+
         <div id="hubFilters" class="flex flex-wrap gap-2">
-          <!-- Dynamically populated for Option A or Option B -->
+          <button type="button" data-hub-filter="all" data-label="All Hubs"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-forest-900 text-white shadow-xs">
+            All Hubs
+          </button>
+          <button type="button" data-hub-filter="auckland" data-label="Auckland (Tue 19)"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900">
+            Auckland (Tue 19)
+          </button>
+          <button type="button" data-hub-filter="coromandel" data-label="Coromandel (Wed 20–Fri 22)"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900">
+            Coromandel (Wed 20&ndash;Fri 22)
+          </button>
+          <button type="button" data-hub-filter="tauranga" data-label="Tauranga (Fri 22 Stop)"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900">
+            Tauranga (Fri 22 Stop)
+          </button>
+          <button type="button" data-hub-filter="rotorua" data-label="Rotorua (Fri 22–Sun 24)"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900">
+            Rotorua (Fri 22&ndash;Sun 24)
+          </button>
+          <button type="button" data-hub-filter="napier" data-label="Napier (Sun 24–Mon 25)"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900">
+            Napier (Sun 24&ndash;Mon 25)
+          </button>
+          <button type="button" data-hub-filter="martinborough" data-label="Martinborough (Mon 25–Tue 26)"
+            class="hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900">
+            Martinborough (Mon 25&ndash;Tue 26)
+          </button>
         </div>
       </div>
     </div>
   </nav>
 
-  <!-- MAIN EDITORIAL CONTENT -->
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-12">
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
 
-    <!-- OPTION B HIGHLIGHT CALLOUT (Visible only when Option B is active) -->
-    <section id="optionBHighlight" class="hidden bg-forest-50 border border-forest-900/20 rounded-2xl p-5 sm:p-6 print-break-avoid">
-      <div class="flex flex-col sm:flex-row sm:items-start gap-4">
-        <div class="shrink-0 w-10 h-10 rounded-xl bg-forest-900 text-white flex items-center justify-center font-serif font-bold text-lg">
-          B
+    <!-- =================================================================== -->
+    <!-- TAB 1: ROUTE, SCHEDULE & STAYS                                      -->
+    <!-- =================================================================== -->
+    <div id="tabRoute" role="tabpanel" aria-labelledby="tabBtnRoute" class="space-y-12">
+
+      <!-- 1. DAY 1 FLIGHT, CAR HIRE & PUBLIC HOLIDAY ALERTS -->
+      <section class="space-y-4 print-break-avoid">
+        <div class="border-b border-slate-200 pb-3">
+          <p class="text-[11px] font-bold uppercase tracking-widest text-amberwarm-700">Section 01 &middot; Logistics &amp; Timing</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Day 1 Flight, Car Hire &amp; Public Holiday Alerts</h2>
         </div>
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Why Option B Works Well</p>
-          <h2 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Zero Backtracking, 7 Hours Less Driving &amp; Easier Bookings</h2>
-          <p class="text-sm text-slate-700 mt-2 leading-relaxed">
-            Flying Wellington &rarr; Auckland cuts <strong>~650 km and ~7 hours of driving</strong> with zero backtracking; hits the <strong>Coromandel early mid-week (Tue–Thu)</strong> completely ahead of Auckland Anniversary weekend (Fri 29 Jan – Mon 1 Feb); gives <strong>2 consecutive nights in Rotorua</strong> (no split stay); puts <strong>Martinborough on Sunday night</strong> (much easier to book a 1-night stay without Saturday 2-night minimums); and finishes with a breezy <strong>1h 15m drive into Wellington</strong> on Monday.
-          </p>
-        </div>
-      </div>
-    </section>
 
-    <!-- 3. CHRONOLOGICAL DRIVING SCHEDULE & TRAVEL TIMES TABLE -->
-    <section id="scheduleSection" class="space-y-4 print-break-avoid">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Section 01 &middot; Route Logistics</p>
-          <h2 id="scheduleHeading" class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Chronological Driving Schedule &amp; Travel Times</h2>
-        </div>
-        <p class="text-xs text-slate-500">Includes realistic +15–20% NZ highway &amp; sightseeing buffers. No Taupō overnight stops.</p>
-      </div>
-
-      <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden print-shadow-none">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse min-w-[780px]">
-            <thead>
-              <tr class="bg-forest-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-forest-900">
-                <th class="py-3.5 px-4">Date &amp; Day</th>
-                <th class="py-3.5 px-4">Leg</th>
-                <th class="py-3.5 px-4">Distance</th>
-                <th class="py-3.5 px-4">Base Drive</th>
-                <th class="py-3.5 px-4">Buffered (+15–20%)</th>
-                <th class="py-3.5 px-4">Overnight</th>
-              </tr>
-            </thead>
-            <tbody id="scheduleTableBody" class="divide-y divide-slate-100 text-xs sm:text-sm">
-              <!-- Populated dynamically by JS -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. DAY-BY-DAY ITINERARY (2-COLUMN EDITORIAL GRID) -->
-    <section id="itinerarySection" class="space-y-4">
-      <div class="border-b border-slate-200 pb-3">
-        <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Section 02 &middot; Daily Plan</p>
-        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Day-by-Day Itinerary</h2>
-      </div>
-      <div id="itineraryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <!-- Populated dynamically by JS -->
-      </div>
-    </section>
-
-    <!-- 5. YOUR SHORTLISTED 2-BEDROOM HOLIDAY RENTALS (DYNAMIC TARGET DATES) -->
-    <section id="shortlistSection" class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Section 03 &middot; Saved 2-Bedroom Stays</p>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Your Shortlisted 2-Bedroom Holiday Rentals</h2>
-        </div>
-        <p class="text-xs text-slate-500">Target check-in/out badges update automatically when switching between Option A &amp; Option B.</p>
-      </div>
-
-      <div id="shortlistEmpty" class="hidden rounded-2xl bg-white border border-slate-200 p-5 text-sm text-slate-600">
-        No saved holiday rental shortlisted for this hub yet &mdash; see the curated 2-bedroom hotel and Airbnb benchmarks in Section 04 below.
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <!-- Shortlist 1: Coromandel Bookabach -->
-        <article data-hub="coromandel" class="filter-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Coromandel</span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-900">Bookabach</span>
-              </div>
-              <span class="text-xs font-semibold text-forest-700">NZ$612 (~£255 total / ~£128/n)</span>
-            </div>
-
-            <a href="https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false"
-               target="_blank" rel="noopener noreferrer"
-               class="font-serif text-xl font-bold text-slate-900 hover:text-forest-700 underline decoration-slate-300 hover:decoration-forest-700 underline-offset-4 transition block">
-              Bookabach &mdash; Thames-Coromandel 2-Bed Stay
-            </a>
-
-            <div class="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">
-              <span class="dynamic-date-badge" data-date-a="Target (Option A): Wed 27 – Fri 29 Jan 2027" data-date-b="Target (Option B): Tue 26 – Thu 28 Jan 2027">
-                Target (Option A): Wed 27 – Fri 29 Jan 2027
-              </span>
-            </div>
-
-            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-              Originally quoted NZ$612 (~£255 total / ~£128/night) over the holiday weekend. Shifting mid-week may unlock even better rates and availability.
-            </p>
-          </div>
-
-          <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
-            <a href="https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-700 text-white text-xs font-semibold transition">
-              <span>View Listing</span>
-              <span aria-hidden="true">&#8599;</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Shortlist 2: Coromandel Airbnb -->
-        <article data-hub="coromandel" class="filter-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Coromandel</span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-900">Airbnb</span>
-              </div>
-              <span class="text-xs font-semibold text-forest-700">~£130–£145/night</span>
-            </div>
-
-            <a href="https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e"
-               target="_blank" rel="noopener noreferrer"
-               class="font-serif text-xl font-bold text-slate-900 hover:text-forest-700 underline decoration-slate-300 hover:decoration-forest-700 underline-offset-4 transition block">
-              Airbnb &mdash; Whiti City Studio (Whitianga)
-            </a>
-
-            <div class="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">
-              <span class="dynamic-date-badge" data-date-a="Target (Option A): Wed 27 – Fri 29 Jan 2027" data-date-b="Target (Option B): Tue 26 – Thu 28 Jan 2027">
-                Target (Option A): Wed 27 – Fri 29 Jan 2027
-              </span>
-            </div>
-
-            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-              2-bedroom private guesthouse rated 4.62&#9733;, with full kitchen, AC, free driveway parking, and complimentary spades for Hot Water Beach.
-            </p>
-          </div>
-
-          <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
-            <a href="https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-700 text-white text-xs font-semibold transition">
-              <span>View Listing</span>
-              <span aria-hidden="true">&#8599;</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Shortlist 3: Napier Airbnb -->
-        <article data-hub="napier" class="filter-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Napier</span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-900">Airbnb</span>
-              </div>
-              <span class="text-xs font-semibold text-forest-700">1-Night Shortlist</span>
-            </div>
-
-            <a href="https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000"
-               target="_blank" rel="noopener noreferrer"
-               class="font-serif text-xl font-bold text-slate-900 hover:text-forest-700 underline decoration-slate-300 hover:decoration-forest-700 underline-offset-4 transition block">
-              Airbnb &mdash; Napier 2-Bed Shortlist
-            </a>
-
-            <div class="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">
-              <span class="dynamic-date-badge" data-date-a="Target (Option A): Sun 31 Jan – Mon 1 Feb 2027" data-date-b="Target (Option B): Sat 30 – Sun 31 Jan 2027">
-                Target (Option A): Sun 31 Jan – Mon 1 Feb 2027
-              </span>
-            </div>
-
-            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-              Saved 2-bedroom Napier Airbnb option. Compare total 1-night price (including cleaning fee) against two separate rooms at Fountain Court Motel (~£110).
-            </p>
-          </div>
-
-          <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
-            <a href="https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-700 text-white text-xs font-semibold transition">
-              <span>View Listing</span>
-              <span aria-hidden="true">&#8599;</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Shortlist 4: Napier Vrbo -->
-        <article data-hub="napier" class="filter-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Napier</span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-900">Vrbo</span>
-              </div>
-              <span class="text-xs font-semibold text-forest-700">£271 / 2n (~£136/n)</span>
-            </div>
-
-            <a href="https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-8955-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false"
-               target="_blank" rel="noopener noreferrer"
-               class="font-serif text-xl font-bold text-slate-900 hover:text-forest-700 underline decoration-slate-300 hover:decoration-forest-700 underline-offset-4 transition block">
-              Vrbo &mdash; Napier South 2-Bed Rental
-            </a>
-
-            <div class="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">
-              <span class="dynamic-date-badge" data-date-a="Target (Option A): Sun 31 Jan – Mon 1 Feb 2027" data-date-b="Target (Option B): Sat 30 – Sun 31 Jan 2027">
-                Target (Option A): Sun 31 Jan – Mon 1 Feb 2027
-              </span>
-            </div>
-
-            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-              Originally quoted £271 total for 2 nights (~£136/night) in Napier South. Confirm 1-night availability and all-in pricing on Vrbo.
-            </p>
-          </div>
-
-          <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
-            <a href="https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-8955-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-700 text-white text-xs font-semibold transition">
-              <span>View Listing</span>
-              <span aria-hidden="true">&#8599;</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 6. 2-BEDROOM & 2-SEPARATE-ROOM BENCHMARKS BY HUB -->
-    <section id="benchmarkSection" class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Section 04 &middot; 2-Bedroom / 2-Room Benchmarks</p>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Benchmark Stays by Hub</h2>
-        </div>
-        <p class="text-xs text-slate-500">No hostels, campsites, or 1-bed units. Strictly Hotels &amp; Airbnbs in Rotorua and Martinborough.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <!-- Rotorua Benchmark -->
-        <div data-hub="rotorua" class="filter-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-forest-700 p-5 sm:p-6 shadow-xs space-y-4 print-break-avoid print-shadow-none">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="font-serif text-xl font-bold text-slate-900">Rotorua <span class="text-sm font-sans font-normal text-slate-500">(Hotels &amp; Airbnbs Only)</span></h3>
-            <span class="dynamic-date-badge px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-900"
-              data-date-a="Tue 26 &amp; Fri 29 Jan" data-date-b="Thu 28 – Sat 30 Jan (2n)">
-              Tue 26 &amp; Fri 29 Jan
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <!-- Flight -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-forest-900 p-5 sm:p-6 shadow-xs print-shadow-none space-y-2.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-forest-50 border border-forest-900/15 text-xs font-bold text-forest-900">
+              &#9992; Direct Flight &middot; Tue 19 Jan 2027
             </span>
+            <h3 class="font-serif text-lg font-bold text-slate-900">Queenstown (ZQN) &rarr; Auckland (AKL)</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Non-stop ~1h 50m flight with <strong>Air New Zealand</strong> or <strong>Jetstar</strong>. Aim for a midday arrival into Auckland CBD near Fort Street so you have a relaxed, car-free afternoon to hop on the Devonport ferry.
+            </p>
           </div>
-          <div class="space-y-3">
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Urban+Lounge+Sleepery+Rotorua+SureStay+Collection" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Urban Lounge Sleepery Rotorua, SureStay Collection
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£92/night</span>
+
+          <!-- Smart Car Hire Tip -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-amberwarm-700 p-5 sm:p-6 shadow-xs print-shadow-none space-y-2.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-bold text-amberwarm-700">
+              &#128663; Smart Car Hire Tip
+            </span>
+            <h3 class="font-serif text-lg font-bold text-slate-900">Collect in Auckland City on Wed 20 Jan</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Skip the rental car on Day 1&mdash;take an <strong>Uber</strong> or <strong>SkyDrive</strong> bus into Auckland CBD for your car-free Devonport afternoon, then pick up your one-way rental car (<strong>Auckland City &rarr; Wellington</strong>) on Wednesday at ~09:30 to save a full day of car hire and CBD overnight parking.
+            </p>
+          </div>
+
+          <!-- Public Holiday Advantage -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-teal-600 p-5 sm:p-6 shadow-xs print-shadow-none space-y-2.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-teal-50 border border-teal-200 text-xs font-bold text-teal-900">
+              &#128197; Public Holiday Advantage
+            </span>
+            <h3 class="font-serif text-lg font-bold text-slate-900">Smart January Timing</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Completely avoids <strong>Auckland Anniversary Weekend (Mon 1 Feb)</strong> traffic on the Coromandel. Arrives in Martinborough on <strong>Mon 25 Jan (Wellington Anniversary Day)</strong> as weekend day-trippers depart; Tue 26 Jan return to Wellington dodges Monday return traffic.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. CHRONOLOGICAL DRIVING SCHEDULE & TRAVEL TIMES TABLE -->
+      <section id="scheduleSection" class="space-y-4 print-break-avoid">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Section 02 &middot; Travel Times</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Chronological Driving Schedule &amp; Travel Times</h2>
+          </div>
+          <p class="text-xs text-slate-500">Tue 19 &ndash; Tue 26 Jan 2027 &middot; Buffered times include stops and NZ road margins.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden print-shadow-none">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[900px]">
+              <thead>
+                <tr class="bg-forest-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-forest-900">
+                  <th class="py-3.5 px-4">Day &amp; Date</th>
+                  <th class="py-3.5 px-4">Route Leg</th>
+                  <th class="py-3.5 px-4">Distance</th>
+                  <th class="py-3.5 px-4">Base Drive</th>
+                  <th class="py-3.5 px-4">Buffered Time</th>
+                  <th class="py-3.5 px-4">Window / Notes</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-xs sm:text-sm">
+                <tr data-hub="auckland" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 1 &middot; Tue 19 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Fly ZQN &rarr; AKL (~1h 50m flight) &bull; Stay: Auckland CBD (1n)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">Flight</td>
+                  <td class="py-3.5 px-4 text-slate-400 whitespace-nowrap">&mdash;</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">Car-free afternoon</td>
+                  <td class="py-3.5 px-4 text-slate-600">Midday arrival; car-free afternoon in Devonport</td>
+                </tr>
+                <tr data-hub="coromandel" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 2 &middot; Wed 20 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Auckland CBD &rarr; Whitianga (Coromandel)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~195 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">2h 45m</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">~3h 15m</td>
+                  <td class="py-3.5 px-4 text-slate-600">Depart 09:30 &rarr; Arrive ~12:45</td>
+                </tr>
+                <tr data-hub="coromandel" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 3 &middot; Thu 21 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Coromandel Local (Whitianga, Hahei, Cathedral Cove, Hot Water Beach)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~75 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~1h 15m</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">~1h 30m local</td>
+                  <td class="py-3.5 px-4 text-slate-600">Full day exploring peninsula</td>
+                </tr>
+                <tr data-hub="tauranga rotorua" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 4 &middot; Fri 22 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Whitianga &rarr; Tauranga / Mt Maunganui (stop) &rarr; Rotorua (or via Hobbiton)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~245 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">3h 30m</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">~5h 30m incl. stop</td>
+                  <td class="py-3.5 px-4 text-slate-600">Depart 09:00 &rarr; Arrive Rotorua ~14:30 (+30m via Hobbiton)</td>
+                </tr>
+                <tr data-hub="rotorua" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 5 &middot; Sat 23 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Rotorua Local (Redwoods, Blue Lake, Geothermal, optional Hobbiton)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~40&ndash;140 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">Flexible</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">Full day exploring</td>
+                  <td class="py-3.5 px-4 text-slate-600">Stay: Rotorua (Night 2 of 2)</td>
+                </tr>
+                <tr data-hub="napier" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 6 &middot; Sun 24 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Rotorua &rarr; Napier (via SH5 &amp; quick Huka Falls leg-stretch)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~220 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">2h 50m</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">~3h 30m</td>
+                  <td class="py-3.5 px-4 text-slate-600">Depart 09:30 &rarr; Arrive ~13:00</td>
+                </tr>
+                <tr data-hub="martinborough" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 7 &middot; Mon 25 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Napier &rarr; Martinborough (via SH2 Wairarapa)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~275 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">3h 30m</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">~4h 00m</td>
+                  <td class="py-3.5 px-4 text-slate-600">Depart 10:00 &rarr; Arrive ~14:00 (Wellington Anniversary)</td>
+                </tr>
+                <tr data-hub="martinborough" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Day 8 &middot; Tue 26 Jan</td>
+                  <td class="py-3.5 px-4 font-medium text-slate-800">Martinborough &rarr; Wellington (via Cross Creek Rail Trail &amp; Remutaka Hill)</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">~85 km</td>
+                  <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">1h 20m</td>
+                  <td class="py-3.5 px-4 font-semibold text-forest-900 whitespace-nowrap">~2h 30m incl. walk</td>
+                  <td class="py-3.5 px-4 text-slate-600">Depart 10:00 &rarr; Arrive Wellington ~12:30</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. DAY-BY-DAY ITINERARY CARDS -->
+      <section class="space-y-4">
+        <div class="border-b border-slate-200 pb-3">
+          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Section 03 &middot; Daily Plan</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Day-by-Day Itinerary</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Day 1 -->
+          <article data-hub="auckland" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-amberwarm-700">Day 1 &middot; Tue 19 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Fly ZQN &rarr; AKL &amp; Devonport</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-100 text-indigo-900 shrink-0">Auckland (1n)</span>
               </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                2 separate private hotel rooms with zero cleaning fee &mdash; sharpest hotel value in central Rotorua.
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">Flight ~1h 50m &middot; Midday arrival into CBD near Fort Street</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Transfer car-free via SkyDrive or Uber to Fort Street. Walk to Downtown Ferry Terminal for the 12-minute crossing to historic <strong>Devonport</strong>, explore North Head tunnels &amp; Mt Victoria sunset views, and grab a craft pint at Tiny Triumphs or The Patriot.
               </p>
             </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.airbnb.co.uk/s/Rotorua--New-Zealand/homes?adults=2&min_bedrooms=2" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Rotorua 2-Bedroom Airbnbs &amp; Bookabach Homes
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£120–£155/night</span>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('auckland')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 2 -->
+          <article data-hub="coromandel" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 2 &middot; Wed 20 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Auckland CBD &rarr; Whitianga</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-sky-100 text-sky-900 shrink-0">Coromandel (1/2)</span>
               </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                Estimated all-in rate for entire 2-bedroom homes and apartments (great value for 2 consecutive nights in Option B).
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~195 km &middot; 2h 45m base (~3h 15m buffered) &middot; Depart 09:30 &rarr; ~12:45</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Collect your one-way rental car in Auckland City and drive southeast to the Coromandel Peninsula. Settle into Whitianga and enjoy an easy afternoon leg-stretch at <strong>Shakespeare Cliff Lookout</strong> near Cooks Beach.
               </p>
             </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('coromandel')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 3 -->
+          <article data-hub="coromandel" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 3 &middot; Thu 21 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Cathedral Cove &amp; Hot Water Beach</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-sky-100 text-sky-900 shrink-0">Coromandel (2/2)</span>
+              </div>
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~75 km local &middot; ~1h 30m local driving &middot; Plan around low tide</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Full peninsula day: walk <strong>Cathedral Cove</strong> (park at Hahei Visitor Carpark + shuttle), dig geothermal pools at <strong>Hot Water Beach</strong> within &plusmn;2 hrs of low tide, and unwind with wood-fired pizza and craft beer at <strong>The Pour House</strong>.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('coromandel')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 4 -->
+          <article data-hub="tauranga rotorua" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 4 &middot; Fri 22 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Whitianga &rarr; Tauranga &rarr; Rotorua</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-900 shrink-0">Rotorua (1/2)</span>
+              </div>
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~245 km &middot; 3h 30m base (~5h 30m incl. stop) &middot; Depart 09:00 &rarr; ~14:30</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                With Mauao closed until at least 29 Jan 2027, swap for <strong>Papamoa Hills Regional Park</strong> or <strong>McLaren Falls Park</strong> plus lunch at <strong>The Rising Tide</strong>&mdash;or route directly via <strong>Hobbiton</strong> (+30 min driving) on your way into Rotorua.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-4 no-print">
+              <button type="button" onclick="jumpToActivities('tauranga')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                Tauranga Stop &rarr;
+              </button>
+              <button type="button" onclick="jumpToActivities('rotorua')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                Hobbiton &amp; Rotorua &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 5 -->
+          <article data-hub="rotorua" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 5 &middot; Sat 23 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Rotorua Trails, Geothermal &amp; Spas</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-900 shrink-0">Rotorua (2/2)</span>
+              </div>
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~40&ndash;140 km local &middot; Full day exploring</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Explore shaded trails in <strong>The Redwoods (Whakarewarewa Forest)</strong> and the turquoise <strong>Blue Lake Track</strong>, visit geothermal parks or Hobbiton (if not done Friday), taste wine at <strong>Volcanic Hills</strong> atop Skyline Gondola, and finish at <strong>Brew Craft Beer Pub</strong>.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('rotorua')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 6 -->
+          <article data-hub="napier" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 6 &middot; Sun 24 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Rotorua &rarr; Napier (Hawke's Bay)</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-900 shrink-0">Napier (1n)</span>
+              </div>
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~220 km &middot; 2h 50m base (~3h 30m buffered) &middot; Depart 09:30 &rarr; ~13:00</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Drive SH5 with a quick 20-min leg-stretch at <strong>Huka Falls</strong>. Focus wineries and hiking into Sunday afternoon: <strong>Mission Estate</strong>, <strong>Church Road</strong>, <strong>Craggy Range</strong>, and a sunset hike on <strong>Te Mata Peak</strong>.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('napier')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 7 -->
+          <article data-hub="martinborough" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 7 &middot; Mon 25 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Napier &rarr; Martinborough</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-purple-100 text-purple-900 shrink-0">Martinborough (1n)</span>
+              </div>
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~275 km &middot; 3h 30m base (~4h 00m buffered) &middot; Depart 10:00 &rarr; ~14:00</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Arrive in Martinborough around 2:00 PM on Wellington Anniversary Day for a compact, walkable cellar-door loop: start at <strong>Poppies</strong> &amp; <strong>Moy Hall</strong>, continue to <strong>Palliser Estate</strong>, and finish at <strong>Martinborough Brewery</strong>.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('martinborough')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Day 8 -->
+          <article data-hub="martinborough" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Day 8 &middot; Tue 26 Jan</span>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">Martinborough &rarr; Wellington</h3>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-800 shrink-0">Finish in WLG</span>
+              </div>
+              <p class="text-xs text-slate-500 mb-3 pb-3 border-b border-slate-100">~85 km &middot; 1h 20m base (~2h 30m incl. walk) &middot; Depart 10:00 &rarr; ~12:30</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Stop near Featherston for a 45&ndash;60 min out-and-back walk along the <strong>Remutaka Rail Trail (Cross Creek)</strong> before crossing Remutaka Hill into Wellington on a clear Tuesday morning to drop off your rental car.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 no-print">
+              <button type="button" onclick="jumpToActivities('martinborough')"
+                class="text-xs font-semibold text-forest-900 hover:text-amberwarm-700 transition cursor-pointer">
+                View Hikes &amp; Wineries for this Hub &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. SHORTLISTED STAYS (ALL 6 PRESERVED LIVE BOOKING LINKS) -->
+      <section id="shortlistSection" class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Section 04 &middot; Saved Shortlist</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Shortlisted Stays (6 Live Booking Links)</h2>
+          </div>
+          <p class="text-xs text-slate-500">All 6 preserved links with 19&ndash;26 Jan 2027 target-date reminders.</p>
+        </div>
+
+        <div id="shortlistEmpty" class="hidden rounded-2xl bg-white border border-slate-200 p-5 text-sm text-slate-600">
+          No saved listing shortlisted for this hub yet &mdash; see the curated 2-bedroom / 2-room benchmarks in Section 05 below.
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- 1. TRIBE Auckland Fort Street -->
+          <article data-hub="auckland" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-indigo-600 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Auckland</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-900">2 Separate Rooms &bull; Booking.com</span>
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">8.8 Fabulous</span>
+              </div>
+              <a href="https://www.booking.com/hotel/nz/tribe-auckland.en-gb.html?label=mkt123sc-fb95de11-2729-4370-80c1-a1a1eb503880&sid=bf3de716b28ed24fbf312f0c8f65b36c&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-24&checkout=2027-01-25&group_adults=2&req_adults=2&no_rooms=2&group_children=0&req_children=0&all_sr_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&highlighted_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&matching_block_id=1334376402_405928225_1_1_0&sr_pri_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&from_list=1"
+                 target="_blank" rel="noopener noreferrer"
+                 class="font-serif text-xl font-bold text-slate-900 hover:text-forest-900 underline decoration-slate-300 underline-offset-4 block">
+                TRIBE Auckland Fort Street
+              </a>
+              <div class="mt-3 inline-flex items-center px-3 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-semibold text-amber-900">
+                Update pre-filled dates (24&ndash;25 Jan) to Tue 19 &ndash; Wed 20 Jan 2027
+              </div>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Fort St CBD, a short walk to Downtown Ferry Terminal (for Devonport) and Britomart. Modern 4-star design hotel with 2 separate rooms.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
+              <a href="https://www.booking.com/hotel/nz/tribe-auckland.en-gb.html?label=mkt123sc-fb95de11-2729-4370-80c1-a1a1eb503880&sid=bf3de716b28ed24fbf312f0c8f65b36c&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-24&checkout=2027-01-25&group_adults=2&req_adults=2&no_rooms=2&group_children=0&req_children=0&all_sr_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&highlighted_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&matching_block_id=1334376402_405928225_1_1_0&sr_pri_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&from_list=1"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                View Booking.com &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Sand Castle, Whitianga -->
+          <article data-hub="coromandel" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-sky-600 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Coromandel</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-900">Top Pick</span>
+                  <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">9.6 Exceptional</span>
+                </div>
+                <span class="text-xs font-bold text-forest-700">£322 total (2n &middot; ~£161/n)</span>
+              </div>
+              <a href="https://www.booking.com/hotel/nz/sand-castle.en-gb.html?aid=304142&app_hotel_id=15241369&checkin=2027-01-26&checkout=2027-01-28&from_sn=android&group_adults=2&group_children=0&label=mkt123sc-fb95de11-2729-4370-80c1-a1a1eb503880-6BCCcd%401796849697&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&chal_t=1796849697947&force_referer="
+                 target="_blank" rel="noopener noreferrer"
+                 class="font-serif text-xl font-bold text-slate-900 hover:text-forest-900 underline decoration-slate-300 underline-offset-4 block">
+                Sand Castle, Whitianga &mdash; Booking.com
+              </a>
+              <div class="mt-3 inline-flex items-center px-3 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-semibold text-amber-900">
+                Target: Wed 20 &ndash; Fri 22 Jan 2027 (update from pre-filled 26&ndash;28 Jan)
+              </div>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                190 m&sup2; private 2-bedroom / 2-bathroom villa at 5 Onerere Drive, Whitianga. Full kitchen, outdoor space, and free parking.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
+              <a href="https://www.booking.com/hotel/nz/sand-castle.en-gb.html?aid=304142&app_hotel_id=15241369&checkin=2027-01-26&checkout=2027-01-28&from_sn=android&group_adults=2&group_children=0&label=mkt123sc-fb95de11-2729-4370-80c1-a1a1eb503880-6BCCcd%401796849697&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&chal_t=1796849697947&force_referer="
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                View Booking.com &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Thames-Coromandel 2-Bed Holiday Home (Bookabach) -->
+          <article data-hub="coromandel" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Coromandel</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-900">Bookabach</span>
+                </div>
+                <span class="text-xs font-bold text-forest-700">NZ$612 (~£255 total / 2n)</span>
+              </div>
+              <a href="https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false"
+                 target="_blank" rel="noopener noreferrer"
+                 class="font-serif text-xl font-bold text-slate-900 hover:text-forest-900 underline decoration-slate-300 underline-offset-4 block">
+                Thames-Coromandel 2-Bed Holiday Home
+              </a>
+              <div class="mt-3 inline-flex items-center px-3 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-semibold text-amber-900">
+                Target: Wed 20 &ndash; Fri 22 Jan 2027 (update from 30 Jan &ndash; 1 Feb)
+              </div>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                2+ bedroom private holiday home offering strong mid-week value in the Thames-Coromandel district.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
+              <a href="https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                View Bookabach &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Whiti City Studio, Whitianga (Airbnb) -->
+          <article data-hub="coromandel" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Coromandel</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-900">Airbnb</span>
+                  <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-800">4.62 &#9733; (118)</span>
+                </div>
+                <span class="text-xs font-bold text-forest-700">~£130&ndash;£145/night</span>
+              </div>
+              <a href="https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e"
+                 target="_blank" rel="noopener noreferrer"
+                 class="font-serif text-xl font-bold text-slate-900 hover:text-forest-900 underline decoration-slate-300 underline-offset-4 block">
+                Whiti City Studio, Whitianga
+              </a>
+              <div class="mt-3 inline-flex items-center px-3 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-semibold text-amber-900">
+                Target: Wed 20 &ndash; Fri 22 Jan 2027 (update from 1&ndash;3 Feb)
+              </div>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                2-bedroom private guesthouse with full kitchen, AC, free parking, and Hot Water Beach spades provided.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
+              <a href="https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                View Airbnb &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Napier 2-Bed Airbnb -->
+          <article data-hub="napier" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Napier</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-900">Airbnb</span>
+                </div>
+                <span class="text-xs font-bold text-forest-700">2-Bedroom Private Stay</span>
+              </div>
+              <a href="https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000"
+                 target="_blank" rel="noopener noreferrer"
+                 class="font-serif text-xl font-bold text-slate-900 hover:text-forest-900 underline decoration-slate-300 underline-offset-4 block">
+                Napier 2-Bed Airbnb
+              </a>
+              <div class="mt-3 inline-flex items-center px-3 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-semibold text-amber-900">
+                Target: Sun 24 &ndash; Mon 25 Jan 2027 (update from 21&ndash;22 Jan)
+              </div>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Shortlisted 2-bedroom private stay in Napier; check live 1-night all-in total against 2-room Art Deco hotel rates.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
+              <a href="https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                View Airbnb &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Napier South 2-Bed Vrbo -->
+          <article data-hub="napier" class="hub-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs flex flex-col justify-between print-break-avoid print-shadow-none">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest-900 text-white">Napier</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-900">Vrbo</span>
+                </div>
+                <span class="text-xs font-bold text-forest-700">£271 for 2n (~£135/n)</span>
+              </div>
+              <a href="https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-8955-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false"
+                 target="_blank" rel="noopener noreferrer"
+                 class="font-serif text-xl font-bold text-slate-900 hover:text-forest-900 underline decoration-slate-300 underline-offset-4 block">
+                Napier South 2-Bed Vrbo
+              </a>
+              <div class="mt-3 inline-flex items-center px-3 py-1 rounded-lg bg-amberwarm-50 border border-amber-200 text-xs font-semibold text-amber-900">
+                Target: Sun 24 &ndash; Mon 25 Jan 2027 (update to 1 night)
+              </div>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                2+ bedroom private stay in Napier South close to Marine Parade and the Art Deco centre.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end no-print">
+              <a href="https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-8955-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                View Vrbo &#8599;
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. 2-BEDROOM / 2-ROOM BENCHMARK STAYS -->
+      <section class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Section 05 &middot; Benchmarks</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">2-Bedroom / 2-Room Benchmark Stays</h2>
+          </div>
+          <p class="text-xs text-slate-500">Private hotels, villas &amp; 2-bedroom holiday rentals &middot; Hotels &amp; 2-bed Airbnbs only in Rotorua &amp; Martinborough.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Auckland -->
+          <div data-hub="auckland" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-indigo-600 p-5 sm:p-6 shadow-xs space-y-3 print-break-avoid print-shadow-none">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-slate-900">Auckland</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-900">Tue 19 &ndash; Wed 20 Jan (1n)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">La Quinta by Wyndham Parnell</div>
+                <p class="text-xs text-slate-600 mt-0.5">Modern 4-star hotel on the edge of the CBD with easy motorway access south.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£96 (2 rooms)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Imagine Beach Road</div>
+                <p class="text-xs text-slate-600 mt-0.5">Walkable to Britomart, Downtown Ferry Terminal, and city car depots.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£106 (2 rooms)</span>
+            </div>
+          </div>
+
+          <!-- Coromandel -->
+          <div data-hub="coromandel" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-sky-600 p-5 sm:p-6 shadow-xs space-y-3 print-break-avoid print-shadow-none">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-slate-900">Coromandel</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-900">Wed 20 &ndash; Fri 22 Jan (2n)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Blue Marlin Apartments</div>
+                <p class="text-xs text-slate-600 mt-0.5">2 self-contained apartment units in Whitianga with kitchenettes and sea views.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£188/n (2 units)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Whitianga 2-Bed Holiday Villas</div>
+                <p class="text-xs text-slate-600 mt-0.5">Private 2-bedroom coastal villas ideal for spreading fees across 2 nights.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£130&ndash;£170/n</span>
+            </div>
+          </div>
+
+          <!-- Tauranga -->
+          <div data-hub="tauranga" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-teal-600 p-5 sm:p-6 shadow-xs space-y-3 print-break-avoid print-shadow-none">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-slate-900">Tauranga <span class="text-sm font-sans font-normal text-slate-500">(Day Stop)</span></h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-100 text-teal-900">Fri 22 Jan</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Hotel On Devonport</div>
+                <p class="text-xs text-slate-600 mt-0.5">Day-stop reference: 2 separate downtown boutique hotel rooms near the waterfront.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£134/n (2 rooms)</span>
+            </div>
+          </div>
+
+          <!-- Rotorua -->
+          <div data-hub="rotorua" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-emerald-700 p-5 sm:p-6 shadow-xs space-y-3 print-break-avoid print-shadow-none">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-slate-900">Rotorua <span class="text-sm font-sans font-normal text-slate-500">(Hotels &amp; 2-Bed Airbnbs)</span></h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-900">Fri 22 &ndash; Sun 24 Jan (2n)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Urban Lounge Sleepery Rotorua, SureStay Collection</div>
+                <p class="text-xs text-slate-600 mt-0.5">2 separate private hotel rooms in central Rotorua with zero cleaning fee.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£92/n (2 rooms)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Rotorua 2-Bedroom Holiday Homes (Airbnb / Bookabach)</div>
+                <p class="text-xs text-slate-600 mt-0.5">Entire 2-bedroom homes and apartments across 2 consecutive nights.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£135&ndash;£175/n</span>
+            </div>
+          </div>
+
+          <!-- Napier -->
+          <div data-hub="napier" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-amber-600 p-5 sm:p-6 shadow-xs space-y-3 print-break-avoid print-shadow-none">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-slate-900">Napier</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-900">Sun 24 &ndash; Mon 25 Jan (1n)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">2-Room Art Deco Hotels &amp; 2-Bed Holiday Homes</div>
+                <p class="text-xs text-slate-600 mt-0.5">Private rooms near Marine Parade, Ahuriri waterfront, and the Art Deco quarter.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£130&ndash;£180/n</span>
+            </div>
+          </div>
+
+          <!-- Martinborough -->
+          <div data-hub="martinborough" class="hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-purple-700 p-5 sm:p-6 shadow-xs space-y-3 print-break-avoid print-shadow-none">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-slate-900">Martinborough <span class="text-sm font-sans font-normal text-slate-500">(Hotels &amp; 2-Bed Airbnbs)</span></h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-100 text-purple-900">Mon 25 &ndash; Tue 26 Jan (1n)</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">The Martinborough Hotel</div>
+                <p class="text-xs text-slate-600 mt-0.5">2 separate private rooms right on the Village Square with easy 1-night check-in.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£200&ndash;£230/n</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Parehua Resort</div>
+                <p class="text-xs text-slate-600 mt-0.5">2-Bedroom Woodland Villas with heated pool and on-site restaurant.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£150&ndash;£250/n</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-canvas border border-slate-200/80 flex justify-between items-start gap-2">
+              <div>
+                <div class="font-semibold text-sm text-slate-900">Martinborough 2-Bed Village Cottages</div>
+                <p class="text-xs text-slate-600 mt-0.5">Before cleaning &amp; service fees &mdash; weigh the 1-night cleaning fee trade-off against hotel rooms.</p>
+              </div>
+              <span class="font-bold text-sm text-forest-900 shrink-0">~£135&ndash;£160/n</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: HIKES, VINEYARDS & BREWERIES                                 -->
+    <!-- =================================================================== -->
+    <div id="tabActivities" role="tabpanel" aria-labelledby="tabBtnActivities" class="hidden space-y-10">
+
+      <!-- 1. IMPORTANT 2027 TRAIL CLOSURE ALERT BANNER -->
+      <section class="rounded-2xl bg-amber-50 border-2 border-amber-300/90 p-5 sm:p-6 shadow-xs print-break-avoid print-shadow-none">
+        <div class="flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-xl bg-red-100 text-red-700 flex items-center justify-center shrink-0 font-bold text-lg" aria-hidden="true">!</div>
+          <div class="space-y-2">
+            <h2 class="font-serif text-lg sm:text-xl font-bold text-red-900">Important 2027 Trail Closure Alert</h2>
+            <ul class="text-sm text-slate-800 space-y-1.5 leading-relaxed">
+              <li>
+                <strong class="text-red-900">Mauao (Mount Maunganui) Closed:</strong> Following the January 2026 landslide, both summit and base tracks remain closed, and Tauranga City Council has confirmed no reopening will take place before <strong>29 January 2027</strong>. Open nearby alternatives (<strong>Papamoa Hills Regional Park</strong>, <strong>McLaren Falls Park</strong>) and a smooth way to route through <strong>Hobbiton</strong> are included below.
+              </li>
+              <li>
+                <strong class="text-red-900">Putangirua Pinnacles Closed:</strong> South of Martinborough, the ridge track and car park remain closed due to storm slips.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. QUICK-REFERENCE ACTIVITY OVERVIEW TABLE -->
+      <section class="space-y-4 print-break-avoid">
+        <div class="border-b border-slate-200 pb-3">
+          <p class="text-[11px] font-bold uppercase tracking-widest text-forest-900">Overview</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Quick-Reference Activity Overview</h2>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden print-shadow-none">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[760px]">
+              <thead>
+                <tr class="bg-forest-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-forest-900">
+                  <th class="py-3.5 px-4">Hub &amp; Dates</th>
+                  <th class="py-3.5 px-4">Key Attraction / Hike</th>
+                  <th class="py-3.5 px-4">Recommended Winery or Brewery</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-xs sm:text-sm">
+                <tr data-hub="auckland" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Auckland (Tue 19 Jan)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Devonport ferry, Maungauika / North Head &amp; Takarunga / Mt Victoria</td>
+                  <td class="py-3.5 px-4 text-slate-700">Tiny Triumphs (craft beer) or The Patriot Pub</td>
+                </tr>
+                <tr data-hub="coromandel" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Coromandel / Whitianga (Wed 20 &ndash; Fri 22 Jan)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Cathedral Cove walk, Shakespeare Cliff Lookout, Waiau Falls</td>
+                  <td class="py-3.5 px-4 text-slate-700">The Pour House / Coromandel Brewing Co., Mercury Bay Estate, Purangi Estate</td>
+                </tr>
+                <tr data-hub="tauranga" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Tauranga / Mt Maunganui (Fri 22 Jan Stop)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Papamoa Hills Regional Park or McLaren Falls Park (Mauao closed)</td>
+                  <td class="py-3.5 px-4 text-slate-700">The Rising Tide / Mount Brewing Co.</td>
+                </tr>
+                <tr data-hub="rotorua" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Hobbiton &amp; Rotorua (Fri 22 &ndash; Sun 24 Jan)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Hobbiton Movie Set, Redwoods (Whakarewarewa), Blue Lake Track</td>
+                  <td class="py-3.5 px-4 text-slate-700">Volcanic Hills Winery (Skyline Gondola), Brew Craft Beer Pub</td>
+                </tr>
+                <tr data-hub="napier" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Napier / Hawke's Bay (Sun 24 &ndash; Mon 25 Jan)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Te Mata Peak (Giant Circuit or ridge walk)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Mission Estate, Church Road Winery, Craggy Range, Rogue Hop / Brave Brewing</td>
+                </tr>
+                <tr data-hub="martinborough" class="hub-item hover:bg-canvas/70 transition">
+                  <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">Martinborough &rarr; Wellington (Mon 25 &ndash; Tue 26 Jan)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Remutaka Rail Trail (Cross Creek entrance on Tue morning)</td>
+                  <td class="py-3.5 px-4 text-slate-700">Palliser Estate, Poppies Martinborough, Moy Hall, Martinborough Brewery</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ACTIVITY CATEGORY FILTER PILLS -->
+      <section class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white rounded-2xl border border-slate-200/90 p-4 shadow-xs no-print">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Filter by Activity Type:</span>
+          <div id="typeFilters" class="flex flex-wrap gap-2">
+            <button type="button" data-type-filter="all"
+              class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-900 text-white">
+              All Types
+            </button>
+            <button type="button" data-type-filter="hike"
+              class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">
+              Hikes &amp; Trails
+            </button>
+            <button type="button" data-type-filter="winery"
+              class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-purple-50 hover:text-purple-900">
+              Wineries &amp; Cellar Doors
+            </button>
+            <button type="button" data-type-filter="brewery"
+              class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-amber-50 hover:text-amber-900">
+              Craft Breweries &amp; Pubs
+            </button>
+            <button type="button" data-type-filter="attraction"
+              class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-sky-50 hover:text-sky-900">
+              Key Attractions
+            </button>
           </div>
         </div>
 
-        <!-- Coromandel Benchmark -->
-        <div data-hub="coromandel" class="filter-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-sky-600 p-5 sm:p-6 shadow-xs space-y-4 print-break-avoid print-shadow-none">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="font-serif text-xl font-bold text-slate-900">Coromandel</h3>
-            <span class="dynamic-date-badge px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-900"
-              data-date-a="Wed 27 – Fri 29 Jan (2n)" data-date-b="Tue 26 – Thu 28 Jan (2n)">
-              Wed 27 – Fri 29 Jan (2n)
-            </span>
-          </div>
-          <div class="space-y-3">
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Hush+Boutique+Accommodation+Coromandel" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Hush Boutique Accommodation (Coromandel Town)
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£148/night</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2 private en-suite rooms in a peaceful native-bush setting.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Mermaid+Waterways+Whitianga" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Mermaid Waterways (Whitianga)
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£154/night</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2 private canal-front rooms in Whitianga close to Cathedral Cove &amp; Hot Water Beach.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Blue+Marlin+Apartments+Whitianga" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Blue Marlin Apartments (Whitianga)
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£94+/unit</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Self-contained coastal apartments with kitchenettes and sea views.</p>
-            </div>
-          </div>
+        <div id="activitiesEmpty" class="hidden rounded-2xl bg-white border border-slate-200 p-6 text-center text-sm text-slate-600">
+          No activities match the current Hub + Activity Type filter combination. Click <strong>Reset</strong> or choose <strong>All Types</strong> to view more.
         </div>
 
-        <!-- Martinborough Benchmark -->
-        <div data-hub="martinborough" class="filter-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-purple-700 p-5 sm:p-6 shadow-xs space-y-4 print-break-avoid print-shadow-none">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="font-serif text-xl font-bold text-slate-900">Martinborough <span class="text-sm font-sans font-normal text-slate-500">(Hotels &amp; Airbnbs Only)</span></h3>
-            <span class="dynamic-date-badge px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-100 text-purple-900"
-              data-date-a="Sat 30 Jan (1n)" data-date-b="Sun 31 Jan (1n)">
-              Sat 30 Jan (1n)
-            </span>
-          </div>
-          <div class="space-y-3">
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=The+Martinborough+Hotel" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  The Martinborough Hotel
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£200–£230/night</span>
+        <!-- 4. STEP-BY-STEP ACTIVITY BREAKDOWN BY HUB (ALL 6 STEPS) -->
+        <div class="space-y-8">
+
+          <!-- STEP 1: AUCKLAND & DEVONPORT -->
+          <section data-hub="auckland" class="step-section hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-indigo-600 p-5 sm:p-7 shadow-xs space-y-5 print-break-avoid print-shadow-none">
+            <div class="border-b border-slate-100 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-indigo-700">Step 1 &middot; Tue 19 Jan</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-900 border border-indigo-200">Window: Midday/afternoon arrival &rarr; Depart 09:30 Wed</span>
               </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2 separate Heritage/Petit rooms right on the Village Square &mdash; seamless 1-night check-in.</p>
+              <h3 class="font-serif text-2xl font-bold text-slate-900 mt-1">Auckland &amp; Devonport</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                The historic seaside village of <strong>Devonport</strong> is a 12-minute passenger ferry ride directly across Waitemat&#257; Harbour from Downtown Auckland (a short walk from Fort Street)&mdash;making it an ideal car-free 3&ndash;4 hour first afternoon.
+              </p>
             </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Parehua+Resort+Martinborough" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Parehua Resort
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£150–£250/night</span>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-2">
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy &middot; 45&ndash;60 min loop</span>
+                  </div>
+                  <h4 class="font-serif text-base font-bold text-slate-900">Maungauika / North Head Historic Reserve</h4>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Grassy headland ~20-min waterfront stroll from the ferry wharf featuring 19th-century military tunnels, gun emplacements, and wide views toward Rangitoto Island.
+                  </p>
+                </div>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-2">
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy&ndash;Medium &middot; 15&ndash;20 min uphill</span>
+                  </div>
+                  <h4 class="font-serif text-base font-bold text-slate-900">Takarunga / Mount Victoria</h4>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Right behind Devonport's main street; climb paved paths and grassy trails for 360&deg; sunset views back over the Auckland skyline and harbour.
+                  </p>
+                </div>
+              </article>
+
+              <article data-type="brewery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-2">
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900">Craft Beer / Pub</span>
+                    <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Opens 4:00 PM Tue</span>
+                  </div>
+                  <h4 class="font-serif text-base font-bold text-slate-900">Tiny Triumphs &amp; The Patriot</h4>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Relaxed neighbourhood bar minutes from the ferry wharf pouring rotating NZ craft beers, wine, and cocktails. For a traditional pub pint on the main street, <strong>The Patriot</strong> is right around the corner.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- STEP 2: COROMANDEL / WHITIANGA -->
+          <section data-hub="coromandel" class="step-section hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-sky-600 p-5 sm:p-7 shadow-xs space-y-5 print-break-avoid print-shadow-none">
+            <div class="border-b border-slate-100 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-sky-700">Step 2 &middot; Wed 20 &ndash; Fri 22 Jan</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-50 text-sky-900 border border-sky-200">Window: Arrive ~12:45 Wed, full day Thu, depart 09:00 Fri</span>
               </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2-Bedroom Woodland Villa or 2 private cottages with heated pool &amp; restaurant.</p>
+              <h3 class="font-serif text-2xl font-bold text-slate-900 mt-1">Coromandel / Whitianga</h3>
             </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.airbnb.co.uk/s/Martinborough--New-Zealand/homes?adults=2&min_bedrooms=2" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Martinborough 2-Bedroom Airbnbs &amp; Village Cottages
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£135–£165/night</span>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Medium &middot; ~45 min each way</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Cathedral Cove Coastal Walk</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Headline Thursday walk pairing cleanly with your low-tide window at Hot Water Beach.
+                </p>
+                <div class="text-[11px] font-semibold text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">
+                  Logistics: No public parking at Grange Rd &mdash; park at Hahei Visitor Carpark &amp; use Park &amp; Ride shuttle. Check DOC alerts.
+                </div>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy &middot; Short lookout paths</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Shakespeare Cliff Lookout</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Great Wednesday afternoon leg-stretch near Cooks Beach with sweeping views over Mercury Bay and access down toward Lonely Bay.
+                </p>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy &middot; Short bush tracks</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Waiau Falls &amp; Kauri Grove</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Located along The 309 Road for a lush native forest stop.
+                </p>
+                <div class="text-[11px] font-semibold text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">
+                  Caution: Parts of The 309 Road are unsealed gravel &mdash; check rental car terms first.
+                </div>
+              </article>
+
+              <article data-type="brewery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900">Brewery</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Open daily from 12:00 PM</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">The Pour House &amp; Coromandel Brewing Co.</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Located right in Hahei near the Cathedral Cove shuttle, serving house-brewed craft beers and wood-fired pizzas in a sunny garden.
+                </p>
+              </article>
+
+              <article data-type="winery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2 md:col-span-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-purple-100 text-purple-900">Wineries</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Cooks Beach Area</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Mercury Bay Estate &amp; Purangi Estate</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <strong>Mercury Bay Estate</strong> offers coastal views, tastings, and platters with tight lunch hours (<strong>11:30 AM &ndash; 2:30 PM</strong>). Nearby <strong>Purangi Estate</strong> is open <strong>10:00 AM &ndash; 5:00 PM</strong> for boutique fruit wines, ciders, and liqueurs.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- STEP 3: TAURANGA / MOUNT MAUNGANUI DAY STOP -->
+          <section data-hub="tauranga" class="step-section hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-teal-600 p-5 sm:p-7 shadow-xs space-y-5 print-break-avoid print-shadow-none">
+            <div class="border-b border-slate-100 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-teal-700">Step 3 &middot; Fri 22 Jan (Day Stop)</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 text-teal-900 border border-teal-200">Window: En route Whitianga &rarr; Rotorua (09:00 &rarr; ~14:30)</span>
               </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Before fees. Much easier to book for 1 night on Sunday (Option B) than Saturday (Option A).</p>
+              <h3 class="font-serif text-2xl font-bold text-slate-900 mt-1">Tauranga / Mount Maunganui Day Stop</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                With Mauao closed until at least 29 Jan 2027, swap the summit/base walk for one of these open alternatives&mdash;or skip hiking here and route directly to <strong>Hobbiton</strong> on your way to Rotorua.
+              </p>
             </div>
-          </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Medium &middot; 1&ndash;1.5 hrs return</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Papamoa Hills Regional Park</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  20 minutes southeast of Mount Maunganui; steady uphill climb through farmland and archaeological p&#257; sites delivering the best direct replacement for Mauao's coastal panoramas.
+                </p>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy &middot; 15&ndash;20 min track</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">McLaren Falls Park</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Waterfall track plus lakeside paths slightly inland on the route toward Matamata and Rotorua&mdash;ideal for a relaxed leg-stretch.
+                </p>
+              </article>
+
+              <article data-type="brewery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900">Brewery &amp; Lunch</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Open daily from 11:00 AM</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">The Rising Tide / Mount Brewing Co.</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Mount Maunganui's town centre is fully open; flagship spot sharing a site with Mount Brewing Co., offering a huge rotating tap list alongside dumplings and burgers.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- STEP 4: HOBBITON & ROTORUA -->
+          <section data-hub="rotorua" class="step-section hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-emerald-700 p-5 sm:p-7 shadow-xs space-y-5 print-break-avoid print-shadow-none">
+            <div class="border-b border-slate-100 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-700">Step 4 &middot; Fri 22 &ndash; Sun 24 Jan</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200">Window: Arrive ~14:30 Fri, full day Sat, depart 09:30 Sun</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-slate-900 mt-1">Hobbiton &amp; Rotorua</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <article data-type="attraction" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2 md:col-span-2 lg:col-span-1">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-100 text-sky-900">Key Attraction</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-red-100 text-red-900">Advance Booking Essential</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Hobbiton Movie Set Tours</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Includes a complimentary craft ale or cider at the Green Dragon Inn. With Mauao closed, you can drive Whitianga &rarr; Tauranga &rarr; Hobbiton &rarr; Rotorua on Friday (adding only ~30 min), or visit Saturday morning from Rotorua (~50 min each way).
+                </p>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy&ndash;Medium &middot; 30m&ndash;2 hrs</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Redwoods, Whakarewarewa Forest</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Choose from the flat 30-min Redwood Memorial Grove loop up to the medium 7.5 km Pohaturoa Track overlooking geothermal steam vents and Lake Rotorua. Excellent shade for a hot January afternoon.
+                </p>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy&ndash;Medium &middot; 5.5 km (~1.5 hrs)</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Blue Lake Track (Lake Tikitapu)</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Gently undulating native bush and turquoise shoreline loop just 10 minutes past the Redwoods. Flatter alternative: nearby <strong>Lake Okareka Walkway</strong> boardwalks.
+                </p>
+              </article>
+
+              <article data-type="winery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-purple-100 text-purple-900">Winery</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Daily 11:00 AM &ndash; 6:00 PM</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Volcanic Hills Winery Tasting Room</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Perched at the top of the Skyline Gondola, offering guided wine flights sourced from NZ's top wine regions with panoramic views over Lake Rotorua.
+                </p>
+              </article>
+
+              <article data-type="brewery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2 md:col-span-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900">Craft Beer</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">12:00 PM &ndash; 10:00 PM Fri&ndash;Sat</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Brew | Craft Beer Pub</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Located on central Eat Streat; flagship taproom for local Croucher Brewing (whose main brewery site is closed Fri&ndash;Sun), with guest NZ craft taps and hearty pub fare.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- STEP 5: NAPIER / HAWKE'S BAY -->
+          <section data-hub="napier" class="step-section hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-amber-600 p-5 sm:p-7 shadow-xs space-y-5 print-break-avoid print-shadow-none">
+            <div class="border-b border-slate-100 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-amberwarm-700">Step 5 &middot; Sun 24 &ndash; Mon 25 Jan</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-200">Window: Arrive ~13:00 Sun (via Huka Falls) &rarr; Depart 10:00 Mon</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-slate-900 mt-1">Napier / Hawke's Bay</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Because Monday morning is a 10:00 AM departure (before most cellar doors open), focus your wineries and hike into <strong>Sunday afternoon</strong>.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy&ndash;Medium &middot; ~25 min south</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Te Mata Peak</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Hawke's Bay's premier hiking destination. Tackle the medium-grade <strong>Giant Circuit</strong> (~5.4 km, 1.5&ndash;2 hrs) through redwoods and limestone ridges, or drive most of the way up for a shorter sunset ridge walk.
+                </p>
+              </article>
+
+              <article data-type="winery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-purple-100 text-purple-900">Historic Wineries</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Taradale &middot; 10&ndash;15 min from CBD</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Mission Estate &amp; Church Road Winery</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <strong>Mission Estate</strong> (open until 4:30 PM Sun) is NZ's oldest winery (est. 1851) in a grand seminary building. Minutes away, <strong>Church Road</strong> (open until 4:00 PM Sun) offers tastings and guided tours of its underground concrete wine-vat museum.
+                </p>
+              </article>
+
+              <article data-type="winery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-purple-100 text-purple-900">Winery</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Open until 5:00 PM Sun</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Craggy Range</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Directly at the foot of Te Mata Peak; acclaimed for Syrah and Bordeaux-style blends with a dramatic escarpment backdrop. Book ahead for Sunday lunch or tasting.
+                </p>
+              </article>
+
+              <article data-type="brewery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900">Craft Beer</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Open Sunday Evening</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Rogue Hop &amp; Brave Brewing Co.</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <strong>Rogue Hop</strong> in central Napier is a dedicated craft beer bar open until 7:30 PM Sun. Returning from Te Mata Peak, <strong>Brave Brewing Co.</strong> in Hastings is an acclaimed local taproom open 12:00 PM &ndash; 8:00 PM Sun.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- STEP 6: MARTINBOROUGH & RETURN TO WELLINGTON -->
+          <section data-hub="martinborough" class="step-section hub-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-purple-700 p-5 sm:p-7 shadow-xs space-y-5 print-break-avoid print-shadow-none">
+            <div class="border-b border-slate-100 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-purple-700">Step 6 &middot; Mon 25 &ndash; Tue 26 Jan</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-50 text-purple-900 border border-purple-200">Window: Arrive ~14:00 Mon &rarr; Depart 10:00 Tue</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-slate-900 mt-1">Martinborough &amp; Return to Wellington</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Arriving ~2:00 PM on a public holiday Monday gives you a 2&ndash;3 hour window before cellar doors close (4:00&ndash;5:00 PM). The village is flat and compact&mdash;easy to explore on foot or by rental bike.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <article data-type="winery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-purple-100 text-purple-900">Boutique Wineries</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Poppies til 4:00 PM &middot; Moy Hall til 3:30 PM</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Poppies Martinborough &amp; Moy Hall Vineyard</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <strong>Poppies</strong> is famous for small-batch wines paired with generous vineyard platters&mdash;make this your first stop upon arrival and book ahead. Nearby <strong>Moy Hall</strong> is right across the road.
+                </p>
+              </article>
+
+              <article data-type="winery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-purple-100 text-purple-900">Flagship Winery</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Open until 5:00 PM Mon</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Palliser Estate Winery</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  One of Martinborough's premier Pinot Noir and Chardonnay producers, with organic wines and a relaxed tasting room within easy walking distance of the village square.
+                </p>
+              </article>
+
+              <article data-type="brewery" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-900">Craft Brewery</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Open until 7:00 PM Mon</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Martinborough Brewery</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Once winery cellar doors close, walk over for small-batch craft beers brewed on site and a relaxed beer garden to round out your final road-trip evening.
+                </p>
+              </article>
+
+              <article data-type="hike" class="activity-card rounded-xl bg-canvas border border-slate-200/80 p-4 space-y-2">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-900">Hike</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-200/80 text-slate-700">Easy&ndash;Medium &middot; Tuesday Morning</span>
+                </div>
+                <h4 class="font-serif text-base font-bold text-slate-900">Remutaka Rail Trail (Cross Creek Entrance)</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Before climbing over Remutaka Hill to Wellington, stop near Featherston for a 45&ndash;60 min out-and-back walk along the gentle historic railway gradient through native bush and bridges.
+                </p>
+              </article>
+            </div>
+          </section>
+
         </div>
-
-        <!-- Napier Benchmark -->
-        <div data-hub="napier" class="filter-item bg-white rounded-2xl border border-slate-200/90 border-t-4 border-t-amber-600 p-5 sm:p-6 shadow-xs space-y-4 print-break-avoid print-shadow-none">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="font-serif text-xl font-bold text-slate-900">Napier</h3>
-            <span class="dynamic-date-badge px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-900"
-              data-date-a="Sun 31 Jan (1n)" data-date-b="Sat 30 Jan (1n)">
-              Sun 31 Jan (1n)
-            </span>
-          </div>
-          <div class="space-y-3">
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Fountain+Court+Motel+Napier" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Fountain Court Motel
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£110/night</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2 separate en-suite rooms on Hastings Street with zero cleaning fee.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=The+Rocks+Motel+Napier" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  The Rocks Motel (Ahuriri)
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£132/night</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2 separate waterfront rooms overlooking the estuary, close to Ahuriri dining.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-canvas border border-slate-200/80">
-              <div class="flex items-start justify-between gap-2">
-                <a href="https://www.google.com/travel/search?q=Albatross+Motel+Napier" target="_blank" rel="noopener noreferrer"
-                   class="font-semibold text-sm text-slate-900 hover:text-forest-700 underline decoration-slate-300 underline-offset-2">
-                  Albatross Motel
-                </a>
-                <span class="font-bold text-sm text-forest-900 shrink-0">~£146/night</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">2 rooms or 2-bedroom unit with outdoor pool and free parking.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. ROUTE-SPECIFIC LOGISTICS ADVISORY -->
-    <section id="advisorySection" class="space-y-4 print-break-avoid">
-      <div class="border-b border-slate-200 pb-3">
-        <p class="text-[11px] font-bold uppercase tracking-widest text-forest-700">Section 05 &middot; Logistics &amp; Booking Notes</p>
-        <h2 id="advisoryHeading" class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Logistics Advisory</h2>
-      </div>
-      <div id="advisoryGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <!-- Populated dynamically by JS -->
-      </div>
-    </section>
-
+      </section>
+    </div>
   </main>
 
   <!-- FOOTER -->
   <footer class="border-t border-slate-200 bg-white mt-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <div>North Island NZ Road Trip &middot; 26 Jan – 1 Feb 2027 (6 Nights / 7 Days)</div>
-      <div>2-Bedroom &amp; Two-Room setups only &middot; No Taupō, Hostels, Campsites, or Rotorua/Martinborough Motels.</div>
+      <div>NZ North Island One-Way Road Trip &middot; Queenstown &rarr; Auckland &rarr; Wellington (19 &ndash; 26 Jan 2027)</div>
+      <div>2-Bedroom Holiday Homes, Private Villas &amp; 2-Room Hotels &middot; Hikes, Vineyards &amp; Breweries Guide.</div>
     </div>
   </footer>
 
-  <!-- INTERACTIVE ROUTE SWITCHER & UNIFIED HUB FILTER SCRIPT -->
+  <!-- INTERACTIVE STATE & FILTERING SCRIPT -->
   <script>
-    const ROUTE_DATA = {
-      A: {
-        subtitle: 'Option A: Wellington \u2192 Rotorua \u2192 Coromandel \u2192 Rotorua \u2192 Martinborough \u2192 Napier \u2192 Wellington',
-        stats: [
-          { label: 'Duration & Dates', value: '6 Nights / 7 Days', sub: 'Tue 26 Jan – Mon 1 Feb 2027' },
-          { label: 'Total Driving', value: '~1,650 km', sub: '~20–21 hrs base driving' },
-          { label: 'Transport Mode', value: 'Own / Local Car', sub: 'Drive only (No flights or drop fees)' },
-          { label: 'Est. 2-Bed Accomm', value: '~£780 – £1,050', sub: '~£390 – £525 per person (6 nights)' }
-        ],
-        pills: [
-          { id: 'all', label: 'All Stops (6 Nights)' },
-          { id: 'rotorua', label: 'Rotorua (Tue 26 & Fri 29)' },
-          { id: 'coromandel', label: 'Coromandel (Wed 27–Fri 29)' },
-          { id: 'martinborough', label: 'Martinborough (Sat 30)' },
-          { id: 'napier', label: 'Napier (Sun 31)' }
-        ],
-        days: [
-          {
-            hub: 'rotorua', badgeClass: 'bg-emerald-100 text-emerald-900',
-            day: 'Day 1 \u00b7 Tue, 26 Jan', leg: 'Wellington \u2192 Rotorua',
-            dist: '~455 km', base: '~5h 30m', buffered: '~6h 30m', overnight: 'Rotorua (Night 1)',
-            desc: 'Bypass Taup\u014d on SH1/SH5 past Tongariro National Park and the Desert Road. Arrive in Rotorua for an evening Redwoods Treewalk or soak at Polynesian Spa.'
-          },
-          {
-            hub: 'coromandel', badgeClass: 'bg-sky-100 text-sky-900',
-            day: 'Day 2 \u00b7 Wed, 27 Jan', leg: 'Rotorua \u2192 Coromandel / Whitianga',
-            dist: '~230 km', base: '~3h 15m', buffered: '~4h 00m', overnight: 'Whitianga (Night 1 of 2)',
-            desc: 'Drive north via Tauranga & Mount Maunganui\u2014stop for a morning walk up Mauao (The Mount) and coastal lunch before heading up into the Coromandel Peninsula.'
-          },
-          {
-            hub: 'coromandel', badgeClass: 'bg-sky-100 text-sky-900',
-            day: 'Day 3 \u00b7 Thu, 28 Jan', leg: 'Coromandel Peninsula Local Exploration',
-            dist: '~50 km local', base: '~1h 00m', buffered: 'Flexible', overnight: 'Whitianga (Night 2 of 2)',
-            desc: 'Unhurried peninsula day visiting Cathedral Cove (Hahei) and digging your own geothermal pool in the sand at Hot Water Beach (check low-tide window).'
-          },
-          {
-            hub: 'rotorua', badgeClass: 'bg-emerald-100 text-emerald-900',
-            day: 'Day 4 \u00b7 Fri, 29 Jan', leg: 'Whitianga \u2192 Rotorua (via Karangahake Gorge)',
-            dist: '~230 km', base: '~3h 15m', buffered: '~4h 00m', overnight: 'Rotorua (Night 2)',
-            desc: 'Beat Auckland Anniversary weekend traffic heading south; optional Karangahake Gorge rail-tunnel walk, followed by afternoon Wai-O-Tapu or Te Puia geothermal park.'
-          },
-          {
-            hub: 'martinborough', badgeClass: 'bg-purple-100 text-purple-900',
-            day: 'Day 5 \u00b7 Sat, 30 Jan', leg: 'Rotorua \u2192 Martinborough',
-            dist: '~420 km', base: '~5h 15m', buffered: '~6h 15m', overnight: 'Martinborough (1n)',
-            desc: 'Scenic drive south into the Wairarapa wine village; afternoon cellar-door Pinot Noir tastings around The Square and Saturday night village dining.'
-          },
-          {
-            hub: 'napier', badgeClass: 'bg-amber-100 text-amber-900',
-            day: 'Day 6 \u00b7 Sun, 31 Jan', leg: 'Martinborough \u2192 Napier',
-            dist: '~270 km', base: '~3h 30m', buffered: '~4h 15m', overnight: 'Napier (1n)',
-            desc: 'Drive north via P\u016bkaha National Wildlife Centre into Hawke\'s Bay; evening Art Deco stroll along Marine Parade and waterfront dinner in Ahuriri.'
-          },
-          {
-            hub: 'napier', badgeClass: 'bg-slate-200 text-slate-800', fullWidth: true,
-            day: 'Day 7 \u00b7 Mon, 1 Feb', leg: 'Napier \u2192 Wellington',
-            dist: '~320 km', base: '~4h 15m', buffered: '~5h 00m', overnight: 'Back in Wellington',
-            desc: 'Start with morning panoramic views from Te Mata Peak lookout before driving SH2 south over Remutaka Hill back into Wellington.'
-          }
-        ],
-        advisories: [
-          {
-            tone: 'bg-forest-50 border-forest-900/15', titleTone: 'text-forest-900',
-            title: 'Auckland Anniversary Day (Mon 1 Feb)',
-            body: 'Staying in the Coromandel <strong>Wed 27 – Fri 29 Jan</strong> and leaving Friday morning keeps you ahead of the Friday afternoon / Saturday Auckland holiday surge.'
-          },
-          {
-            tone: 'bg-amber-50 border-amber-200', titleTone: 'text-amber-900',
-            title: 'Saturday 1-Night Minimums in Martinborough',
-            body: '<strong>Sat 30 Jan</strong> is peak weekend demand in Martinborough. Many 2-bed Airbnbs enforce 2-night weekend minimums, making <strong>The Martinborough Hotel</strong> or <strong>Parehua Resort</strong> easier 1-night options.'
-          },
-          {
-            tone: 'bg-slate-100 border-slate-200', titleTone: 'text-slate-800',
-            title: 'Zero Taup\u014d Overnight Stops',
-            body: 'Option A bypasses Taup\u014d completely on SH1/SH5 and uses a split Rotorua stop (Tue 26 & Fri 29) to keep every single driving leg manageable.'
-          }
-        ]
-      },
-      B: {
-        subtitle: 'Option B: Fly WLG \u2192 AKL, Rent Car \u2192 Coromandel \u2192 Rotorua \u2192 Napier \u2192 Martinborough \u2192 Wellington',
-        stats: [
-          { label: 'Duration & Dates', value: '6 Nights / 7 Days', sub: 'Tue 26 Jan – Mon 1 Feb 2027' },
-          { label: 'Total Driving', value: '~1,000 km', sub: '~13.5 hrs base (Saves ~7 hrs!)' },
-          { label: 'Transport Mode', value: '1-hr Flight + Rental', sub: 'WLG\u2192AKL flight + One-Way Car' },
-          { label: 'Est. 2-Bed Accomm', value: '~£780 – £1,050', sub: '~£390 – £525 per person (6 nights)' }
-        ],
-        pills: [
-          { id: 'all', label: 'All Stops (6 Nights)' },
-          { id: 'coromandel', label: 'Coromandel (Tue 26–Thu 28)' },
-          { id: 'rotorua', label: 'Rotorua (Thu 28–Sat 30)' },
-          { id: 'napier', label: 'Napier (Sat 30)' },
-          { id: 'martinborough', label: 'Martinborough (Sun 31)' }
-        ],
-        days: [
-          {
-            hub: 'coromandel', badgeClass: 'bg-sky-100 text-sky-900',
-            day: 'Day 1 \u00b7 Tue, 26 Jan', leg: 'Fly WLG \u2192 AKL + Drive AKL \u2192 Whitianga',
-            dist: '~190 km (+1h flight)', base: '~2h 45m', buffered: '~3h 30m', overnight: 'Whitianga (Night 1 of 2)',
-            desc: 'Easy morning flight Wellington \u2192 Auckland (~1h), pick up your rental car at AKL, grab supplies in Thames, and enjoy the scenic coastal drive across to Mercury Bay.'
-          },
-          {
-            hub: 'coromandel', badgeClass: 'bg-sky-100 text-sky-900',
-            day: 'Day 2 \u00b7 Wed, 27 Jan', leg: 'Coromandel Peninsula Local Exploration',
-            dist: '~50 km local', base: '~1h 00m', buffered: 'Flexible', overnight: 'Whitianga (Night 2 of 2)',
-            desc: 'Full unhurried day for Cathedral Cove (boat/kayak or coastal walk from Hahei) and digging hot pools in the sand at Hot Water Beach at low tide.'
-          },
-          {
-            hub: 'rotorua', badgeClass: 'bg-emerald-100 text-emerald-900',
-            day: 'Day 3 \u00b7 Thu, 28 Jan', leg: 'Whitianga \u2192 Rotorua (via Tauranga / Mt Maunganui)',
-            dist: '~230 km', base: '~3h 15m', buffered: '~4h 00m', overnight: 'Rotorua (Night 1 of 2)',
-            desc: 'Stop at Mount Maunganui for a coastal walk & beachside lunch before heading inland to Rotorua for 2 consecutive nights (no split stay).'
-          },
-          {
-            hub: 'rotorua', badgeClass: 'bg-emerald-100 text-emerald-900',
-            day: 'Day 4 \u00b7 Fri, 29 Jan', leg: 'Rotorua Full Day',
-            dist: '~30 km local', base: '~0h 45m', buffered: 'Flexible', overnight: 'Rotorua (Night 2 of 2)',
-            desc: 'Morning Wai-O-Tapu Thermal Wonderland or Te Puia, afternoon Whakarewarewa Redwoods Treewalk, evening Polynesian Spa or Secret Spot Hot Tubs (optional Hobbiton detour 45m away).'
-          },
-          {
-            hub: 'napier', badgeClass: 'bg-amber-100 text-amber-900',
-            day: 'Day 5 \u00b7 Sat, 30 Jan', leg: 'Rotorua \u2192 Napier',
-            dist: '~225 km', base: '~2h 50m', buffered: '~3h 30m', overnight: 'Napier (1n)',
-            desc: 'Drive straight down SH5 bypassing Taup\u014d overnight; afternoon Art Deco Quarter, Te Mata Peak sunset views, and Ahuriri waterfront dining.'
-          },
-          {
-            hub: 'martinborough', badgeClass: 'bg-purple-100 text-purple-900',
-            day: 'Day 6 \u00b7 Sun, 31 Jan', leg: 'Napier \u2192 Martinborough',
-            dist: '~270 km', base: '~3h 30m', buffered: '~4h 15m', overnight: 'Martinborough (1n)',
-            desc: 'Leisurely Sunday drive south through Hawke\'s Bay wineries and Wairarapa; late afternoon Pinot Noir tastings and relaxed village dinner.'
-          },
-          {
-            hub: 'martinborough', badgeClass: 'bg-slate-200 text-slate-800', fullWidth: true,
-            day: 'Day 7 \u00b7 Mon, 1 Feb', leg: 'Martinborough \u2192 Wellington',
-            dist: '~85 km', base: '~1h 15m', buffered: '~1h 35m', overnight: 'Back in Wellington',
-            desc: 'Short, relaxed hop over Remutaka Hill back into Wellington to drop off your one-way rental car with plenty of time to spare.'
-          }
-        ],
-        advisories: [
-          {
-            tone: 'bg-forest-50 border-forest-900/15', titleTone: 'text-forest-900',
-            title: 'Flights & One-Way Car Rental',
-            body: 'Book <strong>Air New Zealand or Jetstar</strong> WLG\u2192AKL morning flights early (~£60–£110 pp). Compare airport chains (<strong>Apex, Avis, Budget, Hertz, Ezi</strong>) for AKL\u2192WLG one-way drop-off fees.'
-          },
-          {
-            tone: 'bg-sky-50 border-sky-200', titleTone: 'text-sky-900',
-            title: 'Coromandel Completely Ahead of Rush',
-            body: 'Visiting the Coromandel <strong>Tue 26 – Thu 28 Jan</strong> puts you completely ahead of Auckland Anniversary weekend (Fri 29 Jan – Mon 1 Feb) traffic and peak rates.'
-          },
-          {
-            tone: 'bg-purple-50 border-purple-200', titleTone: 'text-purple-900',
-            title: 'Sunday Night in Martinborough',
-            body: 'Staying <strong>Sun 31 Jan</strong> avoids Saturday 2-night Airbnb minimums, gives better village availability, and leaves just a 1h 15m drive into Wellington on Monday.'
-          }
-        ]
-      }
+    const state = {
+      activeTab: 'route',
+      activeHub: 'all',
+      activeHubLabel: 'All Hubs',
+      activeType: 'all'
     };
 
-    let activeRoute = 'A';
-    let activeHub = 'all';
+    function switchTab(tab) {
+      state.activeTab = tab;
+      const isRoute = tab === 'route';
 
-    function renderRoute(routeKey) {
-      activeRoute = routeKey;
-      activeHub = 'all';
-      const data = ROUTE_DATA[routeKey];
+      document.getElementById('tabRoute').classList.toggle('hidden', !isRoute);
+      document.getElementById('tabActivities').classList.toggle('hidden', isRoute);
 
-      // 1. Update Route Switcher Tab Styling
-      document.querySelectorAll('.route-tab').forEach(btn => {
-        const isSelected = btn.dataset.route === routeKey;
-        btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
-        if (isSelected) {
-          btn.className = 'route-tab text-left px-4 py-3.5 rounded-xl transition cursor-pointer bg-white text-forest-900 shadow-sm';
-          btn.querySelectorAll('div')[0].querySelector('span').className = 'text-[11px] font-bold uppercase tracking-widest text-forest-700';
-          btn.querySelectorAll('div')[2].className = 'text-xs text-slate-600 mt-0.5';
-        } else {
-          btn.className = 'route-tab text-left px-4 py-3.5 rounded-xl transition cursor-pointer bg-transparent text-white/90 hover:bg-white/10';
-          btn.querySelectorAll('div')[0].querySelector('span').className = 'text-[11px] font-bold uppercase tracking-widest text-emerald-200';
-          btn.querySelectorAll('div')[2].className = 'text-xs text-emerald-100/85 mt-0.5';
-        }
-      });
+      const routeBtn = document.getElementById('tabBtnRoute');
+      const actBtn = document.getElementById('tabBtnActivities');
 
-      // 2. Update Header Subtitle & Option B Highlight Callout
-      document.getElementById('headerRouteSubtitle').textContent = data.subtitle;
-      document.getElementById('optionBHighlight').classList.toggle('hidden', routeKey !== 'B');
+      routeBtn.setAttribute('aria-selected', String(isRoute));
+      actBtn.setAttribute('aria-selected', String(!isRoute));
 
-      // 3. Render Summary Stats Bar
-      document.getElementById('summaryStatsBar').innerHTML = data.stats.map(s => `
-        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
-          <div class="text-[11px] uppercase tracking-wider text-emerald-200 font-semibold">${s.label}</div>
-          <div class="font-serif text-xl font-bold mt-1">${s.value}</div>
-          <div class="text-xs text-emerald-100/85 mt-0.5">${s.sub}</div>
-        </div>
-      `).join('');
+      routeBtn.className = isRoute
+        ? 'tab-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer bg-forest-900 text-white shadow-xs'
+        : 'tab-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200';
 
-      // 4. Render Hub Filter Pills
-      const pillsContainer = document.getElementById('hubFilters');
-      pillsContainer.innerHTML = data.pills.map(p => `
-        <button type="button" data-filter="${p.id}"
-          class="filter-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer">
-          ${p.label}
-        </button>
-      `).join('');
+      actBtn.className = !isRoute
+        ? 'tab-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer bg-forest-900 text-white shadow-xs'
+        : 'tab-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200';
 
-      pillsContainer.querySelectorAll('.filter-pill').forEach(btn => {
-        btn.addEventListener('click', () => applyHubFilter(btn.dataset.filter));
-      });
-
-      // 5. Render Driving Schedule Table
-      document.getElementById('scheduleTableBody').innerHTML = data.days.map(d => `
-        <tr data-hub="${d.hub}" class="filter-item hover:bg-canvas/70 transition">
-          <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">${d.day}</td>
-          <td class="py-3.5 px-4 font-medium text-slate-800">${d.leg}</td>
-          <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">${d.dist}</td>
-          <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">${d.base}</td>
-          <td class="py-3.5 px-4 font-semibold text-forest-700 whitespace-nowrap">${d.buffered}</td>
-          <td class="py-3.5 px-4 whitespace-nowrap"><span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${d.badgeClass}">${d.overnight}</span></td>
-        </tr>
-      `).join('');
-
-      // 6. Render Day-by-Day Itinerary Cards
-      document.getElementById('itineraryGrid').innerHTML = data.days.map(d => `
-        <article data-hub="${d.hub}" class="filter-item bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs ${d.fullWidth ? 'md:col-span-2' : ''} print-break-avoid print-shadow-none">
-          <div class="flex items-start justify-between gap-3 mb-3">
-            <div>
-              <span class="text-[11px] font-bold uppercase tracking-widest text-forest-700">${d.day}</span>
-              <h3 class="font-serif text-xl font-bold text-slate-900 mt-0.5">${d.leg}</h3>
-            </div>
-            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold ${d.badgeClass} shrink-0">${d.overnight}</span>
-          </div>
-          <div class="text-xs font-medium text-slate-500 mb-3 pb-3 border-b border-slate-100">
-            ${d.dist} &middot; ${d.base} base (${d.buffered} buffered)
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed">${d.desc}</p>
-        </article>
-      `).join('');
-
-      // 7. Update Dynamic Target Dates on Shortlisted Rentals & Benchmark Hubs
-      document.querySelectorAll('.dynamic-date-badge').forEach(el => {
-        el.textContent = routeKey === 'A' ? el.dataset.dateA : el.dataset.dateB;
-      });
-
-      // 8. Render Route-Specific Logistics Advisory
-      document.getElementById('advisoryHeading').textContent =
-        routeKey === 'A' ? 'Logistics Advisory — Option A (Wellington Loop)' : 'Logistics Advisory — Option B (Fly & Drive One-Way)';
-      document.getElementById('advisoryGrid').innerHTML = data.advisories.map(a => `
-        <div class="${a.tone} border rounded-2xl p-5">
-          <div class="text-xs font-bold uppercase tracking-wider ${a.titleTone} mb-1.5">${a.title}</div>
-          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${a.body}</p>
-        </div>
-      `).join('');
-
-      applyHubFilter('all');
+      applyFilters();
     }
 
-    function applyHubFilter(hub) {
-      activeHub = hub;
-      document.querySelectorAll('.filter-pill').forEach(btn => {
-        const isActive = btn.dataset.filter === hub;
-        btn.classList.toggle('bg-forest-900', isActive);
-        btn.classList.toggle('text-white', isActive);
-        btn.classList.toggle('shadow-xs', isActive);
-        btn.classList.toggle('bg-white', !isActive);
-        btn.classList.toggle('text-slate-700', !isActive);
-        btn.classList.toggle('border', !isActive);
-        btn.classList.toggle('border-slate-200', !isActive);
+    function setHubFilter(hub, label) {
+      state.activeHub = hub;
+      state.activeHubLabel = label || 'All Hubs';
+      applyFilters();
+    }
+
+    function setTypeFilter(type) {
+      state.activeType = type;
+      applyFilters();
+    }
+
+    function resetAllFilters() {
+      state.activeHub = 'all';
+      state.activeHubLabel = 'All Hubs';
+      state.activeType = 'all';
+      applyFilters();
+    }
+
+    function jumpToActivities(hub) {
+      const pill = document.querySelector(`[data-hub-filter="${hub}"]`);
+      state.activeHub = hub;
+      state.activeHubLabel = pill ? pill.dataset.label : hub;
+      state.activeType = 'all';
+      switchTab('activities');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function applyFilters() {
+      // 1. Style Hub Pills
+      document.querySelectorAll('.hub-pill').forEach(btn => {
+        const isActive = btn.dataset.hubFilter === state.activeHub;
+        btn.className = isActive
+          ? 'hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-forest-900 text-white shadow-xs'
+          : 'hub-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-forest-900';
       });
 
-      document.querySelectorAll('.filter-item').forEach(el => {
-        const match = hub === 'all' || el.dataset.hub === hub;
+      // 2. Style Activity Type Pills
+      document.querySelectorAll('.type-pill').forEach(btn => {
+        const isActive = btn.dataset.typeFilter === state.activeType;
+        btn.className = isActive
+          ? 'type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-900 text-white'
+          : 'type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200';
+      });
+
+      // 3. Filter all hub-tagged elements across both tabs
+      document.querySelectorAll('.hub-item').forEach(el => {
+        const hubs = (el.dataset.hub || '').split(/\s+/);
+        const match = state.activeHub === 'all' || hubs.includes(state.activeHub);
         el.classList.toggle('hidden', !match);
       });
 
-      const shortlistCards = document.querySelectorAll('#shortlistSection .filter-item');
-      const visibleShortlist = Array.from(shortlistCards).filter(c => !c.classList.contains('hidden')).length;
+      // 4. Filter Activity Cards conjunctively by Type within Tab 2
+      let visibleActivityCards = 0;
+      document.querySelectorAll('.step-section').forEach(section => {
+        const hubMatch = state.activeHub === 'all' || (section.dataset.hub || '').split(/\s+/).includes(state.activeHub);
+        if (!hubMatch) {
+          section.classList.add('hidden');
+          return;
+        }
+        let sectionVisibleCards = 0;
+        section.querySelectorAll('.activity-card').forEach(card => {
+          const typeMatch = state.activeType === 'all' || card.dataset.type === state.activeType;
+          card.classList.toggle('hidden', !typeMatch);
+          if (typeMatch) {
+            sectionVisibleCards++;
+            visibleActivityCards++;
+          }
+        });
+        section.classList.toggle('hidden', sectionVisibleCards === 0);
+      });
+
+      // 5. Empty state banners
+      const visibleShortlist = Array.from(document.querySelectorAll('#shortlistSection .hub-item'))
+        .filter(el => !el.classList.contains('hidden')).length;
       document.getElementById('shortlistEmpty').classList.toggle('hidden', visibleShortlist > 0);
+      document.getElementById('activitiesEmpty').classList.toggle('hidden', visibleActivityCards > 0);
+
+      // 6. Live Filter Status & Reset Button
+      const statusEl = document.getElementById('filterStatus');
+      const resetBtn = document.getElementById('resetFilterBtn');
+      const isFiltered = state.activeHub !== 'all' || (state.activeTab === 'activities' && state.activeType !== 'all');
+      resetBtn.classList.toggle('hidden', !isFiltered);
+
+      if (state.activeTab === 'route') {
+        const visibleDays = document.querySelectorAll('#scheduleSection tbody tr:not(.hidden)').length;
+        statusEl.textContent = state.activeHub === 'all'
+          ? 'Showing all 6 hubs • 8 days'
+          : `${state.activeHubLabel} • ${visibleDays} ${visibleDays === 1 ? 'day' : 'days'}`;
+      } else {
+        const visibleSteps = document.querySelectorAll('.step-section:not(.hidden)').length;
+        statusEl.textContent = `${state.activeHubLabel} • ${visibleSteps} ${visibleSteps === 1 ? 'hub' : 'hubs'} • ${visibleActivityCards} ${visibleActivityCards === 1 ? 'activity' : 'activities'}`;
+      }
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      document.querySelectorAll('.route-tab').forEach(btn => {
-        btn.addEventListener('click', () => renderRoute(btn.dataset.route));
+      document.querySelectorAll('.hub-pill').forEach(btn => {
+        btn.addEventListener('click', () => setHubFilter(btn.dataset.hubFilter, btn.dataset.label));
       });
-
-      const comparePanel = document.getElementById('comparePanel');
-      const toggleCompareBtn = document.getElementById('toggleCompareBtn');
-      const closeCompareBtn = document.getElementById('closeCompareBtn');
-
-      toggleCompareBtn.addEventListener('click', () => {
-        const isHidden = comparePanel.classList.toggle('hidden');
-        toggleCompareBtn.setAttribute('aria-expanded', !isHidden ? 'true' : 'false');
+      document.querySelectorAll('.type-pill').forEach(btn => {
+        btn.addEventListener('click', () => setTypeFilter(btn.dataset.typeFilter));
       });
-
-      closeCompareBtn.addEventListener('click', () => {
-        comparePanel.classList.add('hidden');
-        toggleCompareBtn.setAttribute('aria-expanded', 'false');
-      });
-
-      renderRoute('A');
+      applyFilters();
     });
   </script>
 </body>
