@@ -1,0 +1,870 @@
+{
+  "trip": {
+    "title": "NZ North Island One-Way Road Trip (24–31 Jan 2027)",
+    "routeSummary": "Queenstown → Auckland → Coromandel → Rotorua → Napier → Martinborough → Wellington",
+    "dateRange": "Sun 24 – Sun 31 Jan 2027",
+    "duration": "7 Nights / 8 Days",
+    "distance": "~1,100 km One-Way",
+    "distanceNote": "Direct ZQN → AKL + southbound drive",
+    "accommodationSummary": "2-Bed / 2-Room Private Stays",
+    "accommodationNote": "6 of 7 nights confirmed (only Martinborough open)",
+    "explorationSummary": "6 Activity Hubs",
+    "explorationNote": "Hikes, vineyards, breweries & Hobbiton"
+  },
+  "hubs": [
+    {
+      "id": "auckland",
+      "name": "Auckland",
+      "datesLabel": "Sun 24 Jan",
+      "confirmed": true,
+      "chipLabel": "Auckland (Sun 24)"
+    },
+    {
+      "id": "coromandel",
+      "name": "Coromandel",
+      "datesLabel": "Mon 25–Wed 27 Jan",
+      "confirmed": true,
+      "chipLabel": "Coromandel (Mon 25–Wed 27)"
+    },
+    {
+      "id": "tauranga",
+      "name": "Tauranga",
+      "datesLabel": "Wed 27 Jan Stop",
+      "confirmed": false,
+      "chipLabel": "Tauranga (Wed 27 Stop)"
+    },
+    {
+      "id": "rotorua",
+      "name": "Rotorua",
+      "datesLabel": "Wed 27–Fri 29 Jan",
+      "confirmed": true,
+      "chipLabel": "Rotorua (Wed 27–Fri 29)"
+    },
+    {
+      "id": "napier",
+      "name": "Napier",
+      "datesLabel": "Fri 29–Sat 30 Jan",
+      "confirmed": true,
+      "chipLabel": "Napier (Fri 29–Sat 30)"
+    },
+    {
+      "id": "martinborough",
+      "name": "Martinborough",
+      "datesLabel": "Sat 30–Sun 31 Jan",
+      "confirmed": false,
+      "chipLabel": "Martinborough (Sat 30–Sun 31)"
+    }
+  ],
+  "logisticsAlerts": [
+    {
+      "id": "alert_flight",
+      "badge": "Direct Flight · Sun 24 Jan 2027",
+      "title": "Queenstown (ZQN) → Auckland (AKL)",
+      "description": "Non-stop ~1h 50m flight with Air New Zealand or Jetstar. Aim for a midday arrival into Auckland CBD near Mayoral Drive / SkyCity (short walk from the SkyDrive bus stop). Since early check-in was declined, plan to drop bags at reception if arriving before 15:00 before heading to the Devonport ferry.",
+      "category": "flight",
+      "hubIds": [
+        "auckland"
+      ]
+    },
+    {
+      "id": "alert_car_hire",
+      "badge": "Smart Car Hire Tip",
+      "title": "Collect in Auckland City on Mon 25 Jan",
+      "description": "Skip the rental car on Day 1—take an Uber or SkyDrive bus into Auckland CBD for your car-free Devonport afternoon, then pick up your one-way rental car (Auckland City → Wellington) on Monday at ~09:30 to save a full day of car hire and CBD overnight parking.",
+      "category": "car_hire",
+      "hubIds": [
+        "auckland",
+        "coromandel"
+      ]
+    },
+    {
+      "id": "alert_holiday",
+      "badge": "Public Holiday Advantage",
+      "title": "Smart January Timing",
+      "description": "Staying in the Coromandel Mon 25 – Wed 27 Jan completely avoids Auckland Anniversary Weekend (Fri 29 Jan – Mon 1 Feb) traffic and peak rates. Sat 30 Jan in Martinborough is a peak summer Saturday (book cellar doors and 1-night hotel rooms early to avoid 2-night Airbnb minimums), followed by an easy non-holiday Sun 31 Jan return to Wellington.",
+      "category": "holiday",
+      "hubIds": [
+        "coromandel",
+        "martinborough"
+      ]
+    }
+  ],
+  "trailClosures": [
+    {
+      "id": "closure_mauao",
+      "title": "Mauao (Mount Maunganui) Closed",
+      "description": "Following the January 2026 landslide, both summit and base tracks remain closed, and Tauranga City Council has confirmed no reopening will take place before 29 January 2027. Open nearby alternatives (Papamoa Hills Regional Park, McLaren Falls Park) and a smooth way to route through Hobbiton are included in Activities.",
+      "hubIds": [
+        "tauranga"
+      ]
+    },
+    {
+      "id": "closure_putangirua",
+      "title": "Putangirua Pinnacles Closed",
+      "description": "South of Martinborough, the ridge track and car park remain closed due to storm slips.",
+      "hubIds": [
+        "martinborough"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "id": "day_1",
+      "dayNumber": 1,
+      "dateLabel": "Sun 24 Jan",
+      "title": "Fly ZQN → AKL & Devonport",
+      "hubIds": [
+        "auckland"
+      ],
+      "stayBadge": "Auckland (1n)",
+      "confirmedStay": "Grand Millennium",
+      "routeLeg": "Fly ZQN → AKL (~1h 50m flight) • Stay: Grand Millennium Auckland (1n)",
+      "distance": "Flight",
+      "baseDrive": "—",
+      "bufferedTime": "Car-free afternoon",
+      "windowNotes": "Midday arrival; drop bags if before 15:00 check-in; Devonport afternoon",
+      "subtitle": "Flight ~1h 50m · Check-in from 15:00 (71 Mayoral Dr, CBD)",
+      "description": "Transfer car-free via SkyDrive (SkyCity stop is nearby) or Uber to Grand Millennium Auckland (71 Mayoral Dr, Cnr Vincent St — confirmed for Sun 24 – Mon 25 Jan). Early check-in (13:00–14:00) was declined, so drop bags if arriving before 15:00, then head to Downtown Ferry Terminal (~15–20 min walk down Queen St or short Uber) for the 12-minute crossing to historic Devonport, North Head tunnels, Mt Victoria sunset views, and a craft pint at Tiny Triumphs or The Patriot."
+    },
+    {
+      "id": "day_2",
+      "dayNumber": 2,
+      "dateLabel": "Mon 25 Jan",
+      "title": "Auckland CBD → Whitianga",
+      "hubIds": [
+        "coromandel"
+      ],
+      "stayBadge": "Coromandel (1/2)",
+      "confirmedStay": "Sand Castle",
+      "routeLeg": "Auckland CBD → Whitianga (Coromandel) • Stay: Sand Castle (1/2)",
+      "distance": "~195 km",
+      "baseDrive": "2h 45m",
+      "bufferedTime": "~3h 15m",
+      "windowNotes": "Depart 09:30 → Arrive ~12:45 (check-in from 15:00)",
+      "subtitle": "~195 km · 2h 45m base (~3h 15m buffered) · Depart 09:30 → ~12:45",
+      "description": "Check out of Grand Millennium (by 11:00), collect your one-way rental car in Auckland City (~09:30), and drive southeast to the Coromandel Peninsula. Grab lunch or enjoy Shakespeare Cliff Lookout near Cooks Beach first, then check into Sand Castle, Whitianga (confirmed for Mon 25 – Wed 27 Jan; self check-in via lockbox approved from 15:00 — code in confirmation email)."
+    },
+    {
+      "id": "day_3",
+      "dayNumber": 3,
+      "dateLabel": "Tue 26 Jan",
+      "title": "Cathedral Cove & Hot Water Beach",
+      "hubIds": [
+        "coromandel"
+      ],
+      "stayBadge": "Coromandel (2/2)",
+      "confirmedStay": "Sand Castle",
+      "routeLeg": "Coromandel Local (Whitianga, Hahei, Cathedral Cove, Hot Water Beach) • Stay: Sand Castle (2/2)",
+      "distance": "~75 km",
+      "baseDrive": "~1h 15m",
+      "bufferedTime": "~1h 30m local",
+      "windowNotes": "Full day exploring peninsula",
+      "subtitle": "~75 km local · ~1h 30m local driving · Plan around low tide",
+      "description": "Full peninsula day: walk Cathedral Cove (park at Hahei Visitor Carpark + shuttle), dig geothermal pools at Hot Water Beach within ±2 hrs of low tide, and unwind with wood-fired pizza and craft beer at The Pour House."
+    },
+    {
+      "id": "day_4",
+      "dayNumber": 4,
+      "dateLabel": "Wed 27 Jan",
+      "title": "Whitianga → Tauranga → Rotorua",
+      "hubIds": [
+        "tauranga",
+        "rotorua"
+      ],
+      "stayBadge": "Rotorua (1/2)",
+      "confirmedStay": "Redwood Apartments",
+      "routeLeg": "Whitianga → Tauranga / Mt Maunganui (stop) → Rotorua (or via Hobbiton) • Stay: Redwood Apartments (1/2)",
+      "distance": "~245 km",
+      "baseDrive": "3h 30m",
+      "bufferedTime": "~5h 30m incl. stop",
+      "windowNotes": "Depart 09:00 → Arrive Rotorua ~14:30 (+30m via Hobbiton; check-in from 14:00)",
+      "subtitle": "~245 km · 3h 30m base (~5h 30m incl. stop) · Depart 09:00 → ~14:30",
+      "description": "With Mauao closed until at least 29 Jan 2027, swap for Papamoa Hills Regional Park or McLaren Falls Park plus lunch at The Rising Tide—or route directly via Hobbiton (+30 min driving) on your way into Rotorua. Check into Redwood Apartments (21 Hilda Street — confirmed for Wed 27 – Fri 29 Jan; door-code self check-in from 14:00)."
+    },
+    {
+      "id": "day_5",
+      "dayNumber": 5,
+      "dateLabel": "Thu 28 Jan",
+      "title": "Rotorua Trails, Geothermal & Spas",
+      "hubIds": [
+        "rotorua"
+      ],
+      "stayBadge": "Rotorua (2/2)",
+      "confirmedStay": "Redwood Apartments",
+      "routeLeg": "Rotorua Local (Redwoods, Blue Lake, Geothermal, optional Hobbiton or Kaituna rafting) • Stay: Redwood Apartments (2/2)",
+      "distance": "~40–140 km",
+      "baseDrive": "Flexible",
+      "bufferedTime": "Full day exploring",
+      "windowNotes": "Stay: Redwood Apartments (Night 2 of 2)",
+      "subtitle": "~40–140 km local · Full day exploring",
+      "description": "Explore shaded trails in The Redwoods (Whakarewarewa Forest) and the turquoise Blue Lake Track, visit geothermal parks or Hobbiton (if not done Wednesday), opt in for Grade 5 Kaituna River white-water rafting (7m Tutea Falls, ~2 hrs total at Ōkere Falls), taste wine at Volcanic Hills atop Skyline Gondola, and finish at Brew Craft Beer Pub."
+    },
+    {
+      "id": "day_6",
+      "dayNumber": 6,
+      "dateLabel": "Fri 29 Jan",
+      "title": "Rotorua → Napier (Hawke's Bay)",
+      "hubIds": [
+        "napier"
+      ],
+      "stayBadge": "Napier (1n)",
+      "confirmedStay": "Seaview on Sealy",
+      "routeLeg": "Rotorua → Napier (via SH5 & quick Huka Falls leg-stretch) • Stay: Seaview on Sealy Apartment (1n)",
+      "distance": "~220 km",
+      "baseDrive": "2h 50m",
+      "bufferedTime": "~3h 30m",
+      "windowNotes": "Depart 09:30 → Arrive ~13:00 (check-in from 15:00)",
+      "subtitle": "~220 km · 2h 50m base (~3h 30m buffered) · Depart 09:30 → ~13:00",
+      "description": "Drive SH5 with a quick 20-min leg-stretch at Huka Falls. Focus wineries and hiking into Friday afternoon: Mission Estate, Church Road, Craggy Range, and a sunset hike on Te Mata Peak. Stay at Seaview on Sealy Apartment (11 Sealy Road — confirmed for Fri 29 – Sat 30 Jan; digital keycode self check-in approved for 15:00–16:00)."
+    },
+    {
+      "id": "day_7",
+      "dayNumber": 7,
+      "dateLabel": "Sat 30 Jan",
+      "title": "Napier → Martinborough",
+      "hubIds": [
+        "martinborough"
+      ],
+      "stayBadge": "Martinborough (1n)",
+      "confirmedStay": null,
+      "routeLeg": "Napier → Martinborough (via SH2 Wairarapa)",
+      "distance": "~275 km",
+      "baseDrive": "3h 30m",
+      "bufferedTime": "~4h 00m",
+      "windowNotes": "Depart 10:00 → Arrive ~14:00 (Saturday wine afternoon)",
+      "subtitle": "~275 km · 3h 30m base (~4h 00m buffered) · Depart 10:00 → ~14:00",
+      "description": "Arrive in Martinborough around 2:00 PM on Saturday afternoon for a compact, walkable cellar-door loop: start at Poppies & Moy Hall, continue to Palliser Estate, and finish at Martinborough Brewery."
+    },
+    {
+      "id": "day_8",
+      "dayNumber": 8,
+      "dateLabel": "Sun 31 Jan",
+      "title": "Martinborough → Wellington",
+      "hubIds": [
+        "martinborough"
+      ],
+      "stayBadge": "Finish in WLG",
+      "confirmedStay": null,
+      "routeLeg": "Martinborough → Wellington (via Cross Creek Rail Trail & Remutaka Hill)",
+      "distance": "~85 km",
+      "baseDrive": "1h 20m",
+      "bufferedTime": "~2h 30m incl. walk",
+      "windowNotes": "Depart 10:00 → Arrive Wellington ~12:30",
+      "subtitle": "~85 km · 1h 20m base (~2h 30m incl. walk) · Depart 10:00 → ~12:30",
+      "description": "Stop near Featherston for a 45–60 min out-and-back walk along the Remutaka Rail Trail (Cross Creek) before crossing Remutaka Hill into Wellington on a clear Sunday morning to drop off your rental car."
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay_grand_millennium",
+      "hubId": "auckland",
+      "name": "Grand Millennium Auckland",
+      "status": "confirmed",
+      "platform": "Booking.com",
+      "roomType": "2 Rooms • 2 Adults",
+      "rating": null,
+      "price": "NZD 520 total (2× NZD 260)",
+      "datesSummary": "Confirmed: Sun 24 – Mon 25 Jan 2027 (1 night · Check-in from 15:00 / Check-out by 11:00)",
+      "warningNote": null,
+      "details": [
+        "71 Mayoral Dr, Cnr Vincent St, 1010 Auckland CBD · 2× Superior 2 Doubles (room only; optional breakfast NZD 45 pp/night).",
+        "Free cancellation until Fri 22 Jan 2027, 23:59 NZDT (full fee from 23 Jan). Auto-charged via Booking.com (NZD 0 paid yet).",
+        "Notes: Early check-in (13:00–14:00) declined — drop bags if arriving early. Photo ID, matching credit card, and NZD 200 refundable damage deposit required on arrival (2% card surcharge; 0% EFTPOS/cash)."
+      ],
+      "footerNote": "Booked via Booking.com · Confirmation & PIN in email/app",
+      "url": null
+    },
+    {
+      "id": "stay_sand_castle",
+      "hubId": "coromandel",
+      "name": "Sand Castle, Whitianga",
+      "status": "confirmed",
+      "platform": "Booking.com",
+      "roomType": "Two-Bedroom Villa",
+      "rating": "9.6 Exceptional",
+      "price": "NZD 900 total (2n · NZD 450/n)",
+      "datesSummary": "Confirmed: Mon 25 – Wed 27 Jan 2027 (2 nights · Check-in 15:00–23:00 / Check-out 08:00–10:00)",
+      "warningNote": "Heads-up: Booking lists 1 adult — double-check/update to 2 adults on Booking.com if needed.",
+      "details": [
+        "190 m² private 2-bedroom / 2-bathroom villa at 5 Onerere Drive, 3510 Whitianga. Full kitchen, outdoor space, and free parking.",
+        "15:00–16:00 check-in approved by host (anytime from 15:00). Self check-in via lockbox on right-hand side of front door (code & host contact in email).",
+        "Free cancellation until Sat 23 Jan 2027, 23:59 NZDT (NZD 900 fee from 24 Jan). Auto-charged via Booking.com (NZD 0 paid yet)."
+      ],
+      "footerNote": null,
+      "url": "https://www.booking.com/hotel/nz/sand-castle.en-gb.html?aid=304142&app_hotel_id=15241369&checkin=2027-01-26&checkout=2027-01-28&from_sn=android&group_adults=2&group_children=0&label=mkt123sc-fb95de11-2729-4370-80c1-a1a1eb503880-6BCCcd%401796849697&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&chal_t=1796849697947&force_referer="
+    },
+    {
+      "id": "stay_redwood_apartments",
+      "hubId": "rotorua",
+      "name": "Redwood Apartments, Rotorua",
+      "status": "confirmed",
+      "platform": "Booking.com",
+      "roomType": "Ground Floor Apt • 2 Adults",
+      "rating": null,
+      "price": "NZD 841.50 total (2n · NZD 420.75/n)",
+      "datesSummary": "Confirmed: Wed 27 – Fri 29 Jan 2027 (2 nights · Check-in 14:00–23:00 / Check-out 03:00–10:00)",
+      "warningNote": null,
+      "details": [
+        "21 Hilda Street, 3010 Rotorua, NZ · Apartment – Ground Floor (2 adults, room only / no meal plan).",
+        "Self check-in via door code (emailed and texted on check-in day; host contact kept in confirmation email).",
+        "Free cancellation until Sat 23 Jan 2027, 23:59 NZDT (3 days prior; NZD 841.50 fee from 24 Jan). Auto-charged via Booking.com (NZD 0 paid yet)."
+      ],
+      "footerNote": "Booked via Booking.com · Confirmation & PIN in email/app",
+      "url": null
+    },
+    {
+      "id": "stay_seaview_on_sealy",
+      "hubId": "napier",
+      "name": "Seaview on Sealy Apartment, Napier",
+      "status": "confirmed",
+      "platform": "Booking.com",
+      "roomType": "Two-Bedroom Apt • 2 Adults",
+      "rating": null,
+      "price": "NZD 306 total (1n)",
+      "datesSummary": "Confirmed: Fri 29 – Sat 30 Jan 2027 (1 night · Check-in 15:00–20:00 / Check-out 08:00–11:00)",
+      "warningNote": null,
+      "details": [
+        "11 Sealy Road, 4110 Napier, NZ · Two-Bedroom Apartment (2 adults, no meal plan). Optional lounge sofa bed available on request prior to arrival.",
+        "15:00–16:00 check-in approved. Self check-in via unique digital access keycode (arrival, parking & code sent automatically on check-in day; host contact in email).",
+        "Free cancellation until Sat 23 Jan 2027, 23:59 NZDT (5 days prior; NZD 306 fee from 24 Jan). Auto-charged via Booking.com (NZD 0 paid yet)."
+      ],
+      "footerNote": "Booked via Booking.com · Confirmation & PIN in email/app",
+      "url": "https://www.booking.com/hotel/nz/seaview-on-sealy-apartment.html"
+    },
+    {
+      "id": "stay_tribe_auckland",
+      "hubId": "auckland",
+      "name": "TRIBE Auckland Fort Street",
+      "status": "backup",
+      "platform": "Booking.com",
+      "roomType": "2 Separate Rooms",
+      "rating": "8.8 Fabulous",
+      "price": null,
+      "datesSummary": "Backup option for Sun 24 – Mon 25 Jan 2027 (Grand Millennium Auckland confirmed)",
+      "warningNote": null,
+      "details": [
+        "Fort St CBD, a short walk to Downtown Ferry Terminal (for Devonport) and Britomart. Modern 4-star design hotel with 2 separate rooms."
+      ],
+      "footerNote": null,
+      "url": "https://www.booking.com/hotel/nz/tribe-auckland.en-gb.html?label=mkt123sc-fb95de11-2729-4370-80c1-a1a1eb503880&sid=bf3de716b28ed24fbf312f0c8f65b36c&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-24&checkout=2027-01-25&group_adults=2&req_adults=2&no_rooms=2&group_children=0&req_children=0&all_sr_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&highlighted_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&matching_block_id=1334376402_405928225_1_1_0&sr_pri_blocks=1334376402_405928225_1_1_0%2C1334376402_405928225_1_1_0&from_list=1"
+    },
+    {
+      "id": "stay_thames_coromandel_bookabach",
+      "hubId": "coromandel",
+      "name": "Thames-Coromandel 2-Bed Holiday Home",
+      "status": "backup",
+      "platform": "Bookabach",
+      "roomType": "2+ Bed Holiday Home",
+      "rating": null,
+      "price": "NZ$612 (~£255 total / 2n)",
+      "datesSummary": "Backup option for Mon 25 – Wed 27 Jan 2027 (Sand Castle confirmed)",
+      "warningNote": null,
+      "details": [
+        "2+ bedroom private holiday home offering strong mid-week value in the Thames-Coromandel district."
+      ],
+      "footerNote": null,
+      "url": "https://www.bookabach.co.nz/holiday-accommodation/p7469268?chkin=2027-01-30&chkout=2027-02-01&d1=2027-01-30&d2=2027-02-01&startDate=2027-01-30&endDate=2027-02-01&x_pwa=1&rfrr=HSR&pwa_ts=1795967595419&referrerUrl=aHR0cHM6Ly93d3cuYm9va2FiYWNoLmNvLm56L0hvdGVsLVNlYXJjaA%3D%3D&useRewards=true&adults=2&regionId=553248635975749031&destination=Thames-Coromandel+District%2C+Waikato%2C+New+Zealand&destType=BOUNDING_BOX&latLong=-36.932355%2C175.641485&bed_count_ge=2&bedroom_count_gt=1&searchId=ee2e3ea1-d87f-4c19-a68f-3b839a3f3f40&sort=RECOMMENDED&top_dp=612&top_cur=NZD&userIntent=&selectedRoomType=230442325&selectedRatePlan=65534fad-169c-4820-8791-d433752b6973&expediaPropertyId=33557414&dateSelectedByUser=true&containsVideo=false"
+    },
+    {
+      "id": "stay_whiti_city_studio",
+      "hubId": "coromandel",
+      "name": "Whiti City Studio, Whitianga",
+      "status": "backup",
+      "platform": "Airbnb",
+      "roomType": "2-Bed Guesthouse",
+      "rating": "4.62 ★ (118)",
+      "price": "~£130–£145/night",
+      "datesSummary": "Backup option for Mon 25 – Wed 27 Jan 2027 (Sand Castle confirmed)",
+      "warningNote": null,
+      "details": [
+        "2-bedroom private guesthouse with full kitchen, AC, free parking, and Hot Water Beach spades provided."
+      ],
+      "footerNote": null,
+      "url": "https://www.airbnb.co.uk/rooms/1182077562625730181?adults=2&check_in=2027-02-01&check_out=2027-02-03&guests=2&search_mode=regular_search&source_impression_id=p3_14e930b3-ff64-4af6-98ad-e49a17f8b65e_72f0962f-9885-4f8a-966c-99b6b5316f65_0_1182077562625730181_15&previous_page_section_name=1000&federated_search_id=14e930b3-ff64-4af6-98ad-e49a17f8b65e"
+    },
+    {
+      "id": "stay_napier_airbnb",
+      "hubId": "napier",
+      "name": "Napier 2-Bed Airbnb",
+      "status": "backup",
+      "platform": "Airbnb",
+      "roomType": "2-Bedroom Private Stay",
+      "rating": null,
+      "price": "2-Bedroom Private Stay",
+      "datesSummary": "Backup option for Fri 29 – Sat 30 Jan 2027 (Seaview on Sealy confirmed)",
+      "warningNote": null,
+      "details": [
+        "Shortlisted 2-bedroom private stay in Napier; check live 1-night all-in total against 2-room Art Deco hotel rates."
+      ],
+      "footerNote": null,
+      "url": "https://www.airbnb.co.uk/rooms/1814128436180410481?adults=2&children=0&infants=0&pets=0&wishlist_item_id=11007122009233&check_in=2027-01-21&check_out=2027-01-22&source_impression_id=p3_1795965383_P3_mCq7NvdS1XZik&previous_page_section_name=1000"
+    },
+    {
+      "id": "stay_napier_south_vrbo",
+      "hubId": "napier",
+      "name": "Napier South 2-Bed Vrbo",
+      "status": "backup",
+      "platform": "Vrbo",
+      "roomType": "2+ Bed Private Stay",
+      "rating": null,
+      "price": "£271 for 2n (~£135/n)",
+      "datesSummary": "Backup option for Fri 29 – Sat 30 Jan 2027 (Seaview on Sealy confirmed)",
+      "warningNote": null,
+      "details": [
+        "2+ bedroom private stay in Napier South close to Marine Parade and the Art Deco centre."
+      ],
+      "footerNote": null,
+      "url": "https://www.vrbo.com/en-gb/p20181825?chkin=2027-01-26&chkout=2027-01-28&d1=2027-01-26&d2=2027-01-28&startDate=2027-01-26&endDate=2027-01-28&x_pwa=1&rfrr=HSR&pwa_ts=1795970145435&referrerUrl=aHR0cHM6Ly93d3cudnJiby5jb20vSG90ZWwtU2VhcmNo&useRewards=false&adults=2&regionId=693056128775815168&destination=Napier+South%2C+Napier%2C+Hawke%27s+Bay+Region%2C+New+Zealand&destType=BOUNDING_BOX&neighborhoodId=693056128775815168&selected=2555859&latLong=-39.499831%2C176.912846&bed_count_ge=2&bedroom_count_gt=1&mpm=24&mpn=484245&mpo=EC&mpp=1&rateplanid=210176042&searchId=8d9212ba-b3dd-4239-8955-e41a1f22d4c1&sort=RECOMMENDED&top_dp=271&top_cur=GBP&mctc=10&userIntent=&selectedRoomType=327110864&selectedRatePlan=ae55c5a9-15ff-4091-9fe8-7c63e1207147&expediaPropertyId=119312867&containsVideo=false"
+    }
+  ],
+  "benchmarkGroups": [
+    {
+      "hubId": "auckland",
+      "hubTitle": "Auckland",
+      "subtitle": null,
+      "datesLabel": "Sun 24 – Mon 25 Jan (1n)",
+      "confirmedNote": "Confirmed: Grand Millennium Auckland (Sun 24 – Mon 25 Jan · 2 rooms, NZD 520). Benchmarks below kept as alternatives.",
+      "options": [
+        {
+          "name": "La Quinta by Wyndham Parnell",
+          "description": "Modern 4-star hotel on the edge of the CBD with easy motorway access south.",
+          "price": "~£96 (2 rooms)"
+        },
+        {
+          "name": "Imagine Beach Road",
+          "description": "Walkable to Britomart, Downtown Ferry Terminal, and city car depots.",
+          "price": "~£106 (2 rooms)"
+        }
+      ]
+    },
+    {
+      "hubId": "coromandel",
+      "hubTitle": "Coromandel",
+      "subtitle": null,
+      "datesLabel": "Mon 25 – Wed 27 Jan (2n)",
+      "confirmedNote": "Confirmed: Sand Castle, Whitianga (Mon 25 – Wed 27 Jan · 2-bed villa, NZD 900). Benchmarks below kept as alternatives.",
+      "options": [
+        {
+          "name": "Blue Marlin Apartments",
+          "description": "2 self-contained apartment units in Whitianga with kitchenettes and sea views.",
+          "price": "~£188/n (2 units)"
+        },
+        {
+          "name": "Whitianga 2-Bed Holiday Villas",
+          "description": "Private 2-bedroom coastal villas ideal for spreading fees across 2 nights.",
+          "price": "~£130–£170/n"
+        }
+      ]
+    },
+    {
+      "hubId": "tauranga",
+      "hubTitle": "Tauranga",
+      "subtitle": "(Day Stop)",
+      "datesLabel": "Wed 27 Jan",
+      "confirmedNote": null,
+      "options": [
+        {
+          "name": "Hotel On Devonport",
+          "description": "Day-stop reference: 2 separate downtown boutique hotel rooms near the waterfront.",
+          "price": "~£134/n (2 rooms)"
+        }
+      ]
+    },
+    {
+      "hubId": "rotorua",
+      "hubTitle": "Rotorua",
+      "subtitle": "(Hotels & 2-Bed Airbnbs)",
+      "datesLabel": "Wed 27 – Fri 29 Jan (2n)",
+      "confirmedNote": "Confirmed: Redwood Apartments (Wed 27 – Fri 29 Jan · Ground Floor Apt, NZD 841.50). Benchmarks below kept as alternatives.",
+      "options": [
+        {
+          "name": "Urban Lounge Sleepery Rotorua, SureStay Collection",
+          "description": "2 separate private hotel rooms in central Rotorua with zero cleaning fee.",
+          "price": "~£92/n (2 rooms)"
+        },
+        {
+          "name": "Rotorua 2-Bedroom Holiday Homes (Airbnb / Bookabach)",
+          "description": "Entire 2-bedroom homes and apartments across 2 consecutive nights.",
+          "price": "~£135–£175/n"
+        }
+      ]
+    },
+    {
+      "hubId": "napier",
+      "hubTitle": "Napier",
+      "subtitle": null,
+      "datesLabel": "Fri 29 – Sat 30 Jan (1n)",
+      "confirmedNote": "Confirmed: Seaview on Sealy Apartment (Fri 29 – Sat 30 Jan · 2-bed apt, NZD 306). Benchmarks below kept as alternatives.",
+      "options": [
+        {
+          "name": "2-Room Art Deco Hotels & 2-Bed Holiday Homes",
+          "description": "Private rooms near Marine Parade, Ahuriri waterfront, and the Art Deco quarter.",
+          "price": "~£130–£180/n"
+        }
+      ]
+    },
+    {
+      "hubId": "martinborough",
+      "hubTitle": "Martinborough",
+      "subtitle": "(Hotels & 2-Bed Airbnbs)",
+      "datesLabel": "Sat 30 – Sun 31 Jan (1n)",
+      "confirmedNote": null,
+      "options": [
+        {
+          "name": "The Martinborough Hotel",
+          "description": "2 separate private rooms right on the Village Square with easy 1-night check-in.",
+          "price": "~£200–£230/n"
+        },
+        {
+          "name": "Parehua Resort",
+          "description": "2-Bedroom Woodland Villas with heated pool and on-site restaurant.",
+          "price": "~£150–£250/n"
+        },
+        {
+          "name": "Martinborough 2-Bed Village Cottages",
+          "description": "Before cleaning & service fees — watch for Saturday 2-night minimums and the 1-night cleaning fee trade-off against hotel rooms.",
+          "price": "~£135–£160/n"
+        }
+      ]
+    }
+  ],
+  "activityHubs": [
+    {
+      "hubId": "auckland",
+      "stepNumber": 1,
+      "dateRange": "Sun 24 Jan",
+      "window": "Midday/afternoon arrival → Depart 09:30 Mon",
+      "title": "Auckland & Devonport",
+      "intro": "The historic seaside village of Devonport is a 12-minute passenger ferry ride directly across Waitematā Harbour from Downtown Auckland (~15–20 min walk down Queen St or short Uber from Grand Millennium on Mayoral Dr)—making it an ideal car-free 3–4 hour first afternoon.",
+      "quickAttractions": "Devonport ferry, Maungauika / North Head & Takarunga / Mt Victoria",
+      "quickDrinks": "Tiny Triumphs (craft beer) or The Patriot Pub"
+    },
+    {
+      "hubId": "coromandel",
+      "stepNumber": 2,
+      "dateRange": "Mon 25 – Wed 27 Jan",
+      "window": "Arrive ~12:45 Mon, full day Tue, depart 09:00 Wed",
+      "title": "Coromandel / Whitianga",
+      "intro": null,
+      "quickAttractions": "Cathedral Cove walk, Shakespeare Cliff Lookout, Waiau Falls",
+      "quickDrinks": "The Pour House / Coromandel Brewing Co., Mercury Bay Estate, Purangi Estate"
+    },
+    {
+      "hubId": "tauranga",
+      "stepNumber": 3,
+      "dateRange": "Wed 27 Jan (Day Stop)",
+      "window": "En route Whitianga → Rotorua (09:00 → ~14:30)",
+      "title": "Tauranga / Mount Maunganui Day Stop",
+      "intro": "With Mauao closed until at least 29 Jan 2027, swap the summit/base walk for one of these open alternatives—or skip hiking here and route directly to Hobbiton on your way to Rotorua.",
+      "quickAttractions": "Papamoa Hills Regional Park or McLaren Falls Park (Mauao closed)",
+      "quickDrinks": "The Rising Tide / Mount Brewing Co."
+    },
+    {
+      "hubId": "rotorua",
+      "stepNumber": 4,
+      "dateRange": "Wed 27 – Fri 29 Jan",
+      "window": "Arrive ~14:30 Wed, full day Thu, depart 09:30 Fri",
+      "title": "Hobbiton & Rotorua",
+      "intro": null,
+      "quickAttractions": "Hobbiton Movie Set, Kaituna River Rafting (Tutea Falls), Redwoods (Whakarewarewa), Blue Lake Track",
+      "quickDrinks": "Volcanic Hills Winery (Skyline Gondola), Brew Craft Beer Pub"
+    },
+    {
+      "hubId": "napier",
+      "stepNumber": 5,
+      "dateRange": "Fri 29 – Sat 30 Jan",
+      "window": "Arrive ~13:00 Fri (via Huka Falls) → Depart 10:00 Sat",
+      "title": "Napier / Hawke's Bay",
+      "intro": "Because Saturday morning is a 10:00 AM departure (before most cellar doors open), focus your wineries and hike into Friday afternoon.",
+      "quickAttractions": "Te Mata Peak (Giant Circuit or ridge walk)",
+      "quickDrinks": "Mission Estate, Church Road Winery, Craggy Range, Rogue Hop / Brave Brewing"
+    },
+    {
+      "hubId": "martinborough",
+      "stepNumber": 6,
+      "dateRange": "Sat 30 – Sun 31 Jan",
+      "window": "Arrive ~14:00 Sat → Depart 10:00 Sun",
+      "title": "Martinborough & Return to Wellington",
+      "intro": "Arriving ~2:00 PM on Saturday gives you a 2–3 hour window before cellar doors close (4:00–5:00 PM)—book popular spots ahead for a summer Saturday. The village is flat and compact—easy to explore on foot or by rental bike.",
+      "quickAttractions": "Remutaka Rail Trail (Cross Creek entrance on Sun morning)",
+      "quickDrinks": "Palliser Estate, Poppies Martinborough, Moy Hall, Martinborough Brewery"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act_north_head",
+      "hubId": "auckland",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy · 45–60 min loop",
+      "highlightBadge": null,
+      "title": "Maungauika / North Head Historic Reserve",
+      "description": "Grassy headland ~20-min waterfront stroll from the ferry wharf featuring 19th-century military tunnels, gun emplacements, and wide views toward Rangitoto Island.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_mt_victoria",
+      "hubId": "auckland",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy–Medium · 15–20 min uphill",
+      "highlightBadge": null,
+      "title": "Takarunga / Mount Victoria",
+      "description": "Right behind Devonport's main street; climb paved paths and grassy trails for 360° sunset views back over the Auckland skyline and harbour.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_tiny_triumphs",
+      "hubId": "auckland",
+      "type": "brewery",
+      "typeLabel": "Craft Beer / Pub",
+      "meta": "Sunday Afternoon & Evening",
+      "highlightBadge": null,
+      "title": "Tiny Triumphs & The Patriot",
+      "description": "Relaxed neighbourhood bar minutes from the ferry wharf pouring rotating NZ craft beers, wine, and cocktails. For a traditional pub pint on the main street, The Patriot is right around the corner.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_cathedral_cove",
+      "hubId": "coromandel",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Medium · ~45 min each way",
+      "highlightBadge": null,
+      "title": "Cathedral Cove Coastal Walk",
+      "description": "Headline Tuesday walk pairing cleanly with your low-tide window at Hot Water Beach.",
+      "cautionNote": "Logistics: No public parking at Grange Rd — park at Hahei Visitor Carpark & use Park & Ride shuttle. Check DOC alerts."
+    },
+    {
+      "id": "act_shakespeare_cliff",
+      "hubId": "coromandel",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy · Short lookout paths",
+      "highlightBadge": null,
+      "title": "Shakespeare Cliff Lookout",
+      "description": "Great Monday afternoon leg-stretch near Cooks Beach with sweeping views over Mercury Bay and access down toward Lonely Bay.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_waiau_falls",
+      "hubId": "coromandel",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy · Short bush tracks",
+      "highlightBadge": null,
+      "title": "Waiau Falls & Kauri Grove",
+      "description": "Located along The 309 Road for a lush native forest stop.",
+      "cautionNote": "Caution: Parts of The 309 Road are unsealed gravel — check rental car terms first."
+    },
+    {
+      "id": "act_pour_house",
+      "hubId": "coromandel",
+      "type": "brewery",
+      "typeLabel": "Brewery",
+      "meta": "Open daily from 12:00 PM",
+      "highlightBadge": null,
+      "title": "The Pour House & Coromandel Brewing Co.",
+      "description": "Located right in Hahei near the Cathedral Cove shuttle, serving house-brewed craft beers and wood-fired pizzas in a sunny garden.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_mercury_bay_wineries",
+      "hubId": "coromandel",
+      "type": "winery",
+      "typeLabel": "Wineries",
+      "meta": "Cooks Beach Area",
+      "highlightBadge": null,
+      "title": "Mercury Bay Estate & Purangi Estate",
+      "description": "Mercury Bay Estate offers coastal views, tastings, and platters with tight lunch hours (11:30 AM – 2:30 PM). Nearby Purangi Estate is open 10:00 AM – 5:00 PM for boutique fruit wines, ciders, and liqueurs.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_papamoa_hills",
+      "hubId": "tauranga",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Medium · 1–1.5 hrs return",
+      "highlightBadge": null,
+      "title": "Papamoa Hills Regional Park",
+      "description": "20 minutes southeast of Mount Maunganui; steady uphill climb through farmland and archaeological pā sites delivering the best direct replacement for Mauao's coastal panoramas.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_mclaren_falls",
+      "hubId": "tauranga",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy · 15–20 min track",
+      "highlightBadge": null,
+      "title": "McLaren Falls Park",
+      "description": "Waterfall track plus lakeside paths slightly inland on the route toward Matamata and Rotorua—ideal for a relaxed leg-stretch.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_rising_tide",
+      "hubId": "tauranga",
+      "type": "brewery",
+      "typeLabel": "Brewery & Lunch",
+      "meta": "Open daily from 11:00 AM",
+      "highlightBadge": null,
+      "title": "The Rising Tide / Mount Brewing Co.",
+      "description": "Mount Maunganui's town centre is fully open; flagship spot sharing a site with Mount Brewing Co., offering a huge rotating tap list alongside dumplings and burgers.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_hobbiton",
+      "hubId": "rotorua",
+      "type": "attraction",
+      "typeLabel": "Key Attraction",
+      "meta": "Matamata / Rotorua",
+      "highlightBadge": "Advance Booking Essential",
+      "title": "Hobbiton Movie Set Tours",
+      "description": "Includes a complimentary craft ale or cider at the Green Dragon Inn. With Mauao closed, you can drive Whitianga → Tauranga → Hobbiton → Rotorua on Wednesday (adding only ~30 min), or visit Thursday morning from Rotorua (~50 min each way).",
+      "cautionNote": null
+    },
+    {
+      "id": "act_kaituna_rafting",
+      "hubId": "rotorua",
+      "type": "attraction",
+      "typeLabel": "Rafting Option",
+      "meta": "Grade 5 · ~2 hrs total (~45–50m on water)",
+      "highlightBadge": null,
+      "title": "Kaituna River White-Water Rafting (Tutea Falls)",
+      "description": "Optional Thursday adrenaline run ~20 min north at Ōkere Falls featuring ~14 rapids and the 7m Tutea Falls drop (world's highest commercially rafted waterfall). No experience needed; gear and briefing provided. Main operators: Rotorua Rafting, Kaituna Cascades, and Kaitiaki Adventures.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_redwoods",
+      "hubId": "rotorua",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy–Medium · 30m–2 hrs",
+      "highlightBadge": null,
+      "title": "Redwoods, Whakarewarewa Forest",
+      "description": "Choose from the flat 30-min Redwood Memorial Grove loop up to the medium 7.5 km Pohaturoa Track overlooking geothermal steam vents and Lake Rotorua. Excellent shade for a hot January afternoon.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_blue_lake",
+      "hubId": "rotorua",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy–Medium · 5.5 km (~1.5 hrs)",
+      "highlightBadge": null,
+      "title": "Blue Lake Track (Lake Tikitapu)",
+      "description": "Gently undulating native bush and turquoise shoreline loop just 10 minutes past the Redwoods. Flatter alternative: nearby Lake Okareka Walkway boardwalks.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_volcanic_hills",
+      "hubId": "rotorua",
+      "type": "winery",
+      "typeLabel": "Winery",
+      "meta": "Daily 11:00 AM – 6:00 PM",
+      "highlightBadge": null,
+      "title": "Volcanic Hills Winery Tasting Room",
+      "description": "Perched at the top of the Skyline Gondola, offering guided wine flights sourced from NZ's top wine regions with panoramic views over Lake Rotorua.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_brew_pub",
+      "hubId": "rotorua",
+      "type": "brewery",
+      "typeLabel": "Craft Beer",
+      "meta": "Open Daily (Wed–Thu)",
+      "highlightBadge": null,
+      "title": "Brew | Craft Beer Pub",
+      "description": "Located on central Eat Streat; flagship taproom for local Croucher Brewing (whose main brewery site is closed Fri–Sun), with guest NZ craft taps and hearty pub fare.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_te_mata_peak",
+      "hubId": "napier",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy–Medium · ~25 min south",
+      "highlightBadge": null,
+      "title": "Te Mata Peak",
+      "description": "Hawke's Bay's premier hiking destination. Tackle the medium-grade Giant Circuit (~5.4 km, 1.5–2 hrs) through redwoods and limestone ridges, or drive most of the way up for a shorter sunset ridge walk.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_mission_church_road",
+      "hubId": "napier",
+      "type": "winery",
+      "typeLabel": "Historic Wineries",
+      "meta": "Taradale · 10–15 min from CBD",
+      "highlightBadge": null,
+      "title": "Mission Estate & Church Road Winery",
+      "description": "Mission Estate (open until 4:30 PM) is NZ's oldest winery (est. 1851) in a grand seminary building. Minutes away, Church Road (open until 4:00 PM) offers tastings and guided tours of its underground concrete wine-vat museum.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_craggy_range",
+      "hubId": "napier",
+      "type": "winery",
+      "typeLabel": "Winery",
+      "meta": "Open until 5:00 PM",
+      "highlightBadge": null,
+      "title": "Craggy Range",
+      "description": "Directly at the foot of Te Mata Peak; acclaimed for Syrah and Bordeaux-style blends with a dramatic escarpment backdrop. Book ahead for Friday afternoon tasting.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_rogue_hop_brave",
+      "hubId": "napier",
+      "type": "brewery",
+      "typeLabel": "Craft Beer",
+      "meta": "Open Friday Evening",
+      "highlightBadge": null,
+      "title": "Rogue Hop & Brave Brewing Co.",
+      "description": "Rogue Hop in central Napier is a dedicated craft beer bar open Friday evening. Returning from Te Mata Peak, Brave Brewing Co. in Hastings is an acclaimed local taproom open Friday afternoon & evening.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_poppies_moy_hall",
+      "hubId": "martinborough",
+      "type": "winery",
+      "typeLabel": "Boutique Wineries",
+      "meta": "Poppies til 4:00 PM · Moy Hall til 3:30 PM",
+      "highlightBadge": null,
+      "title": "Poppies Martinborough & Moy Hall Vineyard",
+      "description": "Poppies is famous for small-batch wines paired with generous vineyard platters—make this your first stop upon arrival and book ahead. Nearby Moy Hall is right across the road.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_palliser_estate",
+      "hubId": "martinborough",
+      "type": "winery",
+      "typeLabel": "Flagship Winery",
+      "meta": "Open until 5:00 PM Sat",
+      "highlightBadge": null,
+      "title": "Palliser Estate Winery",
+      "description": "One of Martinborough's premier Pinot Noir and Chardonnay producers, with organic wines and a relaxed tasting room within easy walking distance of the village square.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_martinborough_brewery",
+      "hubId": "martinborough",
+      "type": "brewery",
+      "typeLabel": "Craft Brewery",
+      "meta": "Open until 7:00 PM Sat",
+      "highlightBadge": null,
+      "title": "Martinborough Brewery",
+      "description": "Once winery cellar doors close, walk over for small-batch craft beers brewed on site and a relaxed beer garden to round out your final road-trip evening.",
+      "cautionNote": null
+    },
+    {
+      "id": "act_remutaka_rail_trail",
+      "hubId": "martinborough",
+      "type": "hike",
+      "typeLabel": "Hike",
+      "meta": "Easy–Medium · Sunday Morning",
+      "highlightBadge": null,
+      "title": "Remutaka Rail Trail (Cross Creek Entrance)",
+      "description": "Before climbing over Remutaka Hill to Wellington, stop near Featherston for a 45–60 min out-and-back walk along the gentle historic railway gradient through native bush and bridges.",
+      "cautionNote": null
+    }
+  ]
+}
