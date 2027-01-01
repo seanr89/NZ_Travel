@@ -21,33 +21,18 @@ Travel links, itinerary guide, and offline-first Android app for the **NZ North 
 - Flutter SDK (with Android toolchain configured)
 - Android SDK & an Android device (USB debugging enabled) or emulator
 
-### Run Locally
+### Build, Test & Install (Makefile)
+
+From the repo root (run `make` to see all targets):
 
 ```bash
-cd app
-flutter pub get
-flutter run
+make ci               # pub get, analyze, and test
+make android-apk      # build release APK -> app/build/app/outputs/flutter-apk/nz-travel-release.apk
+make android-build    # run ci checks and build release APK
+make android-run      # run on a connected device/emulator
+make android-install  # build APK and install onto a connected Android device
 ```
 
-### Build & Install Local APK
+Pass `BUILD_MODE=debug` for a faster debug build (e.g. `make android-apk BUILD_MODE=debug`) or `DEVICE_ID=<id>` to target a specific device.
 
-```bash
-cd app
-flutter build apk --release
-```
-
-Install on a connected Android device via USB:
-
-```bash
-adb install build/app/outputs/flutter-apk/app-release.apk
-```
-
-(Or copy `app/build/app/outputs/flutter-apk/app-release.apk` directly to your phone to sideload. For a faster debug build, use `flutter build apk --debug`.)
-
-### Analyze & Test
-
-```bash
-cd app
-flutter analyze
-flutter test
-```
+To sideload manually, host or copy `app/build/app/outputs/flutter-apk/nz-travel-release.apk` to your Android device (or run `adb install app/build/app/outputs/flutter-apk/nz-travel-release.apk`).
